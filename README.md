@@ -1,5 +1,7 @@
 # Soccer Live
 
+![Soccer Live logo](assets/previews/brand.png)
+
 Soccer Live is a football hub with scores, fixtures, club follows, and a personalized news feed. The existing account pages use Supabase Auth.
 
 ## Developer

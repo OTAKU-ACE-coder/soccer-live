@@ -1,23 +1,23 @@
-import { lineupRows } from "./lineup-layout.js?v=b085be72b832";
-import { additionalPortraits } from "./football-media.js?v=b085be72b832";
-import { portraitCandidates } from "./portrait-sources.js?v=b085be72b832";
-import { playerStatus } from "./player-status.js?v=b085be72b832";
-import { competitionMark } from "./competition-marks.js?v=b085be72b832";
-import { buildReports, editorialStories } from "./newsroom.js?v=b085be72b832";
-import { collectAlerts, followsInterest } from "./news-alerts.js?v=b085be72b832";
-import { upcomingFixtures } from "./match-data.js?v=b085be72b832";
-import { getTheme, getThemeColors, setTheme, setThemeColors } from "./theme.js?v=b085be72b832";
-import { directoryResults, profileFacts } from "./football-directory.js?v=b085be72b832";
-import { API, TABLE_API, fetchJson, fetchLiveScore, getPlayerProfile, searchFootball } from "./api.js?v=b085be72b832";
-import { FeedFormatError } from "./feed-format.js?v=b085be72b832";
-import { aliases, asTeam, competition, contains, dateLabel, localDate, normalize, opponents, teamMatches } from "./football-format.js?v=b085be72b832";
-import { clubCrests, crest, crestSource, empty, materialIcon, node, safeUrl } from "./render.js?v=b085be72b832";
-import { matchesFollow, preferenceKey, readPreferences, savePreferences as storePreferences, updateFollowing } from "./follows.js?v=b085be72b832";
-import { createStandings, entriesOf, hasStandings } from "./standings.js?v=b085be72b832";
-import { createAlerts } from "./alerts.js?v=b085be72b832";
-import { createMatchday } from "./matchday.js?v=b085be72b832";
-import { fixtureCalendar } from "./matchday-data.js?v=b085be72b832";
-import { createPreferenceSync } from "./preference-sync.js?v=b085be72b832";
+import { lineupRows } from "./lineup-layout.js?v=a8ffaf528384";
+import { additionalPortraits } from "./football-media.js?v=a8ffaf528384";
+import { portraitCandidates } from "./portrait-sources.js?v=a8ffaf528384";
+import { playerStatus } from "./player-status.js?v=a8ffaf528384";
+import { competitionMark } from "./competition-marks.js?v=a8ffaf528384";
+import { buildReports, editorialStories } from "./newsroom.js?v=a8ffaf528384";
+import { collectAlerts, followsInterest } from "./news-alerts.js?v=a8ffaf528384";
+import { upcomingFixtures } from "./match-data.js?v=a8ffaf528384";
+import { getTheme, getThemeColors, setTheme, setThemeColors } from "./theme.js?v=a8ffaf528384";
+import { directoryResults, profileFacts } from "./football-directory.js?v=a8ffaf528384";
+import { API, TABLE_API, fetchJson, fetchLiveScore, getPlayerProfile, searchFootball } from "./api.js?v=a8ffaf528384";
+import { FeedFormatError } from "./feed-format.js?v=a8ffaf528384";
+import { aliases, asTeam, competition, contains, dateLabel, localDate, normalize, opponents, teamMatches } from "./football-format.js?v=a8ffaf528384";
+import { clubCrests, crest, crestSource, empty, materialIcon, node, safeUrl } from "./render.js?v=a8ffaf528384";
+import { matchesFollow, preferenceKey, readPreferences, savePreferences as storePreferences, updateFollowing } from "./follows.js?v=a8ffaf528384";
+import { createStandings, entriesOf, hasStandings } from "./standings.js?v=a8ffaf528384";
+import { createAlerts } from "./alerts.js?v=a8ffaf528384";
+import { createMatchday } from "./matchday.js?v=a8ffaf528384";
+import { fixtureCalendar } from "./matchday-data.js?v=a8ffaf528384";
+import { createPreferenceSync } from "./preference-sync.js?v=a8ffaf528384";
 
 const $ = (id) => document.getElementById(id);
 const routes = ["home", "matches", "matchday", "news", "standings", "clubs", "saved", "alerts", "settings"];
@@ -1371,12 +1371,12 @@ async function readPortraits(path) {
 
 function portraitIndex() {
   portraits ??= Promise.all([
-    readPortraits("player-portraits.json?v=b085be72b832"),
-    readPortraits("club-player-portraits.json?v=b085be72b832"),
-    readPortraits("player-local-portraits.json?v=b085be72b832"),
-    readPortraits("current-player-portraits.json?v=b085be72b832"),
-    readPortraits("portrait-fallbacks.json?v=b085be72b832"),
-    readPortraits("uefa-player-ids.json?v=b085be72b832"),
+    readPortraits("player-portraits.json?v=a8ffaf528384"),
+    readPortraits("club-player-portraits.json?v=a8ffaf528384"),
+    readPortraits("player-local-portraits.json?v=a8ffaf528384"),
+    readPortraits("current-player-portraits.json?v=a8ffaf528384"),
+    readPortraits("portrait-fallbacks.json?v=a8ffaf528384"),
+    readPortraits("uefa-player-ids.json?v=a8ffaf528384"),
   ]).then(([league, clubs, local, current, backups, uefa]) => ({ league, clubs, local, current, backups, uefa }));
   return portraits;
 }
@@ -1731,8 +1731,8 @@ syncThemeOptions();
 setRoute();
 try {
   const [response, badges] = await Promise.all([
-    fetch("football-catalog.json?v=b085be72b832"),
-    readPortraits("club-badges.json?v=b085be72b832"),
+    fetch("football-catalog.json?v=a8ffaf528384"),
+    readPortraits("club-badges.json?v=a8ffaf528384"),
   ]);
   for (const [id, path] of Object.entries(badges)) {
     const source = crestSource(path);
@@ -1810,7 +1810,7 @@ function showAccountLink(signedIn) {
 
 async function startAccount() {
   try {
-    const { createAuthClient } = await import("./auth-client.js?v=b085be72b832");
+    const { createAuthClient } = await import("./auth-client.js?v=a8ffaf528384");
     const client = await createAuthClient();
     let authRevision = 0;
     const verify = async () => {

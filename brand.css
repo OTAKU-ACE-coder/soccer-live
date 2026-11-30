@@ -79,27 +79,9 @@
     color: var(--nav-text);
     text-decoration: none;
 }
-.brand-logo img {
+.brand-logo .brand-lockup {
     display: block;
-    width: 46px;
-    height: 46px;
-    object-fit: contain;
-    filter: drop-shadow(0 2px 4px #0006);
-}
-.brand-wordmark {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    font: 800 27px / 1 "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-    letter-spacing: .035em;
-    white-space: nowrap;
-}
-.brand-wordmark > span {
-    color: #fff9ed;
-    background: #9e2333;
-    border: 1px solid var(--gold);
-    border-radius: 4px;
-    padding: 3px 5px 4px;
-    font-size: .68em;
-    letter-spacing: .08em;
+    width: clamp(146px, 16vw, 202px);
+    height: auto;
+    max-width: 100%;
 }

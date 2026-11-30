@@ -1,4 +1,4 @@
-import { createAuthClient, pageUrl, showMessage } from './auth-client.js?v=b085be72b832';
+import { createAuthClient, pageUrl, showMessage } from './auth-client.js?v=a8ffaf528384';
 
 const form = document.getElementById('auth-form');
 const fullName = document.getElementById('full-name');

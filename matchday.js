@@ -1,8 +1,8 @@
-import { competitionMark } from "./competition-marks.js?v=b085be72b832";
-import { API, fetchJson, fetchLiveScore } from "./api.js?v=b085be72b832";
-import { asTeam, dateLabel, localDate } from "./football-format.js?v=b085be72b832";
-import { empty, node } from "./render.js?v=b085be72b832";
-import { filterMatchday, fixtureState, matchesForLocalDay, providerMatchDates } from "./matchday-data.js?v=b085be72b832";
+import { competitionMark } from "./competition-marks.js?v=a8ffaf528384";
+import { API, fetchJson, fetchLiveScore } from "./api.js?v=a8ffaf528384";
+import { asTeam, dateLabel, localDate } from "./football-format.js?v=a8ffaf528384";
+import { empty, node } from "./render.js?v=a8ffaf528384";
+import { filterMatchday, fixtureState, matchesForLocalDay, providerMatchDates } from "./matchday-data.js?v=a8ffaf528384";
 
 export function createMatchday({ getCatalogue, matchRow, matchesTeam, followsTeam }) {
   const picker = document.getElementById("matchday-date");

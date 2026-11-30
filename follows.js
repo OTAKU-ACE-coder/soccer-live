@@ -1,5 +1,5 @@
-import { readAlertSettings } from "./news-alerts.js?v=b085be72b832";
-import { aliases, normalize } from "./football-format.js?v=b085be72b832";
+import { readAlertSettings } from "./news-alerts.js?v=a8ffaf528384";
+import { aliases, normalize } from "./football-format.js?v=a8ffaf528384";
 
 export const preferenceKey = "soccer-live-preferences";
 

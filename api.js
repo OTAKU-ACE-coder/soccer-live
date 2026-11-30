@@ -1,4 +1,4 @@
-import { validateFeed } from "./feed-format.js?v=b085be72b832";
+import { validateFeed } from "./feed-format.js?v=a8ffaf528384";
 
 const provider = {
   scores: "https://site.api.espn.com/apis/site/v2/sports/soccer/",

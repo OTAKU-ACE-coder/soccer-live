@@ -47,16 +47,18 @@ button { cursor:pointer; }
     .account-feature p { margin:8px 0 10px; }
     .account-header { padding:10px 14px; }
     .account-header .brand-logo { min-height:44px; gap:6px; }
-    .account-header .brand-logo img { width:36px; height:36px; }
-    .account-header .brand-wordmark { font-size:21px; }
     .navigation { gap:11px; font-size:12px; }
     .btnlogin-popup { padding:6px 8px; }
 }
 
 /* Keep account pages in the matchday visual system. */
 .account-header { background: #151719; border-top: 0; color: #fff; }
-.account-header .brand-logo, .account-header .brand-wordmark { color: #fff; }
 .account-feature { background: linear-gradient(0deg, #0f1115ed, #10131778), url("assets/stadium.jpg") center/cover; }
 .signup-layout { border-radius: 8px; }
 .account-feature h2 { letter-spacing: -.025em; }
 [data-appearance="custom"] .account-header { background: var(--nav); }
+
+@media (max-width: 380px) {
+  .account-header { flex-wrap: wrap; gap: 4px 12px; }
+  .account-header .navigation { margin-inline-start: auto; }
+}
