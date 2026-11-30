@@ -1,15 +1,26 @@
-import { competitionMark } from "./competition-marks.js?v=b76234c3ac2c";
-import { API, fetchJson, fetchLiveScore } from "./api.js?v=b76234c3ac2c";
-import { asTeam, dateLabel, localDate } from "./football-format.js?v=b76234c3ac2c";
-import { empty, node } from "./render.js?v=b76234c3ac2c";
-import { filterMatchday, fixtureState, matchesForLocalDay, providerMatchDates } from "./matchday-data.js?v=b76234c3ac2c";
+import { competitionMark } from "./competition-marks.js?v=b085be72b832";
+import { API, fetchJson, fetchLiveScore } from "./api.js?v=b085be72b832";
+import { asTeam, dateLabel, localDate } from "./football-format.js?v=b085be72b832";
+import { empty, node } from "./render.js?v=b085be72b832";
+import { filterMatchday, fixtureState, matchesForLocalDay, providerMatchDates } from "./matchday-data.js?v=b085be72b832";
 
 export function createMatchday({ getCatalogue, matchRow, matchesTeam, followsTeam }) {
   const picker = document.getElementById("matchday-date");
   const status = document.getElementById("matchday-status");
   const results = document.getElementById("matchday-results");
   const refreshButton = document.getElementById("matchday-refresh");
-  const dateButtons = [...document.querySelectorAll("[data-matchday-offset]")];
+  const datesBar = document.querySelector("#matchday .date-shortcuts");
+  const weekday = new Intl.DateTimeFormat(undefined, { weekday: "short" });
+  const fullDate = new Intl.DateTimeFormat(undefined, { dateStyle: "full" });
+  const dateButtons = [-3, -2, -1, 0, 1, 2, 3].map(days => {
+    const button = node("button");
+    button.type = "button";
+    button.dataset.matchdayOffset = String(days);
+    button.append(node("span"), node("strong"));
+    return button;
+  });
+  datesBar.replaceChildren(...dateButtons);
+  const collapsedLeagues = new Set();
   const filters = [...document.querySelectorAll("[data-matchday-filter]")];
   const feeds = new Map();
   let active = false, offset = 0, filter = "all", selected = "", request;
@@ -25,7 +36,17 @@ export function createMatchday({ getCatalogue, matchRow, matchesTeam, followsTea
       feeds.clear();
       selected = picker.value;
     }
-    for (const button of dateButtons) button.setAttribute("aria-pressed", String(Number(button.dataset.matchdayOffset) === offset));
+    const today = new Date();
+    for (const button of dateButtons) {
+      const days = Number(button.dataset.matchdayOffset);
+      const day = new Date(today);
+      day.setDate(day.getDate() + days);
+      const label = days === 0 ? "Today" : weekday.format(day);
+      button.firstElementChild.textContent = label;
+      button.lastElementChild.textContent = String(day.getDate());
+      button.setAttribute("aria-label", (days === 0 ? "Today, " : "") + fullDate.format(day));
+      button.setAttribute("aria-pressed", String(localDate(day) === selected));
+    }
   }
 
   function providerDates() {
@@ -42,6 +63,7 @@ export function createMatchday({ getCatalogue, matchRow, matchesTeam, followsTea
   function render() {
     if (!active) return;
     const focused = document.activeElement?.dataset.fixture;
+    const focusedLeague = document.activeElement?.dataset.leagueToggle;
     results.replaceChildren();
     let visible = 0;
     const dates = selected ? providerDates() : [];
@@ -51,20 +73,40 @@ export function createMatchday({ getCatalogue, matchRow, matchesTeam, followsTea
       if (!events.length) continue;
       visible += events.length;
       const heading = node("h3", undefined, "match-group-heading");
-      heading.append(competitionMark(item), node("span", item.name));
+      const toggle = node("button", undefined, "score-league-toggle");
+      toggle.type = "button";
+      toggle.dataset.leagueToggle = item.id;
+      const tally = node("small", events.length + (events.length === 1 ? " match" : " matches"));
+      const chevron = node("span", undefined, "score-chevron");
+      chevron.setAttribute("aria-hidden", "true");
+      toggle.append(competitionMark(item), node("span", item.name), tally, chevron);
+      heading.append(toggle);
       const group = node("section", undefined, "matchday-competition");
       group.append(heading);
+      const fixtures = node("div", undefined, "league-fixtures");
+      fixtures.id = "fixtures-" + item.id;
+      fixtures.hidden = collapsedLeagues.has(item.id);
+      toggle.setAttribute("aria-controls", fixtures.id);
+      toggle.setAttribute("aria-expanded", String(!fixtures.hidden));
+      toggle.addEventListener("click", () => {
+        fixtures.hidden = !fixtures.hidden;
+        if (fixtures.hidden) collapsedLeagues.add(item.id);
+        else collapsedLeagues.delete(item.id);
+        toggle.setAttribute("aria-expanded", String(!fixtures.hidden));
+      });
+      group.append(fixtures);
       results.append(group);
       for (const event of events) {
         const row = matchRow(event, item.id);
         row.dataset.fixture = item.id + ":" + event.id;
-        group.append(row);
+        fixtures.append(row);
       }
     }
     if (!visible && !refreshButton.disabled) {
       results.append(empty(feeds.size ? "No matches in this view" : "Matchday feed unavailable",
         feeds.size ? "Try a different date or filter." : "Use Refresh to try again."));
     }
+    if (focusedLeague) results.querySelector('[data-league-toggle="' + CSS.escape(focusedLeague) + '"]')?.focus({ preventScroll: true });
     if (focused) {
       [...results.querySelectorAll("[data-fixture]")].find(row => row.dataset.fixture === focused)?.focus({ preventScroll: true });
     }
@@ -84,6 +126,7 @@ export function createMatchday({ getCatalogue, matchRow, matchesTeam, followsTea
       status.textContent = feeds.size ? "Refreshing matchday…" : "Loading fixtures across competitions…";
       render();
     }
+    const firstLoad = feeds.size === 0;
     let failed = 0;
     const queries = competitions.flatMap(item => dates.map(day => ({ id: item.id, day })));
     for (let index = 0; index < queries.length; index += 8) {
@@ -96,6 +139,7 @@ export function createMatchday({ getCatalogue, matchRow, matchesTeam, followsTea
         if (response.status === "fulfilled") feeds.set(batch[index].id + "/" + batch[index].day, response.value.events);
         else failed++;
       });
+      if (firstLoad && active) render();
     }
     request = undefined;
     refreshButton.disabled = false;

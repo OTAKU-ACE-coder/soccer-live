@@ -1,4 +1,4 @@
- <!doctype html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
@@ -11,53 +11,22 @@
     <title>Soccer Live | Your football, all in one place</title>
     <link rel="icon" href="assets/trionda-mark.png" type="image/png">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&amp;icon_names=add,arrow_back,arrow_forward,bookmark,calendar_month,check,close,home,login,manage_search,menu,monitoring,newspaper,notifications,person,refresh,scoreboard,search,settings,sports_soccer,trophy&amp;display=block" />
-    <link rel="stylesheet" href="brand.css?v=b76234c3ac2c" />
-    <link rel="stylesheet" href="football.css?v=b76234c3ac2c" />
-    <script src="config.js?v=b76234c3ac2c"></script>
-    <script type="module" src="football.js?v=b76234c3ac2c"></script>
+    <link rel="stylesheet" href="brand.css?v=b085be72b832" />
+    <link rel="stylesheet" href="football.css?v=b085be72b832" />
+    <link rel="stylesheet" href="matchdesk.css?v=b085be72b832" />
+    <link rel="stylesheet" href="scores-design.css?v=b085be72b832" />
+    <link rel="stylesheet" href="profiles-design.css?v=b085be72b832" />
+    <script src="config.js?v=b085be72b832"></script>
+    <script type="module" src="football.js?v=b085be72b832"></script>
   </head>
   <body>
-    <aside class="sidebar" aria-label="App sidebar">
-      <a class="brand-logo" aria-label="Soccer Live home" href="#home"><img src="assets/trionda-mark.png" width="128" height="128" alt=""><span class="brand-wordmark" aria-hidden="true">SOCCER <span>LIVE</span></span></a>
-      <nav class="main-nav" aria-label="Main navigation">
-        <div class="nav-group">
-          <p class="nav-label">FOOTBALL</p>
-          <a href="#home"><span class="material-symbols-outlined" aria-hidden="true">home</span>Home</a>
-          <a href="#matchday"><span class="material-symbols-outlined" aria-hidden="true">calendar_month</span>Matches</a>
-          <a href="#standings"><span class="material-symbols-outlined" aria-hidden="true">monitoring</span>Standings</a>
-          <a href="#news"><span class="material-symbols-outlined" aria-hidden="true">newspaper</span>News</a>
-          <a href="#clubs"><span class="material-symbols-outlined" aria-hidden="true">trophy</span>Clubs & teams</a>
-        </div>
-        <div class="nav-group">
-          <p class="nav-label">YOUR LIBRARY</p>
-          <a href="#saved"><span class="material-symbols-outlined" aria-hidden="true">bookmark</span>Saved stories <small id="saved-count">0</small></a>
-          <a href="#alerts"><span class="material-symbols-outlined" aria-hidden="true">notifications</span>Notifications <small id="nav-unread" hidden>0</small></a>
-          <a href="#settings"><span class="material-symbols-outlined" aria-hidden="true">settings</span>Settings</a>
-        </div>
-      </nav>
-      <div class="sidebar-following">
-        <div class="sidebar-heading">
-          <p class="nav-label">MY CLUBS</p>
-          <a href="#clubs" aria-label="Choose clubs"><span class="material-symbols-outlined" aria-hidden="true">add</span></a>
-        </div>
-        <div id="sidebar-clubs"></div>
-      </div>
-      <a class="sidebar-account" href="protected.html"
-        ><span class="avatar"><span class="material-symbols-outlined" aria-hidden="true">person</span></span
-        ><span>Your account<small>Manage your sign-in</small></span
-        ><span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a
-      >
-    </aside>
     <div class="app-shell">
-      <header class="app-header">
-        <a class="brand-logo mobile-brand" aria-label="Soccer Live home" href="#home"><img src="assets/trionda-mark.png" width="128" height="128" alt=""><span class="brand-wordmark" aria-hidden="true">SOCCER <span>LIVE</span></span></a>
-        <div>
-          <h1 id="page-title" tabindex="-1">Your football, all in one place.</h1>
-        </div>
-        <form id="search-form" role="search">
+      <header class="matchdesk-header">
+        <div class="matchdesk-top">
+          <a class="brand-logo" aria-label="Soccer Live home" href="#home"><img src="assets/trionda-mark.png" width="128" height="128" alt=""><span class="brand-wordmark" aria-hidden="true">SOCCER <span>LIVE</span></span></a>
+          <form id="search-form" role="search">
           <label class="sr-only" for="search"
             >Search clubs, players, matches and news</label
-          ><span aria-hidden="true">⌕</span
           ><input
             id="search"
             type="search"
@@ -71,22 +40,30 @@
             hidden
           ><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
         </form>
-        <a class="alert-bell icon-button" href="#alerts" aria-label="Notifications"><span class="material-symbols-outlined" aria-hidden="true">notifications</span><span class="alert-badge" id="header-unread" hidden>0</span></a>
-        <a class="signin-button" href="index.html?view=login"
-          >Sign in <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a
-        >
+          <a class="alert-bell icon-button" href="#alerts" aria-label="Notifications"><span class="material-symbols-outlined" aria-hidden="true">notifications</span><span class="alert-badge" id="header-unread" hidden>0</span></a>
+          <a class="signin-button" href="index.html?view=login">Sign in</a>
+        </div>
+        <div class="matchdesk-nav">
+          <nav class="main-nav" aria-label="Main navigation">
+            <a href="#home"><span class="material-symbols-outlined" aria-hidden="true">home</span>Home</a>
+          <a href="#matchday"><span class="material-symbols-outlined" aria-hidden="true">calendar_month</span>Matches</a>
+          <a href="#standings"><span class="material-symbols-outlined" aria-hidden="true">monitoring</span>Standings</a>
+          <a href="#news"><span class="material-symbols-outlined" aria-hidden="true">newspaper</span>News</a>
+          <a href="#clubs"><span class="material-symbols-outlined" aria-hidden="true">trophy</span>Clubs & teams</a>
+          </nav>
+          <button type="button" id="library-menu" aria-haspopup="dialog" aria-controls="app-menu"><span class="material-symbols-outlined" aria-hidden="true">person</span> My football</button>
+        </div>
       </header>
       <main id="content">
+        <h1 class="sr-only" id="page-title" tabindex="-1">Soccer Live</h1>
         <p id="search-status" class="search-status" role="status" hidden></p>
         <section class="home-intro" id="home-intro" aria-labelledby="home-intro-title" hidden>
-          <div><h2 id="home-intro-title">Football today</h2><p>Live scores, fixtures and stories from across the game.</p></div>
+          <div>
+            <time class="matchdesk-date" id="matchdesk-date"></time>
+            <h2 id="home-intro-title">Matchday</h2>
+          </div>
           <a href="#matchday">All matches <span aria-hidden="true">→</span></a>
         </section>
-        <nav class="home-shortcuts" id="home-shortcuts" aria-label="Explore football">
-          <a href="#news"><span class="material-symbols-outlined" aria-hidden="true">newspaper</span><span>News</span><span aria-hidden="true">↗</span></a>
-          <a href="#standings"><span class="material-symbols-outlined" aria-hidden="true">monitoring</span><span>League tables</span><span aria-hidden="true">↗</span></a>
-          <a href="#clubs"><span class="material-symbols-outlined" aria-hidden="true">trophy</span><span>Clubs & teams</span><span aria-hidden="true">↗</span></a>
-        </nav>
         <nav id="match-navigation" class="match-navigation" aria-label="Match views" hidden>
           <a href="#matchday">All matches</a>
           <a href="#matches">By competition</a>
@@ -111,7 +88,6 @@
           >
             <div class="section-heading">
               <div>
-                <span class="eyebrow">ON THE PITCH</span>
                 <h2 id="matches-title">Match centre</h2>
               </div>
               <button
@@ -183,7 +159,7 @@
           </section>
           <div class="home-rail" id="home-rail" hidden>
           <section class="welcome" id="welcome" aria-labelledby="welcome-title">
-          <h2 id="welcome-title">Match highlight</h2>
+          <h2 id="welcome-title">Messi highlights</h2>
           <video id="messi-highlight" controls playsinline autoplay muted loop preload="metadata" aria-labelledby="welcome-title" poster="assets/home-highlight-landscape.webp">
             <source src="assets/home-highlight-landscape.mp4" type="video/mp4">
             <a href="assets/home-highlight-landscape.mp4">Open the featured football video</a>
@@ -222,7 +198,6 @@
           >
             <div class="section-heading">
               <div>
-                <span class="eyebrow">BEYOND THE SCORELINE</span>
                 <h2 id="news-title">Latest football news</h2>
               </div>
               <div class="segmented">
@@ -249,7 +224,6 @@
           >
             <div class="section-heading">
               <div>
-                <span class="eyebrow">THE SEASON SO FAR</span>
                 <h2 id="table-title" class="standings-title">League standings</h2>
               </div>
               <span id="table-season" class="subtle"></span>
@@ -266,7 +240,6 @@
           >
             <div class="section-heading">
               <div>
-                <span class="eyebrow">FIND YOUR COLOURS</span>
                 <h2 id="clubs-title">Discover clubs and national teams</h2>
               </div>
               <label class="switch-label"
@@ -286,7 +259,7 @@
             <div id="search-story-items"></div>
           </section>
           <section class="panel alerts-panel" id="alerts" aria-labelledby="alerts-title" hidden>
-            <div class="section-heading"><div><span class="eyebrow">YOUR FOOTBALL</span><h2 id="alerts-title">Notifications</h2></div>
+            <div class="section-heading"><div><h2 id="alerts-title">Notifications</h2></div>
               <button type="button" id="read-alerts" class="load-more">Mark all as read</button></div>
             <div id="alert-items"></div>
             <h3 class="alerts-subheading">What to notify me about</h3>
@@ -300,17 +273,17 @@
             <p class="data-status">Alerts refresh while Soccer Live is open. Your follows and read status are saved in this browser.</p>
           </section>
           <section class="panel settings-panel" id="settings" aria-labelledby="settings-title" hidden>
-            <div class="section-heading"><div><span class="eyebrow">PREFERENCES</span><h2 id="settings-title">Settings</h2></div></div>
+            <div class="section-heading"><div><h2 id="settings-title">Settings</h2></div></div>
             <fieldset class="theme-options">
               <legend>Appearance</legend>
               <label><input type="radio" name="theme" value="light"> <span><strong>White</strong><small>Clean white surfaces and dark text</small></span></label>
               <label><input type="radio" name="theme" value="dark"> <span><strong>Dark</strong><small>Charcoal surfaces and light text</small></span></label>
-              <label><input type="radio" name="theme" value="custom"> <span><strong>Custom</strong><small>Your own accent and sidebar colors</small></span></label>
+              <label><input type="radio" name="theme" value="custom"> <span><strong>Custom</strong><small>Choose your accent and navigation colors</small></span></label>
             </fieldset>
             <fieldset class="theme-colors" id="custom-theme-colors" hidden>
               <legend>Custom colors</legend>
               <label><input id="theme-accent" type="color" value="#8b5cf6"> Accent color</label>
-              <label><input id="theme-sidebar" type="color" value="#102b2d"> Sidebar color</label>
+              <label><input id="theme-sidebar" type="color" value="#102b2d"> Navigation color</label>
               <div class="theme-swatches" role="group" aria-label="Accent color presets">
                 <button type="button" class="theme-swatch" data-theme-color="#8b5cf6" aria-label="Violet accent" aria-pressed="false" title="Violet" style="--swatch-color: #8b5cf6"></button>
                 <button type="button" class="theme-swatch" data-theme-color="#3b82f6" aria-label="Blue accent" aria-pressed="false" title="Blue" style="--swatch-color: #3b82f6"></button>
@@ -376,17 +349,18 @@
       <a href="#matchday"><span class="material-symbols-outlined" aria-hidden="true">calendar_month</span><span>Matches</span></a>
       <a href="#news"><span class="material-symbols-outlined" aria-hidden="true">newspaper</span><span>News</span></a>
       <a href="#standings"><span class="material-symbols-outlined" aria-hidden="true">monitoring</span><span>Tables</span></a>
-      <button type="button" id="open-menu" aria-haspopup="dialog" aria-controls="app-menu"><span class="material-symbols-outlined" aria-hidden="true">menu</span><span>More</span></button>
+      <button type="button" id="open-menu" aria-label="My football and more pages" aria-haspopup="dialog" aria-controls="app-menu"><span class="material-symbols-outlined" aria-hidden="true">menu</span><span>More</span></button>
     </nav>
     <dialog id="app-menu" aria-labelledby="app-menu-title">
-      <div class="menu-heading"><h2 id="app-menu-title">More</h2><button type="button" id="close-menu" class="icon-button" aria-label="Close menu"><span class="material-symbols-outlined" aria-hidden="true">close</span></button></div>
+      <div class="menu-heading"><h2 id="app-menu-title">My football</h2><button type="button" id="close-menu" class="icon-button" aria-label="Close menu"><span class="material-symbols-outlined" aria-hidden="true">close</span></button></div>
       <nav class="menu-links" aria-label="More pages">
         <a href="#clubs"><span class="material-symbols-outlined" aria-hidden="true">trophy</span>Clubs &amp; teams</a>
-        <a href="#saved"><span class="material-symbols-outlined" aria-hidden="true">bookmark</span>Saved stories</a>
-        <a href="#alerts"><span class="material-symbols-outlined" aria-hidden="true">notifications</span>Notifications</a>
+        <a href="#saved"><span class="material-symbols-outlined" aria-hidden="true">bookmark</span>Saved stories <small id="saved-count">0</small></a>
+        <a href="#alerts"><span class="material-symbols-outlined" aria-hidden="true">notifications</span>Notifications <small id="nav-unread" hidden>0</small></a>
         <a href="#settings"><span class="material-symbols-outlined" aria-hidden="true">settings</span>Settings</a>
         <a href="protected.html"><span class="material-symbols-outlined" aria-hidden="true">person</span>My account</a>
       </nav>
+      <section class="menu-following"><h3>Followed clubs</h3><div id="sidebar-clubs"></div></section>
     </dialog>
     <dialog id="detail-dialog" aria-labelledby="detail-title">
       <div class="dialog-top">

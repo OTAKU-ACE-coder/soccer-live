@@ -1,23 +1,23 @@
-import { lineupRows } from "./lineup-layout.js?v=b76234c3ac2c";
-import { additionalPortraits } from "./football-media.js?v=b76234c3ac2c";
-import { portraitCandidates } from "./portrait-sources.js?v=b76234c3ac2c";
-import { playerStatus } from "./player-status.js?v=b76234c3ac2c";
-import { competitionMark } from "./competition-marks.js?v=b76234c3ac2c";
-import { buildReports, editorialStories } from "./newsroom.js?v=b76234c3ac2c";
-import { collectAlerts, followsInterest } from "./news-alerts.js?v=b76234c3ac2c";
-import { upcomingFixtures } from "./match-data.js?v=b76234c3ac2c";
-import { getTheme, getThemeColors, setTheme, setThemeColors } from "./theme.js?v=b76234c3ac2c";
-import { directoryResults, profileFacts } from "./football-directory.js?v=b76234c3ac2c";
-import { API, TABLE_API, fetchJson, fetchLiveScore, getPlayerProfile, searchFootball } from "./api.js?v=b76234c3ac2c";
-import { FeedFormatError } from "./feed-format.js?v=b76234c3ac2c";
-import { aliases, asTeam, competition, contains, dateLabel, localDate, normalize, opponents, teamMatches } from "./football-format.js?v=b76234c3ac2c";
-import { clubCrests, crest, crestSource, empty, materialIcon, node, safeUrl } from "./render.js?v=b76234c3ac2c";
-import { matchesFollow, preferenceKey, readPreferences, savePreferences as storePreferences, updateFollowing } from "./follows.js?v=b76234c3ac2c";
-import { createStandings, entriesOf, hasStandings } from "./standings.js?v=b76234c3ac2c";
-import { createAlerts } from "./alerts.js?v=b76234c3ac2c";
-import { createMatchday } from "./matchday.js?v=b76234c3ac2c";
-import { fixtureCalendar } from "./matchday-data.js?v=b76234c3ac2c";
-import { createPreferenceSync } from "./preference-sync.js?v=b76234c3ac2c";
+import { lineupRows } from "./lineup-layout.js?v=b085be72b832";
+import { additionalPortraits } from "./football-media.js?v=b085be72b832";
+import { portraitCandidates } from "./portrait-sources.js?v=b085be72b832";
+import { playerStatus } from "./player-status.js?v=b085be72b832";
+import { competitionMark } from "./competition-marks.js?v=b085be72b832";
+import { buildReports, editorialStories } from "./newsroom.js?v=b085be72b832";
+import { collectAlerts, followsInterest } from "./news-alerts.js?v=b085be72b832";
+import { upcomingFixtures } from "./match-data.js?v=b085be72b832";
+import { getTheme, getThemeColors, setTheme, setThemeColors } from "./theme.js?v=b085be72b832";
+import { directoryResults, profileFacts } from "./football-directory.js?v=b085be72b832";
+import { API, TABLE_API, fetchJson, fetchLiveScore, getPlayerProfile, searchFootball } from "./api.js?v=b085be72b832";
+import { FeedFormatError } from "./feed-format.js?v=b085be72b832";
+import { aliases, asTeam, competition, contains, dateLabel, localDate, normalize, opponents, teamMatches } from "./football-format.js?v=b085be72b832";
+import { clubCrests, crest, crestSource, empty, materialIcon, node, safeUrl } from "./render.js?v=b085be72b832";
+import { matchesFollow, preferenceKey, readPreferences, savePreferences as storePreferences, updateFollowing } from "./follows.js?v=b085be72b832";
+import { createStandings, entriesOf, hasStandings } from "./standings.js?v=b085be72b832";
+import { createAlerts } from "./alerts.js?v=b085be72b832";
+import { createMatchday } from "./matchday.js?v=b085be72b832";
+import { fixtureCalendar } from "./matchday-data.js?v=b085be72b832";
+import { createPreferenceSync } from "./preference-sync.js?v=b085be72b832";
 
 const $ = (id) => document.getElementById(id);
 const routes = ["home", "matches", "matchday", "news", "standings", "clubs", "saved", "alerts", "settings"];
@@ -798,7 +798,10 @@ function openClub(team) {
 function renderClubNews() {
   const section = $("club-news");
   if (!section || !clubPageTeam || view !== "club") return;
-  const team = clubPageTeam;
+  fillClubNews(section, clubPageTeam);
+}
+
+function fillClubNews(section, team) {
   const related = stories.filter(story =>
     (story.teams || []).some(item => String(item.id) === String(team.id)) ||
     teamMatches(team, story.title),
@@ -827,8 +830,9 @@ function renderClubPage(params) {
   const selected = catalog.find(item => item.id === competitionId);
   const known = selected?.teams.find(team => team.id === id) || allTeams.find(team => team.id === id);
   const remembered = String(clubPageTeam?.id) === id ? clubPageTeam : undefined;
+  clubPageTeam = remembered || known;
   const summary = node("div");
-  summary.setAttribute("role", "status");
+  summary.setAttribute("aria-live", "polite");
   page.append(summary);
   const schedulePath = competitionId + "/teams/" + id + "/schedule";
   const rosterPath = competitionId + "/teams/" + id + "/roster";
@@ -859,22 +863,7 @@ function renderClubPage(params) {
   const existing = remembered || known;
   if (existing) renderTeam({ ...existing, competitionId });
   else summary.textContent = "Loading team profile…";
-  const sections = node("div", undefined, "club-page-sections");
-  page.append(sections);
-  addClubSections(sections, { ...existing, id, competitionId });
-  const recent = expandableData("Recent results", () => cachedMatchData(schedulePath), (panel, data) => {
-    const results = data.events.filter(event => opponents(event).length === 2 &&
-      (competition(event)?.status || event.status)?.type?.completed)
-      .sort((a, b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 6);
-    for (const event of results) panel.append(node("p", dateLabel(event.date), "match-group-heading"), matchRow(event, competitionId));
-    if (!results.length) panel.append(node("p", "No recent results are available.", "subtle"));
-  });
-  recent.open = true;
-  sections.prepend(recent);
-  const news = node("div");
-  news.id = "club-news";
-  page.append(node("h3", "Club news", "dialog-subheading"), news);
-  renderClubNews();
+  renderClubSections(page, { ...existing, id, competitionId });
 
   void Promise.allSettled([cachedMatchData(schedulePath), cachedMatchData(rosterPath)]).then(([schedule, roster]) => {
     const info = schedule.value?.team || roster.value?.team;
@@ -926,7 +915,12 @@ function setRoute() {
   if ($("welcome").hidden) $("messi-highlight").pause();
   else void $("messi-highlight").play().catch(() => {});
   $("right-rail").hidden = view !== "home" || Boolean(query);
-  $("home-shortcuts").hidden = view !== "home";
+  if (view === "home") {
+    const today = new Date();
+    const dateline = $("matchdesk-date");
+    dateline.dateTime = localDate(today);
+    dateline.textContent = today.toLocaleDateString(undefined, { weekday: "long", day: "numeric", month: "long" });
+  }
   for (const section of routes.filter(route => route !== "home")) {
     $(section).hidden = searching ? section !== "clubs" || !query
       : view === "home" ? !["matchday", "news"].includes(section) : section !== view;
@@ -1178,12 +1172,13 @@ $("more-news").addEventListener("click", () => {
   newsLimit += 8;
   renderNews();
 });
-$("open-menu").addEventListener("click", () => $("app-menu").showModal());
+for (const trigger of [$("open-menu"), $("library-menu")]) {
+  trigger.addEventListener("click", () => $("app-menu").showModal());
+}
 $("close-menu").addEventListener("click", () => $("app-menu").close());
 $("app-menu").addEventListener("click", event => {
-  if (event.target.closest("a")) $("app-menu").close();
+  if (event.target.closest("a, .sidebar-club")) $("app-menu").close();
 });
-$("app-menu").addEventListener("close", () => $("open-menu").focus({ preventScroll: true }));
 $("close-dialog").addEventListener("click", () => $("detail-dialog").close());
 $("detail-dialog").addEventListener("close", () => {
   watchedMatch?.request?.abort();
@@ -1376,12 +1371,12 @@ async function readPortraits(path) {
 
 function portraitIndex() {
   portraits ??= Promise.all([
-    readPortraits("player-portraits.json?v=b76234c3ac2c"),
-    readPortraits("club-player-portraits.json?v=b76234c3ac2c"),
-    readPortraits("player-local-portraits.json?v=b76234c3ac2c"),
-    readPortraits("current-player-portraits.json?v=b76234c3ac2c"),
-    readPortraits("portrait-fallbacks.json?v=b76234c3ac2c"),
-    readPortraits("uefa-player-ids.json?v=b76234c3ac2c"),
+    readPortraits("player-portraits.json?v=b085be72b832"),
+    readPortraits("club-player-portraits.json?v=b085be72b832"),
+    readPortraits("player-local-portraits.json?v=b085be72b832"),
+    readPortraits("current-player-portraits.json?v=b085be72b832"),
+    readPortraits("portrait-fallbacks.json?v=b085be72b832"),
+    readPortraits("uefa-player-ids.json?v=b085be72b832"),
   ]).then(([league, clubs, local, current, backups, uefa]) => ({ league, clubs, local, current, backups, uefa }));
   return portraits;
 }
@@ -1567,31 +1562,104 @@ function addLineupSection(content, event, competitionId) {
   content.append(section);
 }
 
-function addClubSections(content, team) {
+function renderClubSections(page, team) {
   const competitionId = clubCompetition(team);
   const path = competitionId + "/teams/" + encodeURIComponent(team.id);
-  const squad = expandableData("Squad", async () => {
+  const sections = node("div", undefined, "club-hub");
+  const tabs = node("div", undefined, "club-tabs");
+  tabs.setAttribute("role", "tablist");
+  tabs.setAttribute("aria-label", "Club information");
+  sections.append(tabs);
+  page.append(sections);
+  const panels = [];
+  function addSection(key, title, load) {
+    const tab = node("button", title);
+    tab.id = "club-tab-" + key;
+    tab.type = "button";
+    tab.setAttribute("role", "tab");
+    const panel = node("section", undefined, "club-tab-panel");
+    panel.id = "club-panel-" + key;
+    panel.setAttribute("role", "tabpanel");
+    panel.setAttribute("aria-labelledby", tab.id);
+    panel.tabIndex = 0;
+    tab.setAttribute("aria-controls", panel.id);
+    let started = false;
+    const populate = async () => {
+      if (started) return;
+      started = true;
+      panel.setAttribute("aria-busy", "true");
+      panel.replaceChildren(node("p", "Loading…", "subtle"));
+      try {
+        const content = await load();
+        panel.replaceChildren(content);
+      } catch (error) {
+        started = false;
+        const retry = node("button", "Try again", "load-more");
+        retry.type = "button";
+        retry.addEventListener("click", populate);
+        panel.replaceChildren(node("p", error instanceof FeedFormatError ? error.message : "This feed could not be reached.", "subtle"), retry);
+      } finally {
+        panel.removeAttribute("aria-busy");
+      }
+    };
+    const item = { tab, panel, populate };
+    panels.push(item);
+    tabs.append(tab);
+    sections.append(panel);
+    tab.addEventListener("click", () => activate(item));
+  }
+  function activate(current) {
+    for (const item of panels) {
+      const selected = item === current;
+      item.tab.setAttribute("aria-selected", String(selected));
+      item.tab.tabIndex = selected ? 0 : -1;
+      item.panel.hidden = !selected;
+    }
+    void current.populate();
+  }
+  function fixtures(events, emptyMessage) {
+    const content = document.createDocumentFragment();
+    if (!events.length) return node("p", emptyMessage, "subtle");
+    for (const event of events) {
+      content.append(node("p", dateLabel(event.date), "match-group-heading"), matchRow(event, competitionId));
+    }
+    return content;
+  }
+  addSection("results", "Results", async () => {
+    const data = await cachedMatchData(path + "/schedule");
+    const results = data.events.filter(event => opponents(event).length === 2 &&
+      (competition(event)?.status || event.status)?.type?.completed);
+    results.sort((a, b) => Date.parse(b.date) - Date.parse(a.date));
+    return fixtures(results.slice(0, 6), "No recent results are available.");
+  });
+  addSection("fixtures", "Fixtures", async () => {
+    const data = await cachedMatchData(path + "/schedule?fixture=true");
+    const upcoming = upcomingFixtures(data.events || []).filter(event => opponents(event).length === 2);
+    return fixtures(upcoming.slice(0, 8), "No scheduled matches are currently listed.");
+  });
+  addSection("squad", "Squad", async () => {
     const [data, index] = await Promise.all([cachedMatchData(path + "/roster"), portraitIndex()]);
-    return { data, index };
-  }, (panel, { data, index }) => {
     const players = (data.athletes || []).filter(player => player.displayName || player.fullName);
-    if (!players.length) panel.append(node("p", "No squad list is available for this club.", "subtle"));
-    else {
-      panel.append(node("p", "Current squad · Match lineups are shown in individual matches.", "subtle"));
-      panel.append(playerGrid(players, player => playerCard({...player, resolveLineupPhoto:true}, index)));
-    }
+    if (!players.length) return node("p", "No squad list is available for this club.", "subtle");
+    return playerGrid(players, player => playerCard({ ...player, resolveLineupPhoto: true }, index));
   });
-  const upcoming = expandableData("Upcoming fixtures", () => cachedMatchData(path + "/schedule?fixture=true"), (panel, data) => {
-    const fixtures = upcomingFixtures(data.events || []).filter(event => opponents(event).length === 2).slice(0, 8);
-    if (!fixtures.length) panel.append(node("p", "No scheduled matches are currently listed.", "subtle"));
-    for (const event of fixtures) {
-      panel.append(node("p", dateLabel(event.date) + " · " + (event.league?.abbreviation || "Fixture"), "match-group-heading"));
-      panel.append(matchRow(event, competitionId));
-    }
+  addSection("news", "News", () => {
+    const news = node("div");
+    news.id = "club-news";
+    fillClubNews(news, clubPageTeam || team);
+    return news;
   });
-  squad.open = true;
-  upcoming.open = true;
-  content.append(upcoming, squad);
+  tabs.addEventListener("keydown", event => {
+    const index = panels.findIndex(item => item.tab === event.target);
+    const last = panels.length - 1;
+    const positions = { Home: 0, End: last, ArrowLeft: (index + last) % panels.length, ArrowRight: (index + 1) % panels.length };
+    if (index < 0 || !Object.hasOwn(positions, event.key)) return;
+    event.preventDefault();
+    const next = panels[positions[event.key]];
+    activate(next);
+    next.tab.focus();
+  });
+  activate(panels[0]);
 }
 
 const matchday = createMatchday({
@@ -1663,8 +1731,8 @@ syncThemeOptions();
 setRoute();
 try {
   const [response, badges] = await Promise.all([
-    fetch("football-catalog.json?v=b76234c3ac2c"),
-    readPortraits("club-badges.json?v=b76234c3ac2c"),
+    fetch("football-catalog.json?v=b085be72b832"),
+    readPortraits("club-badges.json?v=b085be72b832"),
   ]);
   for (const [id, path] of Object.entries(badges)) {
     const source = crestSource(path);
@@ -1742,7 +1810,7 @@ function showAccountLink(signedIn) {
 
 async function startAccount() {
   try {
-    const { createAuthClient } = await import("./auth-client.js?v=b76234c3ac2c");
+    const { createAuthClient } = await import("./auth-client.js?v=b085be72b832");
     const client = await createAuthClient();
     let authRevision = 0;
     const verify = async () => {

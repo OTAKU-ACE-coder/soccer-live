@@ -1,4 +1,4 @@
-import { createAuthClient, pageUrl, showMessage } from './auth-client.js?v=b76234c3ac2c';
+import { createAuthClient, pageUrl, showMessage } from './auth-client.js?v=b085be72b832';
 
 const account = document.getElementById('account');
 const logout = document.getElementById('logout');

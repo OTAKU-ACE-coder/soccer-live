@@ -26,9 +26,13 @@ The app has a home dashboard, matches across competitions, news, league tables, 
 - Search opens its own address for clubs and players, with profile details and photo fallbacks. Confirmed retired players display Retired in results and profiles. Dated injury reports include the diagnosis, availability, and original source. The provider’s inactive flag alone does not establish retirement.
 - Supabase sign-up, login, recovery, and account pages remain connected to the app.
 
-Soccer Live uses ESPN’s unofficial website feeds. It validates score, fixture, standings, roster, and match detail responses and shows an error if a feed changes format. A Cloudflare Worker can cache supported queries. Set the Worker URL as described below to route feed requests through it. Scores refresh every minute in an active tab. Refresh reloads match reports and standings. Match reports are generated from recorded results and available statistics. No match scores or statistics are invented.
+Soccer Live uses ESPN’s unofficial website feeds. It validates score, fixture, standings, roster, and match detail responses and shows an error if a feed changes format. A Cloudflare Worker can cache supported queries. Set the Worker URL as described below to route feed requests through it. Open live matches refresh every 10 seconds and live lists every 15 seconds while the page is visible. Refresh reloads match reports and standings. Match reports are generated from recorded results and available statistics. No match scores or statistics are invented.
 
 Club and league badge sources are recorded in `football-catalog.json`. The bundled FA Cup crests come from the clubs’ Wikipedia articles and the Stafford Rangers club site. Match and standings data come from ESPN’s public website feeds. The stadium photograph is served from the bundled Unsplash asset.
+
+## Design boards
+
+[Download the editable design boards](https://otaku-ace-coder.github.io/soccer-live/design/soccer-live-boards.svg). Drag the SVG into a Figma Design file to edit the desktop, mobile and component groups. The fixtures on the boards are examples.
 
 ## Screenshot previews
 
@@ -36,15 +40,15 @@ Club and league badge sources are recorded in `football-catalog.json`. The bundl
 
 ![Denmark’s starting eleven with player portraits on the mobile match screen](assets/previews/denmark-norway-lineup.png)
 
-Captured from the live website on 18 November 2026.
+The lineup screenshot was captured on 18 November 2026.
 
 ### Desktop home
 
-![Soccer Live desktop dashboard with the complete video and navigation shortcuts](assets/previews/overview.jpg)
+![Soccer Live desktop Matchday screen with the score calendar, top navigation and Messi highlights](assets/previews/overview.jpg)
 
 ### Mobile home
 
-![Soccer Live mobile home with the video, navigation shortcuts, and matches](assets/previews/mobile.jpg)
+![Soccer Live mobile Matchday screen with date controls and bottom navigation](assets/previews/mobile.jpg)
 
 ### Newsroom
 
