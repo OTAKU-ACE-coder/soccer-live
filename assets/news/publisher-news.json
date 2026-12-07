@@ -1,0 +1,369 @@
+{
+  "updatedAt": "2026-12-07T00:25:41Z",
+  "sourceTimes": {
+    "ESPN": "2026-12-07T00:25:41Z",
+    "Sky Sports": "2026-12-07T00:25:41Z"
+  },
+  "articles": [
+    {
+      "id": "wire-6225b72f59a93d9da1ce",
+      "publisher": "ESPN",
+      "title": "St. Louis continues dream run, beats Dallas to reach conference final",
+      "published": "2026-12-06T23:43:06Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401937600",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-1acb2e134c6d67656d6a",
+      "publisher": "ESPN",
+      "title": "A-League, Melbourne City executive Simon Pearce at the centre of Premier League rort",
+      "published": "2026-12-06T23:41:37Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50708428/aleague-melbourne-executive-pearce-premier-league-rort",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756616_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5ee2c592d02061b71b61",
+      "publisher": "Sky Sports",
+      "title": "Euro latest: Another Real red in Athletic draw as Atleti lose 11-goal thriller vs Betis",
+      "published": "2026-12-06T22:45:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-4dc5a1228ae68dce804b",
+      "publisher": "ESPN",
+      "title": "Real Betis snatch last-gasp winner at Atlético in 11-goal epic",
+      "published": "2026-12-06T22:34:06Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401882784",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756541_3_594x334_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9eb2ab079bf2eb9c58c8",
+      "publisher": "Sky Sports",
+      "title": "Arsenal latest: We're lacking cutting edge and need to be braver, says Rice",
+      "published": "2026-12-06T22:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-8550b6bf39abbe27de36",
+      "publisher": "ESPN",
+      "title": "Matthias Jaissle fumes at refereeing inconsistencies as Newcastle lose to Sunderland",
+      "published": "2026-12-06T22:04:40Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50707263/matthias-jaissle-newcastle-sunderland-fumes-refereeing",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756538_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-cebaf11400a53b1c7e5d",
+      "publisher": "ESPN",
+      "title": "Tottenham are 'building the soul' of the club - Roberto De Zerbi",
+      "published": "2026-12-06T21:58:19Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50705880/roberto-de-zerbi-tottenham-arsenal-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756461_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9124fd0b007b306392c3",
+      "publisher": "ESPN",
+      "title": "Jashari's overhead strike seals 5th straight Serie A win for AC Milan",
+      "published": "2026-12-06T21:57:21Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401874995",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756537_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-10eea1856ff50086aa2f",
+      "publisher": "ESPN",
+      "title": "France FA boss Diallo vows to tackle FIFA 'moral crisis' if he wins presidency",
+      "published": "2026-12-06T21:30:28Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50706760/france-fa-boss-diallo-tackle-fifa-moral-crisis",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756514_594x334_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-499d67b5ed0f18555afc",
+      "publisher": "Sky Sports",
+      "title": "Gary Neville on Man Utd fan protest",
+      "published": "2026-12-06T21:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13620946/gary-neville-says-man-utd-fan-protest-will-go-down-in-history-and-must-have-had-an-impact-on-owners",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-man-u-pod_7426538.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d98461425af08b1fa5d5",
+      "publisher": "Sky Sports",
+      "title": "Arteta defends Arsenal's winless run amid calls for January signings",
+      "published": "2026-12-06T21:15:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13620989/arsenal-boss-mikel-arteta-defends-gunners-five-match-winless-run-amid-calls-for-signings-in-january-transfer-window",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-arteta-mikel-arsenal_7426619.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-2c457e7101643a8c422d",
+      "publisher": "ESPN",
+      "title": "Derby draw would dent Arsenal's title hopes -- if they had any title challengers",
+      "published": "2026-12-06T21:06:37Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50705818/arsenal-tottenham-north-london-derby-draw",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756472_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-908ecc26e8989eeed563",
+      "publisher": "ESPN",
+      "title": "Thomas Tuchel confident in Harry Kane recovery ahead of Norway Nations League clash",
+      "published": "2026-12-06T20:41:47Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50705763/thomas-tuchel-harry-kane-england-norway",
+      "image": "https://a.espncdn.com/photo/2026/1001/r1724342_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-861c742d3f01bda86bf5",
+      "publisher": "Sky Sports",
+      "title": "Transfer Centre LIVE! January will be important for Arsenal, says Wright",
+      "published": "2026-12-06T20:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-32512c250667d64a17d5",
+      "publisher": "ESPN",
+      "title": "Arteta: Madrid tie 'best way' for Arsenal to break cycle of poor results",
+      "published": "2026-12-06T20:29:57Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50705610/arteta-real-madrid-arsenal-break-cycle",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756475_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4ded9f2ca9264a41351f",
+      "publisher": "Sky Sports",
+      "title": "Spurs latest: De Zerbi apologises to Arteta over celebrations",
+      "published": "2026-12-06T20:20:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-5289bdd8d6ac60617082",
+      "publisher": "ESPN",
+      "title": "England learn opponents for Euro 2028 qualifiers",
+      "published": "2026-12-06T20:00:28Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50704258/england-euro-2028-qualifiers-draw",
+      "image": "https://a.espncdn.com/photo/2026/1115/r1746364_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-a0b685fafb54b575932d",
+      "publisher": "Sky Sports",
+      "title": "England latest: Tuchel hopeful Kane can recover in time for Norway clash",
+      "published": "2026-12-06T19:53:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13427059/england-football-news-live-updates-schedule-and-analysis-of-thomas-tuchels-three-lions",
+      "image": "https://e1.365dm.com/25/09/1920x1080/skysports-england-tuchel-thomas_7014353.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-831983831adbf4036d6d",
+      "publisher": "ESPN",
+      "title": "Charlotte rolls past Cincinnati into club's first conference final",
+      "published": "2026-12-06T19:52:57Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401937455",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-6896c2194baf61f70c53",
+      "publisher": "Sky Sports",
+      "title": "Redknapp: Spurs starting to behave like a big club",
+      "published": "2026-12-06T19:50:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13620960/spurs-1-1-arsenal-jamie-redknapp-says-tottenham-behaving-like-a-big-club-as-roberto-de-zerbi-sees-signs-of-a-top-team",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tottenham-spurs-james-maddison_7426569.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4557c387734eb039d55d",
+      "publisher": "Sky Sports",
+      "title": "Man City latest: Mancini claims to 'not have problem' as judgement names him 325 times",
+      "published": "2026-12-06T19:45:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f559c3f6eb0463156176",
+      "publisher": "ESPN",
+      "title": "Sandro Tonali booking 'ridiculous' in north London derby - Gary Neville",
+      "published": "2026-12-06T19:25:24Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50704957/gary-neville-sandro-tonali-tottenham-arsenal",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756441_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6a3940559186b06886ef",
+      "publisher": "ESPN",
+      "title": "No 'guarantees' Mbappé will play in Madrid's UCL clash with Arsenal",
+      "published": "2026-12-06T19:10:17Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756439_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-7133d9a588080a1cc4cd",
+      "publisher": "ESPN",
+      "title": "Schalke 04 and Borussia Dortmund fans clash in the stands before Dortmund win derby",
+      "published": "2026-12-06T18:59:43Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50703946/schalke-dortmund-rivalry-german-bundesliga",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756402_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6b1138596b4bd50b0e69",
+      "publisher": "ESPN",
+      "title": "Premier League recap: Spurs, Arsenal share spoils in North London derby",
+      "published": "2026-12-06T18:56:49Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50678182/premier-league-live-updates-tottenham-arsenal-north-london-derby",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756406_2_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c2a0cc281a8a4c24eb69",
+      "publisher": "ESPN",
+      "title": "Arsenal held to 1-1 draw by Tottenham but Gunners go four points clear at the top",
+      "published": "2026-12-06T18:48:11Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879209",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756426_2_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6907975e4a98d2ec6f27",
+      "publisher": "ESPN",
+      "title": "Jack Wilshere hopes to face former club Arsenal at Luton in FA Cup",
+      "published": "2026-12-06T18:46:27Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50704403/jack-wilshere-luton-arsenal-fa-cup",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756412_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-386603c60dd77b2795e9",
+      "publisher": "Sky Sports",
+      "title": "Gabriel header denies Spurs north London derby win",
+      "published": "2026-12-06T18:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/tottenham-hotspur-vs-arsenal/report/559583",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gabriel-arsenal-premier-league_7426470.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-fc349ada8d2f1340e516",
+      "publisher": "Sky Sports",
+      "title": "Newcastle latest: Jaissle unhappy with referee inconsistencies after derby defeat",
+      "published": "2026-12-06T18:19:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-857c4e784c70a666abaf",
+      "publisher": "Sky Sports",
+      "title": "Home nations and ROI discover Euro 2028 qualifying opponents",
+      "published": "2026-12-06T18:05:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13620212/euro-2028-qualifying-draw-england-scotland-wales-northern-ireland-and-republic-of-ireland-discover-opponents",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-9b05399f8d7d8d75ee27",
+      "publisher": "Sky Sports",
+      "title": "Sunderland latest: Le Bris praises patched-up side after another Magpies win",
+      "published": "2026-12-06T18:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-49328ad642d187ade79d",
+      "publisher": "ESPN",
+      "title": "Mancini secretly stayed in Man City CEO's spare room, full decision on guilty verdicts reveals",
+      "published": "2026-12-06T17:47:31Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50703724/roberto-mancini-manchester-city-charges",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756383_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-35e30547babb719d6f83",
+      "publisher": "ESPN",
+      "title": "Dean Huijsen rescues a point for 10-man Real Madrid against Athletic Club",
+      "published": "2026-12-06T17:34:54Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401882785",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756382_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f0af0a1d8c7e94c460bd",
+      "publisher": "ESPN",
+      "title": "Keira Walsh: England 'expected' to win 2027 World Cup",
+      "published": "2026-12-06T17:26:59Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50703455/keira-walsh-england-world-cup-2027-brazil-lionesses",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756375_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f2cce70474c8cffedc93",
+      "publisher": "Sky Sports",
+      "title": "Fulham latest: Arbeloa bites lip over tackle on King",
+      "published": "2026-12-06T17:22:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-b7fff3182d53877f2ce5",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Phil Foden facing uncertain future at Man City",
+      "published": "2026-12-06T17:17:09Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50700920/transfer-rumors-news-phil-foden-man-city-bruno-fernandes",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756230_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-626448486afeb9e1735b",
+      "publisher": "ESPN",
+      "title": "Man City cheating scandal: What the Premier League's 958-page report tells us, and what it doesn't",
+      "published": "2026-12-06T17:08:34Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50702988/man-city-charges-premier-league-report",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756293_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-7caa6b01f5ba9cc68863",
+      "publisher": "Sky Sports",
+      "title": "Boos at Everton as Fulham level late through Tete",
+      "published": "2026-12-06T16:05:00Z",
+      "sourceUrl": "https://www.skysports.com/football/everton-vs-fulham/report/559578",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-kenny-tete-fulham_7426282.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-b334776dfb0e27ab3454",
+      "publisher": "Sky Sports",
+      "title": "Hume penalty sees Sunderland beat 10-man Newcastle again",
+      "published": "2026-12-06T16:05:00Z",
+      "sourceUrl": "https://www.skysports.com/football/newcastle-united-vs-sunderland/report/559581",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-trai-hume-sunderland_7426168.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-07635e490473922a6c1f",
+      "publisher": "Sky Sports",
+      "title": "Premier League releases full judgement behind Man City guilty verdict",
+      "published": "2026-12-06T13:50:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement",
+      "image": "",
+      "summary": ""
+    }
+  ]
+}

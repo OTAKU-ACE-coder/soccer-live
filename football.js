@@ -1,23 +1,24 @@
-import { lineupRows } from "./lineup-layout.js?v=a8ffaf528384";
-import { additionalPortraits } from "./football-media.js?v=a8ffaf528384";
-import { portraitCandidates } from "./portrait-sources.js?v=a8ffaf528384";
-import { playerStatus } from "./player-status.js?v=a8ffaf528384";
-import { competitionMark } from "./competition-marks.js?v=a8ffaf528384";
-import { buildReports, editorialStories } from "./newsroom.js?v=a8ffaf528384";
-import { collectAlerts, followsInterest } from "./news-alerts.js?v=a8ffaf528384";
-import { upcomingFixtures } from "./match-data.js?v=a8ffaf528384";
-import { getTheme, getThemeColors, setTheme, setThemeColors } from "./theme.js?v=a8ffaf528384";
-import { directoryResults, profileFacts } from "./football-directory.js?v=a8ffaf528384";
-import { API, TABLE_API, fetchJson, fetchLiveScore, getPlayerProfile, searchFootball } from "./api.js?v=a8ffaf528384";
-import { FeedFormatError } from "./feed-format.js?v=a8ffaf528384";
-import { aliases, asTeam, competition, contains, dateLabel, localDate, normalize, opponents, teamMatches } from "./football-format.js?v=a8ffaf528384";
-import { clubCrests, crest, crestSource, empty, materialIcon, node, safeUrl } from "./render.js?v=a8ffaf528384";
-import { matchesFollow, preferenceKey, readPreferences, savePreferences as storePreferences, updateFollowing } from "./follows.js?v=a8ffaf528384";
-import { createStandings, entriesOf, hasStandings } from "./standings.js?v=a8ffaf528384";
-import { createAlerts } from "./alerts.js?v=a8ffaf528384";
-import { createMatchday } from "./matchday.js?v=a8ffaf528384";
-import { fixtureCalendar } from "./matchday-data.js?v=a8ffaf528384";
-import { createPreferenceSync } from "./preference-sync.js?v=a8ffaf528384";
+import { lineupRows } from "./lineup-layout.js?v=87a75cb9a922";
+import { additionalPortraits } from "./football-media.js?v=87a75cb9a922";
+import { portraitCandidates } from "./portrait-sources.js?v=87a75cb9a922";
+import { playerStatus } from "./player-status.js?v=87a75cb9a922";
+import { competitionMark } from "./competition-marks.js?v=87a75cb9a922";
+import { originalStoryUrl, watchPublisherNews } from "./publisher-stories.js?v=87a75cb9a922";
+import { buildReports, editorialStories } from "./newsroom.js?v=87a75cb9a922";
+import { collectAlerts, followsInterest } from "./news-alerts.js?v=87a75cb9a922";
+import { upcomingFixtures } from "./match-data.js?v=87a75cb9a922";
+import { getTheme, getThemeColors, setTheme, setThemeColors } from "./theme.js?v=87a75cb9a922";
+import { directoryResults, profileFacts } from "./football-directory.js?v=87a75cb9a922";
+import { API, TABLE_API, fetchJson, fetchLiveScore, getPlayerProfile, searchFootball } from "./api.js?v=87a75cb9a922";
+import { FeedFormatError } from "./feed-format.js?v=87a75cb9a922";
+import { aliases, asTeam, competition, contains, dateLabel, localDate, normalize, opponents, teamMatches } from "./football-format.js?v=87a75cb9a922";
+import { clubCrests, crest, crestSource, empty, materialIcon, node, safeUrl } from "./render.js?v=87a75cb9a922";
+import { matchesFollow, preferenceKey, readPreferences, savePreferences as storePreferences, updateFollowing } from "./follows.js?v=87a75cb9a922";
+import { createStandings, entriesOf, hasStandings } from "./standings.js?v=87a75cb9a922";
+import { createAlerts } from "./alerts.js?v=87a75cb9a922";
+import { createMatchday } from "./matchday.js?v=87a75cb9a922";
+import { fixtureCalendar } from "./matchday-data.js?v=87a75cb9a922";
+import { createPreferenceSync } from "./preference-sync.js?v=87a75cb9a922";
 
 const $ = (id) => document.getElementById(id);
 const routes = ["home", "matches", "matchday", "news", "standings", "clubs", "saved", "alerts", "settings"];
@@ -55,6 +56,7 @@ const reportFeeds = new Map();
 const nationalTeamIds = new Set();
 const loadedNewsDates = new Map();
 let checkingNews = false;
+let publisherFeed = { updated: 0, stories: [] };
 let clubPageTeam;
 let clubPageKey = "";
 let tableRefresh;
@@ -273,9 +275,55 @@ function renderPlayerStatus(row, update) {
   row.replaceChildren(node("span", "Status", "player-status-label"), badge);
 }
 
-async function loadSearchStatuses(jobs, signal) {
-  for (let index = 0; index < jobs.length && !signal.aborted; index += 3) {
-    await Promise.all(jobs.slice(index, index + 3).map(job => job()));
+async function findConfirmedPlayer(result, signal) {
+  const directoryPlayer = {
+    id: result.id,
+    displayName: result.name,
+    headshot: result.logo ? { href: result.logo } : undefined,
+  };
+  let player = directoryPlayer;
+  try {
+    const { athlete } = await getPlayerProfile(result.id, signal);
+    if (String(athlete?.id) === result.id) {
+      player = { ...directoryPlayer, ...athlete, headshot: athlete.headshot || directoryPlayer.headshot };
+    }
+  } catch {
+    // An independently sourced status can still confirm a player if ESPN is unavailable.
+  }
+  if (signal.aborted) return null;
+  const status = playerStatus(player);
+  return status.kind === "unconfirmed" ? null : { player, status };
+}
+
+async function renderConfirmedPlayers(results, signal) {
+  const grid = $("player-search-grid");
+  const message = $("player-search-status");
+  if (!results.length) {
+    message.textContent = "No players found. Try the player’s full name.";
+    return;
+  }
+  message.textContent = "Checking player statuses…";
+  const portraits = await portraitIndex();
+  let count = 0;
+  for (let start = 0; start < results.length && !signal.aborted; start += 4) {
+    const batch = results.slice(start, start + 4);
+    const profiles = await Promise.all(batch.map(result => findConfirmedPlayer(result, signal)));
+    if (signal.aborted) return;
+    for (const profile of profiles) {
+      if (!profile) continue;
+      const card = playerCard({ ...profile.player, prioritizePhoto: count < 4 }, portraits);
+      const club = card.querySelector("small");
+      renderPlayerClub(club, profile.player);
+      const statusRow = node("span", undefined, "player-status-row");
+      renderPlayerStatus(statusRow, profile.status);
+      club.after(statusRow);
+      grid.append(card);
+      count++;
+    }
+    const checking = start + batch.length < results.length;
+    const total = count + (count === 1 ? " verified player" : " verified players");
+    message.textContent = checking ? total + " · Checking more…" :
+      count ? total : "No players with a confirmed status for this search.";
   }
 }
 
@@ -300,44 +348,8 @@ async function lookupFootball(term) {
     if (request.signal.aborted) return;
     directoryClubs = results.clubs;
     directoryState = "";
-    $("player-search-status").textContent = results.players.length
-      ? results.players.length + " player" + (results.players.length === 1 ? "" : "s") + " found"
-      : "No players found. Try the player’s full name.";
-    const index = results.players.length ? await portraitIndex() : null;
-    if (request.signal.aborted) return;
-    const statusJobs = [];
-    for (const [position, player] of results.players.entries()) {
-      const card = playerCard({
-        id: player.id,
-        displayName: player.name,
-        headshot: player.logo ? { href: player.logo } : undefined,
-        prioritizePhoto: position < 4,
-      }, index);
-      card.querySelector("small").textContent = player.leagueName || "View player profile";
-      const row = node("span", undefined, "player-status-row");
-      const update = playerStatus(player);
-      card.querySelector("small").after(row);
-      renderPlayerStatus(row, update);
-      if (update.kind !== "retired" && update.kind !== "injured") {
-        renderPlayerStatus(row, { kind: "unconfirmed", label: "Checking…" });
-      }
-      statusJobs.push(async () => {
-        try {
-          const { athlete } = await getPlayerProfile(player.id, request.signal);
-          if (!request.signal.aborted && row.isConnected) {
-            renderPlayerStatus(row, playerStatus(athlete));
-            renderPlayerClub(card.querySelector("small"), athlete);
-            if (!card.querySelector(".player-portrait img.is-ready")) {
-              card.querySelector(".player-portrait").replaceWith(playerPortrait(athlete, index, position < 4));
-            }
-          }
-        } catch {
-          if (!request.signal.aborted && row.isConnected) renderPlayerStatus(row, update);
-        }
-      });
-      $("player-search-grid").append(card);
-    }
-    void loadSearchStatuses(statusJobs, request.signal);
+    if (league) renderClubs();
+    await renderConfirmedPlayers(results.players, request.signal);
   } catch {
     if (request.signal.aborted) return;
     directoryState = "Wider directory unavailable";
@@ -519,7 +531,8 @@ function saveButton(story) {
 function storyImage(story) {
   const visual = node("div", undefined, "story-visual");
   const image = node("img", undefined, "story-image");
-  image.src = "assets/stadium.jpg";
+  image.src = story.publisher && safeUrl(story.image) || "assets/stadium.jpg";
+  image.addEventListener("error", () => { image.src = "assets/stadium.jpg"; }, { once: true });
   image.alt = "";
   image.loading = "lazy";
   visual.append(image);
@@ -534,7 +547,11 @@ function storyImage(story) {
 function storyMeta(story) {
   const meta = node("div", undefined, "story-meta");
   meta.append(node("span", story.category, "story-source"));
-  if (story.published) meta.append(node("time", dateLabel(story.published)));
+  if (story.published) {
+    const time = node("time", dateLabel(story.published));
+    time.dateTime = story.published;
+    meta.append(time);
+  }
   return meta;
 }
 
@@ -565,7 +582,11 @@ function renderNews() {
   const desk = $("stories");
   desk.replaceChildren();
   if (!visible.length) {
-    desk.append(empty("No articles found", "Try another coverage filter or clear your search."));
+    if (!publisherFeed.updated && ["headlines", "espn", "sky"].includes($("news-scope").value)) {
+      desk.append(empty("Waiting for publisher headlines", "Choose All football to browse match reports and analysis."));
+    } else {
+      desk.append(empty("No articles found", "Try another coverage filter or clear your search."));
+    }
   } else {
     const lead = storyCard(visible[0], true);
     const rail = node("aside", undefined, "news-latest");
@@ -580,9 +601,11 @@ function renderNews() {
     more.append(...visible.slice(1, view === "home" ? 4 : newsLimit).map(story => storyCard(story)));
     desk.append(lead, rail, more);
   }
-  $("news-status").textContent = sort === "personal"
-    ? "Match reports and analysis, prioritised for your clubs and searches."
-    : "Match reports and analysis, newest first.";
+  const selectedPublisher = { sky: "Sky Sports", espn: "ESPN" }[$("news-scope").value];
+  const updated = publisherFeed.sourceTimes?.[selectedPublisher] || publisherFeed.updated;
+  $("news-status").textContent = updated
+    ? "Publisher feed updated " + new Date(updated).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" })
+    : "Showing available football coverage.";
   $("more-news").hidden = view === "home" || visible.length <= newsLimit;
 }
 
@@ -601,9 +624,17 @@ function renderArticle() {
   const heading = node("header", undefined, "article-heading");
   heading.append(storyMeta(story), node("h1", story.title), node("p", story.summary, "article-deck"));
   const byline = node("div", undefined, "article-byline");
-  byline.append(node("span", story.score ? "Soccer Live Match Desk" : "Soccer Live Editorial"), saveButton(story));
+  byline.append(node("span", story.publisher || (story.score ? "Soccer Live Match Desk" : "Soccer Live Editorial")), saveButton(story));
   heading.append(byline);
   const body = node("div", undefined, "article-body");
+  const original = originalStoryUrl(story);
+  if (original) {
+    const source = node("a", "Read the full story on " + story.publisher + " ↗", "section-link");
+    source.href = original;
+    source.target = "_blank";
+    source.rel = "noopener noreferrer";
+    body.append(source);
+  }
   for (const paragraph of story.paragraphs) body.append(node("p", paragraph));
   if (story.score) body.append(node("p", "Match report generated from recorded scores and available match statistics.", "article-note"));
   if (story.credit) body.append(node("p", story.credit, "article-note"));
@@ -805,7 +836,7 @@ function fillClubNews(section, team) {
   const related = stories.filter(story =>
     (story.teams || []).some(item => String(item.id) === String(team.id)) ||
     teamMatches(team, story.title),
-  ).slice(0, 6);
+  ).sort((a, b) => Date.parse(b.published) - Date.parse(a.published)).slice(0, 6);
   section.replaceChildren(...(related.length
     ? related.map(story => storyLink(story, story.title, "dialog-story"))
     : [node("p", "No recent stories for this team yet.", "subtle")]));
@@ -961,10 +992,9 @@ async function loadData() {
   $("tables").replaceChildren();
   $("table-season").textContent = "";
   $("form-status").textContent = "";
-  $("stories").replaceChildren();
+  renderNews();
   $("mini-table").replaceChildren(node("p", "Loading table…", "subtle"));
   $("score-status").textContent = "Loading " + league.name + " matches…";
-  $("news-status").textContent = "Loading the latest stories…";
   $("table-status").textContent = "Loading standings…";
   const suffix = date ? "?dates=" + date.replaceAll("-", "") : "";
   const results = await Promise.allSettled([
@@ -1228,11 +1258,15 @@ window.addEventListener("storage", (event) => {
 });
 
 function storyFromFollowedClub(story) {
-  return (story.teams || []).some(team => follows(team));
+  return (story.teams || []).some(team => follows(team)) ||
+    Boolean(story.publisher && allTeams.some(team => follows(team) && teamMatches(team, story.title)));
 }
 
 function storyInScope(story) {
   const scope = $("news-scope").value;
+  if (scope === "headlines") return Boolean(story.publisher);
+  if (scope === "espn") return story.publisher === "ESPN";
+  if (scope === "sky") return story.publisher === "Sky Sports";
   if (scope === "competition") return story.leagueId === league?.id;
   if (scope === "international") return catalog.some(item => item.international && item.id === story.leagueId);
   if (scope === "ballon") return story.topic === "ballon-dor";
@@ -1241,7 +1275,7 @@ function storyInScope(story) {
 }
 
 function combinedStories() {
-  const combined = [...reportFeeds.values()].flat().concat(editorialStories, selectedMatchReports);
+  const combined = [...reportFeeds.values()].flat().concat(publisherFeed.stories, editorialStories, selectedMatchReports);
   return [...new Map(combined.map(story => [story.id, story])).values()];
 }
 
@@ -1371,12 +1405,12 @@ async function readPortraits(path) {
 
 function portraitIndex() {
   portraits ??= Promise.all([
-    readPortraits("player-portraits.json?v=a8ffaf528384"),
-    readPortraits("club-player-portraits.json?v=a8ffaf528384"),
-    readPortraits("player-local-portraits.json?v=a8ffaf528384"),
-    readPortraits("current-player-portraits.json?v=a8ffaf528384"),
-    readPortraits("portrait-fallbacks.json?v=a8ffaf528384"),
-    readPortraits("uefa-player-ids.json?v=a8ffaf528384"),
+    readPortraits("player-portraits.json?v=87a75cb9a922"),
+    readPortraits("club-player-portraits.json?v=87a75cb9a922"),
+    readPortraits("player-local-portraits.json?v=87a75cb9a922"),
+    readPortraits("current-player-portraits.json?v=87a75cb9a922"),
+    readPortraits("portrait-fallbacks.json?v=87a75cb9a922"),
+    readPortraits("uefa-player-ids.json?v=87a75cb9a922"),
   ]).then(([league, clubs, local, current, backups, uefa]) => ({ league, clubs, local, current, backups, uefa }));
   return portraits;
 }
@@ -1461,10 +1495,20 @@ async function openPlayerProfile(player, index) {
   heading.append(playerPicture, title);
   const status = node("p", "Loading player profile…", "data-status");
   status.setAttribute("role", "status");
-  content.append(heading, status);
+  const photos = node("a", "Photos on Google Images", "section-link");
+  const setPhotoSearch = person => {
+    const name = person.displayName || person.fullName;
+    const query = [name, person.team?.displayName, "football player portrait"].filter(Boolean).join(" ");
+    photos.href = "https://www.google.com/search?" + new URLSearchParams({ udm: "2", q: query });
+  };
+  setPhotoSearch(player);
+  photos.target = "_blank";
+  photos.rel = "noopener noreferrer";
+  content.append(heading, status, photos);
   showDialog(content);
   try {
     const { athlete } = await getPlayerProfile(player.id);
+    setPhotoSearch(athlete);
     if (!content.isConnected || !$("detail-dialog").open) return;
     title.textContent = athlete.displayName;
     const profilePhoto = safeUrl(athlete.headshot?.href || athlete.headshot?.url);
@@ -1639,8 +1683,9 @@ function renderClubSections(page, team) {
   });
   addSection("squad", "Squad", async () => {
     const [data, index] = await Promise.all([cachedMatchData(path + "/roster"), portraitIndex()]);
-    const players = (data.athletes || []).filter(player => player.displayName || player.fullName);
-    if (!players.length) return node("p", "No squad list is available for this club.", "subtle");
+    const players = (data.athletes || []).filter(player =>
+      (player.displayName || player.fullName) && playerStatus(player).kind !== "unconfirmed");
+    if (!players.length) return node("p", "No squad players with a confirmed status are available.", "subtle");
     return playerGrid(players, player => playerCard({ ...player, resolveLineupPhoto: true }, index));
   });
   addSection("news", "News", () => {
@@ -1729,10 +1774,16 @@ $("reset-theme-colors").addEventListener("click", () => saveCustomColors(true));
 window.addEventListener("soccer-theme-change", syncThemeOptions);
 syncThemeOptions();
 setRoute();
+watchPublisherNews(feed => {
+  publisherFeed = feed;
+  updateNewsAlerts();
+  renderClubNews();
+  if (requestedStory?.startsWith("wire-")) renderArticle();
+});
 try {
   const [response, badges] = await Promise.all([
-    fetch("football-catalog.json?v=a8ffaf528384"),
-    readPortraits("club-badges.json?v=a8ffaf528384"),
+    fetch("football-catalog.json?v=87a75cb9a922"),
+    readPortraits("club-badges.json?v=87a75cb9a922"),
   ]);
   for (const [id, path] of Object.entries(badges)) {
     const source = crestSource(path);
@@ -1810,7 +1861,7 @@ function showAccountLink(signedIn) {
 
 async function startAccount() {
   try {
-    const { createAuthClient } = await import("./auth-client.js?v=a8ffaf528384");
+    const { createAuthClient } = await import("./auth-client.js?v=87a75cb9a922");
     const client = await createAuthClient();
     let authRevision = 0;
     const verify = async () => {

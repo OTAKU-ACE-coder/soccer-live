@@ -1,0 +1,38 @@
+name: Refresh football headlines
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  push:
+    branches: [main]
+    paths: ['scripts/update-publisher-news.ps1', '.github/workflows/publisher-news.yml']
+permissions:
+  contents: write
+concurrency:
+  group: soccer-publisher-feed
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Select the feed branch
+        run: |
+          cp scripts/update-publisher-news.ps1 "$RUNNER_TEMP/refresh.ps1"
+          if git ls-remote --exit-code --heads origin news-feed; then
+            git fetch --depth=1 origin refs/heads/news-feed
+            git switch -c news-feed FETCH_HEAD
+          else
+            git switch -c news-feed
+          fi
+      - name: Read the publishers
+        shell: pwsh
+        run: '& "$env:RUNNER_TEMP/refresh.ps1"'
+      - name: Publish headlines
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/news/publisher-news.json
+          if ! git diff --cached --quiet; then git commit -m "Refresh football headlines"; fi
+          git push origin HEAD:refs/heads/news-feed

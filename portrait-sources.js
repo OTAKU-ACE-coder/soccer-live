@@ -1,4 +1,4 @@
-import { normalize } from "./football-format.js?v=a8ffaf528384";
+import { normalize } from "./football-format.js?v=87a75cb9a922";
 
 export function portraitSource(value) {
   if (typeof value !== "string") return "";

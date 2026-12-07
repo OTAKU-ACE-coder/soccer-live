@@ -1,4 +1,4 @@
-import { additionalClubBadges } from "./football-media.js?v=a8ffaf528384";
+import { additionalClubBadges } from "./football-media.js?v=87a75cb9a922";
 
 export function node(tag, text, className) {
   const result = document.createElement(tag);

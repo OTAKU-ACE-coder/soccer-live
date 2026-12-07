@@ -1,5 +1,5 @@
-import { playerStatus } from "./player-status.js?v=a8ffaf528384";
-import { normalize } from "./football-format.js?v=a8ffaf528384";
+import { playerStatus } from "./player-status.js?v=87a75cb9a922";
+import { normalize } from "./football-format.js?v=87a75cb9a922";
 
 const identifiers = { team: /(?:^|~)t:(\d{1,12})$/, player: /(?:^|~)a:(\d{1,12})$/ };
 const leagueSlug = /^[a-z0-9_.]{1,48}$/;

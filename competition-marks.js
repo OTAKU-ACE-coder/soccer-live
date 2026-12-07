@@ -1,4 +1,4 @@
-import { node } from "./render.js?v=a8ffaf528384";
+import { node } from "./render.js?v=87a75cb9a922";
 
 const sharedEmblems = {
   "caf.nations_qual": "caf.nations",

@@ -71,6 +71,10 @@ The lineup screenshot was captured on 18 November 2026.
 - The league table shows the last five completed matches in the selected competition, oldest to newest. Each mark includes the opponent, score and date.
 - Player portraits prioritize the currently published official club, UEFA, Premier League, Saudi Pro League and MLS photographs. Photos load directly from their publisher. A limited set of compact thumbnails covers slow sources, head-and-shoulders crops and selected player fallbacks. Credits are recorded in assets/players/current/sources.json. Old full-body cutouts and enlargement effects have been removed. Identity-checked fallbacks remain available where the official feeds lack a portrait.
 
+## Football headlines
+
+News opens with ESPN and Sky Sports football headlines. Use Coverage to pick a publisher, or choose All football for match reports as well. Each headline has a publisher, date and link to the original coverage. GitHub Actions fetches both publishers on a 15-minute schedule and writes the latest snapshot to the news-feed branch. Open tabs check for updates every three minutes and when you return.
+
 ## News alerts
 
 Open the bell to follow competitions or Ballon d’Or and choose which updates appear in your inbox. The app checks the supported competition score feeds every three minutes while the page is visible, and loads the previous two matchdays for international coverage. The International football newsroom filter shows reports from those competitions. Recent completed match reports and dated editorial stories can generate alerts. The inbox and unread counts are saved in the current browser. Ballon d’Or coverage comes from Soccer Live editorial articles added to the site.

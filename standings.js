@@ -1,7 +1,7 @@
-import { competitionMark } from "./competition-marks.js?v=a8ffaf528384";
-import { aliases, contains, dateLabel } from "./football-format.js?v=a8ffaf528384";
-import { crest, empty, node } from "./render.js?v=a8ffaf528384";
-import { recentResults } from "./match-data.js?v=a8ffaf528384";
+import { competitionMark } from "./competition-marks.js?v=87a75cb9a922";
+import { aliases, contains, dateLabel } from "./football-format.js?v=87a75cb9a922";
+import { crest, empty, node } from "./render.js?v=87a75cb9a922";
+import { recentResults } from "./match-data.js?v=87a75cb9a922";
 const $ = (id) => document.getElementById(id);
 
 export function entriesOf(data) {

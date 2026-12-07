@@ -1,7 +1,7 @@
-import { competitionMark } from "./competition-marks.js?v=a8ffaf528384";
-import { followsInterest } from "./news-alerts.js?v=a8ffaf528384";
-import { dateLabel } from "./football-format.js?v=a8ffaf528384";
-import { empty, materialIcon, node } from "./render.js?v=a8ffaf528384";
+import { competitionMark } from "./competition-marks.js?v=87a75cb9a922";
+import { followsInterest } from "./news-alerts.js?v=87a75cb9a922";
+import { dateLabel } from "./football-format.js?v=87a75cb9a922";
+import { empty, materialIcon, node } from "./render.js?v=87a75cb9a922";
 const $ = (id) => document.getElementById(id);
 
 export function createAlerts({ preferences, getStories, getCatalogue, storyLink, savePreferences, renderNews }) {
