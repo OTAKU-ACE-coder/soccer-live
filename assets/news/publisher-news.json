@@ -1,15 +1,60 @@
 {
-  "updatedAt": "2026-12-07T00:39:28Z",
+  "updatedAt": "2026-12-07T09:05:51Z",
   "sourceTimes": {
-    "ESPN": "2026-12-07T00:39:28Z",
-    "Sky Sports": "2026-12-07T00:39:28Z"
+    "ESPN": "2026-12-07T09:05:51Z",
+    "Sky Sports": "2026-12-07T09:05:51Z"
   },
   "articles": [
+    {
+      "id": "wire-b6be30460773343e2ced",
+      "publisher": "ESPN",
+      "title": "BBC Sports Personality of the Year 2026: Harry Kane, Amy Hunt lead contenders",
+      "published": "2026-12-07T09:00:54Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50712351/bbc-sports-personality-year-kane-mcilroy",
+      "image": "https://a.espncdn.com/photo/2026/1112/r1745005_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-993ddc90fd498f144fdf",
+      "publisher": "Sky Sports",
+      "title": "Send in your questions for Ref Watch at 11am!",
+      "published": "2026-12-07T07:35:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-670433d8281fce5bb71c",
+      "publisher": "ESPN",
+      "title": "Stats: Bruno 10 only behind Rooney 18, Raphinha 100, Guirassy 9 beats Kane and Schick",
+      "published": "2026-12-07T06:57:00Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50710845/stats-bruno-fernandes-10-wayne-rooney-18-raphinha-100-guirassy-9-harry-kane-schick",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755925_608x342_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-a0d6b0fbb151b192c258",
+      "publisher": "ESPN",
+      "title": "A-League Men Stocks: Melbourne bracing for Man City cheating repercussions",
+      "published": "2026-12-07T02:20:45Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50709041/aleague-men-stocks-matchday-6-melbourne-man-city-cheating",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756675_1295x729_16-9.png",
+      "summary": ""
+    },
+    {
+      "id": "wire-98ea8b2e974cf5bd78a6",
+      "publisher": "ESPN",
+      "title": "Müller double inspires Vancouver comeback to oust Arena's Quakes",
+      "published": "2026-12-07T02:05:03Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401937447",
+      "image": "",
+      "summary": ""
+    },
     {
       "id": "wire-6225b72f59a93d9da1ce",
       "publisher": "ESPN",
       "title": "St. Louis continues dream run, beats Dallas to reach conference final",
-      "published": "2026-12-06T23:43:06Z",
+      "published": "2026-12-07T01:40:09Z",
       "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401937600",
       "image": "",
       "summary": ""
@@ -21,15 +66,6 @@
       "published": "2026-12-06T23:41:37Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50708428/aleague-melbourne-executive-pearce-premier-league-rort",
       "image": "https://a.espncdn.com/photo/2026/1206/r1756616_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5ee2c592d02061b71b61",
-      "publisher": "Sky Sports",
-      "title": "Euro latest: Another Real red in Athletic draw as Atleti lose 11-goal thriller vs Betis",
-      "published": "2026-12-06T22:45:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-      "image": "",
       "summary": ""
     },
     {
@@ -276,15 +312,6 @@
       "summary": ""
     },
     {
-      "id": "wire-9b05399f8d7d8d75ee27",
-      "publisher": "Sky Sports",
-      "title": "Sunderland latest: Le Bris praises patched-up side after another Magpies win",
-      "published": "2026-12-06T18:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-49328ad642d187ade79d",
       "publisher": "ESPN",
       "title": "Mancini secretly stayed in Man City CEO's spare room, full decision on guilty verdicts reveals",
@@ -294,57 +321,21 @@
       "summary": ""
     },
     {
+      "id": "wire-5e6ac7889d8bd290a701",
+      "publisher": "Sky Sports",
+      "title": "Man Utd latest: Fan group defends Carrington protest",
+      "published": "2026-12-06T17:45:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
+      "summary": ""
+    },
+    {
       "id": "wire-35e30547babb719d6f83",
       "publisher": "ESPN",
       "title": "Dean Huijsen rescues a point for 10-man Real Madrid against Athletic Club",
       "published": "2026-12-06T17:34:54Z",
       "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401882785",
       "image": "https://a.espncdn.com/photo/2026/1206/r1756382_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f0af0a1d8c7e94c460bd",
-      "publisher": "ESPN",
-      "title": "Keira Walsh: England 'expected' to win 2027 World Cup",
-      "published": "2026-12-06T17:26:59Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50703455/keira-walsh-england-world-cup-2027-brazil-lionesses",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756375_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f2cce70474c8cffedc93",
-      "publisher": "Sky Sports",
-      "title": "Fulham latest: Arbeloa bites lip over tackle on King",
-      "published": "2026-12-06T17:22:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-b7fff3182d53877f2ce5",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Phil Foden facing uncertain future at Man City",
-      "published": "2026-12-06T17:17:09Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50700920/transfer-rumors-news-phil-foden-man-city-bruno-fernandes",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756230_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-626448486afeb9e1735b",
-      "publisher": "ESPN",
-      "title": "Man City cheating scandal: What the Premier League's 958-page report tells us, and what it doesn't",
-      "published": "2026-12-06T17:08:34Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50702988/man-city-charges-premier-league-report",
-      "image": "https://a.espncdn.com/photo/2026/1206/r1756293_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7caa6b01f5ba9cc68863",
-      "publisher": "Sky Sports",
-      "title": "Boos at Everton as Fulham level late through Tete",
-      "published": "2026-12-06T16:05:00Z",
-      "sourceUrl": "https://www.skysports.com/football/everton-vs-fulham/report/559578",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-kenny-tete-fulham_7426282.jpg",
       "summary": ""
     },
     {
@@ -362,6 +353,33 @@
       "title": "Premier League releases full judgement behind Man City guilty verdict",
       "published": "2026-12-06T13:50:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13620767/premier-league-releases-full-written-reasons-of-man-city-charges-guilty-verdict-judgement",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-8ec9b92303216c712111",
+      "publisher": "Sky Sports",
+      "title": "Man City charges LIVE! Reaction as full judgement released",
+      "published": "2026-12-06T13:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-a32b4203865c15a43d7b",
+      "publisher": "Sky Sports",
+      "title": "Inside the Man Utd protests: What happened at Carrington?",
+      "published": "2026-12-06T08:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13619524/inside-the-manchester-united-protests-what-really-happened-at-carrington-training-ground-to-force-the-delay-to-the-coventry-game",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-manchester-united_7425850.png",
+      "summary": ""
+    },
+    {
+      "id": "wire-a37cf7ea091c4c435dfe",
+      "publisher": "Sky Sports",
+      "title": "Man Utd protests explained: Background, impact and what's next",
+      "published": "2026-12-05T20:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13620538/man-utd-protests-why-chaotic-scenes-represent-significant-development-for-clubs-ownership",
       "image": "",
       "summary": ""
     }
