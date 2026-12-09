@@ -1,17 +1,287 @@
 {
-  "updatedAt": "2026-12-09T04:55:13Z",
+  "updatedAt": "2026-12-09T18:52:38Z",
   "sourceTimes": {
-    "ESPN": "2026-12-09T04:55:13Z",
-    "Sky Sports": "2026-12-09T04:55:13Z"
+    "ESPN": "2026-12-09T18:52:38Z",
+    "Sky Sports": "2026-12-09T18:52:38Z"
   },
   "articles": [
     {
-      "id": "wire-0cd6485236a5cb58b926",
+      "id": "wire-f07019efa4f8506f1859",
       "publisher": "ESPN",
-      "title": "Transfer rumors, news: Man United, Chelsea keen on Como's Martin Baturina",
-      "published": "2026-12-09T02:11:32Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757474_1296x729_16-9.jpg",
+      "title": "Champions League live updates: Arsenal vs. Real Madrid, Liverpool vs. Porto",
+      "published": "2026-12-09T18:02:17Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/1207/r1756928_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-a0a5a9cb7acf69f14812",
+      "publisher": "Sky Sports",
+      "title": "Arsenal vs Real Madrid build-up LIVE!",
+      "published": "2026-12-09T18:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/arsenal-vs-real-madrid/live/577696",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-arsenal_7419836.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e0ca08a37b89895c825c",
+      "publisher": "ESPN",
+      "title": "Man City wronged by Arsenal goal and Viktor Gyökeres handball appeal - KMI panel",
+      "published": "2026-12-09T17:49:48Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50730607/man-city-arsenal-gyokeres-var",
+      "image": "https://a.espncdn.com/photo/2026/1129/r1753107_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-652a51cc516101e189b4",
+      "publisher": "ESPN",
+      "title": "Christian Eriksen retires at 34: 'My decision, no doctor told me to stop'",
+      "published": "2026-12-09T17:48:05Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50731010/christian-eriksen-retires-man-united-tottenham-denmark",
+      "image": "https://a.espncdn.com/photo/2025/0922/r1549371_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-fc349ada8d2f1340e516",
+      "publisher": "Sky Sports",
+      "title": "Newcastle latest: Livramento injury update revealed",
+      "published": "2026-12-09T17:45:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-dee9601f0924576fee42",
+      "publisher": "ESPN",
+      "title": "Dani Alves acquittal upheld by Supreme Court after sexual assault conviction",
+      "published": "2026-12-09T17:44:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50731453/dani-alves-acquittal-upheld-barcelona",
+      "image": "https://a.espncdn.com/photo/2024/0325/r1309852_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6497153126d49d502d71",
+      "publisher": "Sky Sports",
+      "title": "Norwich head coach Clement diagnosed with pancreatic cancer",
+      "published": "2026-12-09T17:10:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13622008/norwich-head-coach-philippe-clement-diagnosed-with-pancreatic-cancer",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-philippe-clement_7426874.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-3330832f93387d967393",
+      "publisher": "Sky Sports",
+      "title": "Liverpool vs Porto team news with Van Dijk not in squad LIVE!",
+      "published": "2026-12-09T17:05:00Z",
+      "sourceUrl": "https://www.skysports.com/football/liverpool-vs-fc-porto/live/577700",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-f0d0003bcf4f4da4c6af",
+      "publisher": "Sky Sports",
+      "title": "Former Liverpool director makes Glazer Man Utd sale prediction as share prices increase",
+      "published": "2026-12-09T16:50:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13621941/former-liverpool-chief-christian-purslow-believes-the-glazer-family-want-to-sell-man-utd-in-2027",
+      "image": "https://e1.365dm.com/25/06/1920x1080/skysports-omar-berrada-avram-glazer_6944165.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-8ec9b92303216c712111",
+      "publisher": "Sky Sports",
+      "title": "Burnham under pressure to release details of meetings with senior Man City executives",
+      "published": "2026-12-09T16:43:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13593363/man-city-charges-latest-live-updates-appeal-news-and-reaction-after-guilty-verdict-from-independent-commission",
+      "image": "https://e1.365dm.com/26/09/1920x1080/skysports-andy-burnham-pm-prime-minister_7365106.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-168c79eab6eef11b7f97",
+      "publisher": "ESPN",
+      "title": "Messi meets Harry Potter, makes surprise appearance in new HBO series trailer",
+      "published": "2026-12-09T16:17:29Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50732137/messi-harry-potter-hbo-new-series-inter-miami",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757706_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5984311f80964d28d828",
+      "publisher": "Sky Sports",
+      "title": "McInnes questions 'outrage' after penalty and VAR drama in Hibs win",
+      "published": "2026-12-09T16:17:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13621981/rangers-boss-derek-mcinnes-questions-outrage-after-penalty-and-var-drama-in-hibs-win-ahead-of-league-cup-final",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rangers-hibernian_7428910.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-43842651ccfa22d2beda",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Man United, Liverpool eye Spurs left back Destiny Udogie",
+      "published": "2026-12-09T16:01:19Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50729877/transfer-rumors-news-man-united-liverpool-spurs-udogie",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757612_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-3e75cda8c02660c28fde",
+      "publisher": "ESPN",
+      "title": "2026-27 ASEAN Club Championship: Fixtures, results, standings, how to watch",
+      "published": "2026-12-09T15:57:07Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50070775/2026-27-asean-club-championship-fixtures-results-standings-how-watch",
+      "image": "https://a.espncdn.com/photo/2026/0930/r1724115_1296x729_16-9.png",
+      "summary": ""
+    },
+    {
+      "id": "wire-968cceb9472ffa4da315",
+      "publisher": "ESPN",
+      "title": "Tampines Rovers' ASEAN resilience hints at challenge to Lion City Sailors",
+      "published": "2026-12-09T15:37:43Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50732131/tampines-rovers-challenge-lion-city-sailors",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757709_1012x570_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-844871d3296865f475c1",
+      "publisher": "ESPN",
+      "title": "2027 Women's World Cup Power Rankings: USWNT doesn't have favorites tag",
+      "published": "2026-12-09T15:08:59Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50722859/2027-women-world-cup-draw-power-rankings-uswnt",
+      "image": "https://a.espncdn.com/photo/2026/1208/soc_world-cup-rankings_16x9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5e6ac7889d8bd290a701",
+      "publisher": "Sky Sports",
+      "title": "Man Utd latest: Poch is not a magician but we are improving, says De Ligt",
+      "published": "2026-12-09T13:22:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-30ce6bea86901d6c22d4",
+      "publisher": "Sky Sports",
+      "title": "Eriksen announces retirement at 34",
+      "published": "2026-12-09T12:52:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+      "image": "https://e0.365dm.com/26/06/1920x1080/skysports-football-christian-eriksen_7268524.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-269275cbeaffc60c0393",
+      "publisher": "ESPN",
+      "title": "Emi Martínez blasts Birmingham: 'A cemetery, very ugly'",
+      "published": "2026-12-09T12:10:49Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50730919/emi-martinez-aston-villa-birmingham-chelsea-argentina",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757646_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-620baf0f9cb920dbe17e",
+      "publisher": "ESPN",
+      "title": "Matthijs de Ligt: Mauricio Pochettino 'not a magician,' needs time",
+      "published": "2026-12-09T12:00:35Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50730579/matthijs-de-ligt-mauricio-pochettino-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757631_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-cdd9c395cdeda536a42e",
+      "publisher": "ESPN",
+      "title": "Man United said Harry Kane, Declan Rice 'too old, too much' - Steve McClaren",
+      "published": "2026-12-09T10:48:25Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50730499/man-united-harry-kane-declan-rice-steve-mcclaren",
+      "image": "https://a.espncdn.com/photo/2026/0618/r1675359_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6b756eb95a9d031af201",
+      "publisher": "ESPN",
+      "title": "Man United warned by Leipzig's Antonio Nusa: 'Crazy it ended 1-1' after 28 shots",
+      "published": "2026-12-09T10:44:51Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50730554/man-united-leipzig-antonio-nusa-28-shots",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-4f3e8ba568c64e23daa8",
+      "publisher": "Sky Sports",
+      "title": "Panel unanimously rules Man City wrongly denied penalty after Gyokeres handball",
+      "published": "2026-12-09T10:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13621840/man-city-should-have-been-awarded-penalty-vs-arsenal-after-viktor-gyokeres-handball-rules-key-match-incidents-panel",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-viktor-gyokeres-arsenal_7420439.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c57ee0bcb212fa00a9c2",
+      "publisher": "ESPN",
+      "title": "Raphinha praises Erling Haaland, hopes to play alongside 'global icon'",
+      "published": "2026-12-09T10:23:36Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50730510/raphinha-erling-haaland-barcelona-manchester-city",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757622_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-93b5fc5e9481bd32cfc9",
+      "publisher": "Sky Sports",
+      "title": "Man City's attacking drop-off proving costly",
+      "published": "2026-12-09T09:33:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-erling-haaland-man-city_7428269.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-670d1c4e050b204e46eb",
+      "publisher": "ESPN",
+      "title": "Who has the most Champions League goals, assists all time?",
+      "published": "2026-12-09T09:11:29Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/43810752/who-most-champions-league-goals-assists-all",
+      "image": "https://a.espncdn.com/photo/2018/0411/r355065_608x342_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-35b00e85628d79dbf796",
+      "publisher": "ESPN",
+      "title": "Man United new 100,000-seat stadium unaffected by relegation - Lord Coe",
+      "published": "2026-12-09T08:06:03Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50729832/man-united-old-trafford-lord-coe",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757607_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-836f9db562ebe9edf66e",
+      "publisher": "Sky Sports",
+      "title": "Arteta meets Mourinho having won in England the 'Jose way'",
+      "published": "2026-12-09T08:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13621267/arsenal-vs-real-madrid-mikel-arteta-meets-jose-mourinho-with-similar-coaching-philosophies-clashing-in-the-champions-league",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-2312bddba57ebb83daba",
+      "publisher": "ESPN",
+      "title": "FIFA Women's Top 50 World Rankings: December 2026",
+      "published": "2026-12-09T06:49:28Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/47276683/fifa-womens-top-50-world-rankings",
+      "image": "https://a.espncdn.com/photo/2025/1211/r1588115_608x342_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-822a04bc6d6e4ed3f437",
+      "publisher": "Sky Sports",
+      "title": "CL talking points: Lewis-Skelly must play for Arsenal, can Barcola make amends?",
+      "published": "2026-12-09T06:27:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13621154/champions-league-talking-points-arsenal-must-turn-to-myles-lewis-skelly-and-can-liverpools-bradley-barcola-make-amends-for-his-chelsea-red",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-myles-lewis-skelly_7320052.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-8c5fe9caafd9f3060532",
+      "publisher": "ESPN",
+      "title": "Melbourne City refuse to be distracted by Manchester City saga: 'Business as usual'",
+      "published": "2026-12-09T05:06:42Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50728747/melbourne-city-distracted-manchester-city-simon-pearce",
+      "image": "https://a.espncdn.com/photo/2026/1209/r1757595_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -21,24 +291,6 @@
       "published": "2026-12-09T01:09:14Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic",
       "image": "https://a.espncdn.com/photo/2026/1208/r1757510_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-750c4336911813032e7e",
-      "publisher": "ESPN",
-      "title": "Man United arrive early for RB Leipzig match in response to fan protests",
-      "published": "2026-12-09T01:05:53Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50724003/man-united-rb-leipzig-champions-league-fan-protests-delay",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757362_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-ad3db3bdc888a88fa02f",
-      "publisher": "ESPN",
-      "title": "Cristiano Ronaldo denied 989th goal by apologetic Al Nassr teammate",
-      "published": "2026-12-09T00:11:21Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50725642/cristiano-ronaldo-al-nassr-goal-teammate-sorry",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757480_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -78,15 +330,6 @@
       "summary": ""
     },
     {
-      "id": "wire-670d1c4e050b204e46eb",
-      "publisher": "ESPN",
-      "title": "Who has the most Champions League goals, assists all time?",
-      "published": "2026-12-08T23:50:54Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/43810752/who-most-champions-league-goals-assists-all",
-      "image": "https://a.espncdn.com/photo/2018/0411/r355065_608x342_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-aa83fdddb9a10eee308f",
       "publisher": "ESPN",
       "title": "Man City's Enzo Fernández: If I score against Chelsea, I won't celebrate",
@@ -123,192 +366,12 @@
       "summary": ""
     },
     {
-      "id": "wire-c8ff0f03ab1774e55f4c",
-      "publisher": "ESPN",
-      "title": "Højlund appears to shush manager Allegri after scoring in Napoli win",
-      "published": "2026-12-08T23:14:27Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50725514/hojlund-shush-allegri-napoli-win",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757475_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-2a047e5d76a927eb734d",
-      "publisher": "ESPN",
-      "title": "Scott Parker felt 'anxiety' in stadium as West Ham's Championship woes deepened",
-      "published": "2026-12-08T23:02:29Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50725850/scott-parker-west-ham-middlesbrough-anxiety-championship",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757494_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-211e5b170b7798ac44e0",
-      "publisher": "ESPN",
-      "title": "Champions League recap: Barça defeat Man City, Bayern fall at home to Slavia",
-      "published": "2026-12-08T22:51:43Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757442_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5e6ac7889d8bd290a701",
-      "publisher": "Sky Sports",
-      "title": "Man Utd latest: Longest run without a clean sheet for 62 years",
-      "published": "2026-12-08T22:50:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4b8e869b471adce6156c",
-      "publisher": "Sky Sports",
-      "title": "Villa latest: 'We were the better team,' say McGinn and Goretzka after PSG draw",
-      "published": "2026-12-08T22:33:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-41e28aba7c36365e3c9a",
-      "publisher": "Sky Sports",
-      "title": "EFL latest: Baffled Morrison seeking clarity over West Brom penalty U-turn",
-      "published": "2026-12-08T22:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-west-brom-championship_7428399.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-4557c387734eb039d55d",
       "publisher": "Sky Sports",
       "title": "Man City latest: Maresca admits City have to be more clinical after Barca defeat",
       "published": "2026-12-08T22:30:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5e3632ec617a8703b887",
-      "publisher": "Sky Sports",
-      "title": "Papers: Liverpool 'increasingly likely' to re-sign defender",
-      "published": "2026-12-08T22:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13621710/liverpool-transfer-news-reds-increasingly-likely-to-re-sign-jarell-quansah-from-bayer-leverkusen-paper-talk",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-e701d0a5adfe8c5ab35b",
-      "publisher": "ESPN",
-      "title": "Man City chief Ferran Soriano issues defiant response to damning report",
-      "published": "2026-12-08T22:24:13Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50724243/man-city-ceo-ferran-soriano-premier-league-report-financial",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757390_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-c153713b4bfb0f1a91a8",
-      "publisher": "ESPN",
-      "title": "PSG stun Aston Villa with late Pacho goal to rescue draw",
-      "published": "2026-12-08T22:15:11Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401915286",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757455_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-a6a3cb8a37ca890ec813",
-      "publisher": "ESPN",
-      "title": "Man United's leaky defense strikes again in home draw with Leipzig",
-      "published": "2026-12-08T22:13:55Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401915371",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757453_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f21ca9a26d10a24a4cde",
-      "publisher": "ESPN",
-      "title": "Barcelona top UCL table after Raphinha seals win over Man City",
-      "published": "2026-12-08T22:11:35Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401915285",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757440_1024x576_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-6e966370ebd4ae95f333",
-      "publisher": "ESPN",
-      "title": "Wrexham's surge continues with win over Charlton",
-      "published": "2026-12-08T22:00:22Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401880105",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757433_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-04b8ca7a2a72e2353a53",
-      "publisher": "Sky Sports",
-      "title": "Late PSG leveller denies Villa memorable win",
-      "published": "2026-12-08T22:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/aston-villa-vs-paris-saint-germain/report/577688",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-psg-villa_7428282.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-2048ef64d712f0097410",
-      "publisher": "Sky Sports",
-      "title": "Raphinha fires Barcelona to statement victory over Man City",
-      "published": "2026-12-08T22:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/barcelona-vs-manchester-city/report/577689",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-raphinha-barcelona_7428276.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-35872283fab875b9c29a",
-      "publisher": "Sky Sports",
-      "title": "Man Utd battle to valiant draw with RB Leipzig despite conceding 28 shots",
-      "published": "2026-12-08T22:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/manchester-united-vs-rb-leipzig/report/577691",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-man-utd-bruno-fernandes_7428207.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-19b59bfd5a5df709f765",
-      "publisher": "Sky Sports",
-      "title": "Lankshear nets free-kick as Boro win at struggling West Ham",
-      "published": "2026-12-08T21:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/west-ham-united-vs-middlesbrough/report/560732",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-75fba90b37846a6123ad",
-      "publisher": "Sky Sports",
-      "title": "Jose's medal joke with Bernardo Silva over 2018 Premier League title",
-      "published": "2026-12-08T21:10:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13621684/man-city-verdicts-jose-mourinho-jokes-bernardo-silva-can-give-me-his-medal-if-club-stripped-of-2018-premier-league-title",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-5f989c2909f079537be1",
-      "publisher": "ESPN",
-      "title": "Sources: Ex-Galaxy, Ireland star Robbie Keane top candidate for NYCFC coach job",
-      "published": "2026-12-08T21:01:26Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50723774/nycfc-robbie-keane-coach-head-coach-mls",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757415_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9a4dd2789a5b37e9a9b5",
-      "publisher": "ESPN",
-      "title": "Lionel Messi has his own Barbie: Inter Miami star joins Kenbassador Collection",
-      "published": "2026-12-08T20:36:06Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50724347/lionel-messi-barbie-kenbassador",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757367_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-d226c1d5b16db71d897a",
-      "publisher": "ESPN",
-      "title": "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
-      "published": "2026-12-08T20:33:02Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50723998/mourinho-kylian-mbappe-injury-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1107/r1742631_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -321,102 +384,12 @@
       "summary": ""
     },
     {
-      "id": "wire-1857af9657c235e20836",
+      "id": "wire-d19404073bb5a3d409e1",
       "publisher": "Sky Sports",
-      "title": "Leaders Wolves win; Boro win at West Ham - Championship highlights",
-      "published": "2026-12-08T18:50:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13621602/west-ham-vs-middlesbrough-live-championship-match-updates-score-stream-and-free-highlights",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-will-lankshear-middlesbrough_7428213.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-16ed9a448e1bd0664fc7",
-      "publisher": "Sky Sports",
-      "title": "How Man City plan to appeal verdicts",
-      "published": "2026-12-08T17:11:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13621616/man-city-findings-premier-league-club-set-to-argue-they-should-be-cleared-of-all-financial-charges",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-machester-city-man-city_7428113.png",
-      "summary": ""
-    },
-    {
-      "id": "wire-372ee537462aca9f70cc",
-      "publisher": "Sky Sports",
-      "title": "The emails that first revealed how Man City planned to falsify their accounts",
-      "published": "2026-12-08T17:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13621588/man-city-charges-the-emails-that-first-revealed-how-club-planned-to-falsify-their-accounts",
-      "image": "https://e1.365dm.com/26/09/1920x1080/skysports-manchester-city-man-city_7365014.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-49efae91d93a07efbf6f",
-      "publisher": "ESPN",
-      "title": "Arsenal's Arteta sidesteps questions about Vinícius Júnior ahead of Real Madrid clash",
-      "published": "2026-12-08T15:42:52Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50722349/arsenal-vinicius-junior-real-madrid-transfer-rumours",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757261_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-430e870ef7f1b0040ca6",
-      "publisher": "ESPN",
-      "title": "Alisson confirms Liverpool contract talks, says club want him to stay",
-      "published": "2026-12-08T14:59:41Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50722249/alisson-liverpool-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/0212/r1614409_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-217b2c61cb83192206b9",
-      "publisher": "ESPN",
-      "title": "Liverpool's Giovanni Leoni feels 'positive' after first return to action in 14 months",
-      "published": "2026-12-08T14:41:38Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50722129/giovanni-leoni-liverpool-italy-acl-injury-updates",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757239_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-08fb2549a982a87e652e",
-      "publisher": "Sky Sports",
-      "title": "Liverpool latest: Alisson reiterates desire to extend contract",
-      "published": "2026-12-08T14:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-8e85631291f26e5e63f4",
-      "publisher": "ESPN",
-      "title": "Man United fan group: No protest before Leipzig game",
-      "published": "2026-12-08T12:43:15Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50721399/man-united-fan-group-protest-leipzig",
-      "image": "https://a.espncdn.com/photo/2026/1207/r1756781_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5ce8827d50b1ae12d117",
-      "publisher": "ESPN",
-      "title": "Man United's attack is better than Arsenal's - Paul Merson",
-      "published": "2026-12-08T12:32:06Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50721205/man-united-arsenal-paul-merson",
-      "image": "https://a.espncdn.com/photo/2026/1126/r1751637_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-2e9ecb9f8c4de6d7ca20",
-      "publisher": "ESPN",
-      "title": "Declan Rice: Arsenal's Champions League final defeat still 'hurts'",
-      "published": "2026-12-08T12:08:33Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50721289/arsenal-declan-rice-new-contract-champions-league",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757189_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-40f16fbb49157d147782",
-      "publisher": "ESPN",
-      "title": "China, South Korea lead 8 Asian countries backing Infantino FIFA reelection",
-      "published": "2026-12-08T11:54:44Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50721263/china-south-korea-8-asian-countries-fifa-infantino",
-      "image": "https://a.espncdn.com/photo/2026/1015/r1731163_1296x729_16-9.jpg",
+      "title": "How Bellingham has improved under Mourinho",
+      "published": "2026-12-08T19:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13616419/jude-bellingham-under-jose-mourinho-real-madrid-star-has-improved-under-the-legendary-portuguese-coach-but-why",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jude-bellingham-real-madrid_7427877.jpg",
       "summary": ""
     },
     {
@@ -429,21 +402,21 @@
       "summary": ""
     },
     {
-      "id": "wire-871c7059cca1b751ecfe",
+      "id": "wire-5349b4e584a972569b62",
       "publisher": "Sky Sports",
-      "title": "Rice signs new Arsenal contract until 2031",
-      "published": "2026-12-08T10:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13519251/declan-rice-contract-arsenal-midfielder-extends-deal-at-premier-league-champions-until-2031-with-option-of-further-year",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-declan-rice-arsenal_7427659.jpg",
+      "title": "Merson: Arsenal attack isn't scary - even Man Utd's is more ruthless!",
+      "published": "2026-12-08T08:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13621258/arsenals-attack-doesnt-scare-you-and-mikel-arteta-should-be-knighted-for-winning-premier-league-with-it-says-paul-merson",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-merson-says_7426937.jpg",
       "summary": ""
     },
     {
-      "id": "wire-e28d13b5403f207e439e",
+      "id": "wire-b70afe2e8c285bb1fa09",
       "publisher": "Sky Sports",
-      "title": "West Ham latest: Parker on Boro loss - 'The main concern is the lack of belief'",
-      "published": "2026-12-04T23:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg",
+      "title": "Stoke have won the joint-most league games in top four divisions - is this their season?",
+      "published": "2026-12-07T10:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13612835/stoke-city-mark-robins-potters-in-championship-promotion-race-is-this-finally-the-season-they-secure-premier-league-return",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7417744.jpg",
       "summary": ""
     }
   ]
