@@ -1,386 +1,386 @@
 {
-  "updatedAt": "2026-12-12T08:51:58Z",
+  "updatedAt": "2026-12-13T00:48:33Z",
   "sourceTimes": {
-    "ESPN": "2026-12-12T08:51:58Z",
-    "Sky Sports": "2026-12-12T08:51:58Z"
+    "ESPN": "2026-12-13T00:48:33Z",
+    "Sky Sports": "2026-12-13T00:48:33Z"
   },
   "articles": [
     {
-      "id": "wire-8eab404d1918f1803fd0",
+      "id": "wire-57a1dced93bfb00a94a3",
       "publisher": "ESPN",
-      "title": "2027 Women's World Cup match schedule: Fixtures, preview coverage",
-      "published": "2026-12-12T08:51:53Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50752317/2027-fifa-women-world-cup-fixtures-schedule-match",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758822_1296x729_16-9.jpg",
+      "title": "Ex-Bolivia international smacks referee in face after getting red card",
+      "published": "2026-12-13T00:08:21Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50764588/bolivia-referee-assault-gabriel-valverde-blooming-aurora",
+      "image": "https://a.espncdn.com/photo/2023/1107/r1249898_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-415aa63646d19518ccba",
+      "id": "wire-bf42426d48c8cf965dad",
       "publisher": "ESPN",
-      "title": "Philippines face United States, Sweden, Republic of Ireland at Women's World Cup",
-      "published": "2026-12-12T05:14:32Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50756758/fifa-women-world-cup-philippines-uswnt-group-h",
-      "image": "https://a.espncdn.com/photo/2026/1212/r1758895_1296x729_16-9.jpg",
+      "title": "Mamelodi Sundowns beat Palmeiras on penalties to set up PSG Intercontinental Cup final",
+      "published": "2026-12-12T23:37:36Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50763126/mamelodi-sundowns-palmeiras-intercontinental-cup-psg",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759154_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-bfec78988da96452b120",
-      "publisher": "ESPN",
-      "title": "U.S. with 'score to settle' as Sweden awaits again at Women's World Cup",
-      "published": "2026-12-12T03:43:20Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50754295/womens-world-cup-draw-2027-usa-sweden-group-emma-hayes",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758777_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-04ec7dba84700b424584",
-      "publisher": "ESPN",
-      "title": "Wrexham boss 'almost lost for words' with referee as unbeaten run ends",
-      "published": "2026-12-11T23:53:07Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50755676/wrexham-phil-parkinson-referee-bolton-wanderers-championship",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758863_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-80f7edf2166543b9c03a",
-      "publisher": "ESPN",
-      "title": "Enzo Fernández: 'Didn't hesitate for a second' to leave Chelsea for Man City",
-      "published": "2026-12-11T23:41:35Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50755622/enzo-fernandez-enzo-maresca-man-city",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758852_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-70e395b4071615bd1ef8",
-      "publisher": "ESPN",
-      "title": "Wrexham's 7-game unbeaten run ended by loss at in-form Bolton",
-      "published": "2026-12-11T23:26:16Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401880099",
+      "id": "wire-4ded9f2ca9264a41351f",
+      "publisher": "Sky Sports",
+      "title": "Spurs latest: De Zerbi accepts blame for Tottenham forwards' struggles",
+      "published": "2026-12-12T22:41:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "",
       "summary": ""
     },
     {
-      "id": "wire-f5dbf749820efc5a51de",
+      "id": "wire-c30d55813788c8eba7f0",
       "publisher": "Sky Sports",
-      "title": "'Not sure how he gets games!' - Parkinson criticises ref after Wrexham denied pen",
-      "published": "2026-12-11T23:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13622866/wrexham-phil-parkinson-criticises-referee-gavin-ward-after-penalty-appeal-controversially-turned-down-in-defeat-to-bolton",
+      "title": "Papers: Arsenal put eight forwards on shortlist but Vini Jr off the table",
+      "published": "2026-12-12T22:10:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13623224/arsenal-transfer-news-real-madrid-star-vinicius-jr-off-the-table-as-club-draw-up-eight-man-january-shortlist-of-forward-targets-paper-talk",
       "image": "",
       "summary": ""
     },
     {
-      "id": "wire-04dd65566a1f71129029",
+      "id": "wire-a01b0b01c04bb6074a10",
       "publisher": "ESPN",
-      "title": "England 2027 Women's World Cup draw: Lionesses to play Denmark, Colombia, Morocco",
-      "published": "2026-12-11T22:41:57Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50752603/england-2027-womens-world-cup-draw-denmark-colombia",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758690_1296x729_16-9.jpg",
+      "title": "Harry Kane: I hit Lionel Messi and Cristiano Ronaldo's level thanks to José Mourinho",
+      "published": "2026-12-12T22:08:31Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50761712/harry-kane-jose-mourinho-messi-ronaldo",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759072_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-e63aac33eda673b936e6",
+      "id": "wire-d5784edfdaa2a85c864b",
       "publisher": "ESPN",
-      "title": "2027 Women's World Cup: USWNT to face familiar foe Sweden after tough draw",
-      "published": "2026-12-11T22:00:51Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50752386/2027-womens-world-cup-draw-usa-sweden-brazil-group-stage",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758699_1296x729_16-9.jpg",
+      "title": "Man City, Chelsea play out six-goal draw featuring VAR drama and bizarre own goal",
+      "published": "2026-12-12T22:08:05Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759118_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-69fc49b676273c6b2f14",
+      "id": "wire-4557c387734eb039d55d",
       "publisher": "Sky Sports",
-      "title": "Iling-Junior fires Bolton past Wrexham - and to fourth straight win",
-      "published": "2026-12-11T22:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/bolton-wanderers-vs-wrexham/report/560739",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-samuel-iling-junior_7430878.jpg",
+      "title": "Man City latest: Things haven't gone our way, says Anderson",
+      "published": "2026-12-12T21:55:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg",
       "summary": ""
     },
     {
-      "id": "wire-aa92e851fac7680d3a50",
+      "id": "wire-fc18e21dc673a1744c32",
       "publisher": "ESPN",
-      "title": "England coach Wiegman 'excited' for 'tough' 2027 Women's World Cup draw",
-      "published": "2026-12-11T21:52:38Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50754810/sarina-wiegman-england-2027-women-world-cup-draw",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758812_1296x729_16-9.jpg",
+      "title": "Enzo Maresca backs Erling Haaland despite costly misses in Chelsea draw",
+      "published": "2026-12-12T21:51:38Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50763322/enzo-maresca-erling-haaland-chelsea",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759098_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-1770d61a0bf26b4b11b2",
-      "publisher": "ESPN",
-      "title": "U.S. teen Sullivan 'blown away' by Man City star Cherki's endorsement",
-      "published": "2026-12-11T21:36:05Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50754657/cavan-sullivan-usa-soccer-man-city-rayan-cherki",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758807_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-44a45a95bac0f5eb1269",
-      "publisher": "ESPN",
-      "title": "Draw reaction: Analyzing USWNT's Women's World Cup group opponents",
-      "published": "2026-12-11T21:32:08Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50751957/uswnt-world-cup-draw-group-usa-sweden-womens-opponents",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758724_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-a7e89af4870faa76b6d0",
-      "publisher": "ESPN",
-      "title": "2027 Women's World Cup predictions: Group-by-group takeaways, must-see games",
-      "published": "2026-12-11T21:18:56Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50733088/2027-womens-world-cup-draw-group-predictions-analysis",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758757_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-35e0fd95c23ec33d97e6",
-      "publisher": "ESPN",
-      "title": "Matildas draw reigning champions Spain in Women's World Cup draw",
-      "published": "2026-12-11T21:12:29Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50753541/matildas-spain-malawi-argentina-women-world-cup-group-c",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758747_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-a31ac0234651801f98a9",
+      "id": "wire-62611e87a03f6d12930a",
       "publisher": "Sky Sports",
-      "title": "Arsenal rediscover clinical edge in post-Slegers Everton thrashing",
-      "published": "2026-12-11T21:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13622624/everton-1-4-arsenal-the-gunners-dominate-in-first-wsl-game-since-renee-slegers-sacking",
+      "title": "Gary Neville on Rogers and Palmer",
+      "published": "2026-12-12T21:49:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13623223/gary-neville-says-chelsea-duo-cole-palmer-and-morgan-rogers-must-build-on-man-city-goals-after-difficult-week",
       "image": "",
       "summary": ""
     },
     {
-      "id": "wire-7861be86f2f0e5f90144",
+      "id": "wire-84ae578eb8aafdf5e3f2",
       "publisher": "ESPN",
-      "title": "World Cup winner Hugo Lloris retires from soccer after 3 seasons with LAFC",
-      "published": "2026-12-11T20:48:48Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50753414/world-cup-winner-hugo-lloris-retires-3-seasons-lafc",
-      "image": "https://a.espncdn.com/photo/2025/1204/r1584904_1296x729_16-9.jpg",
+      "title": "Barcelona's Hansi Flick: It was love at first sight with Raphinha",
+      "published": "2026-12-12T21:41:46Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50763495/hansi-flick-raphinha-barcelona",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759167_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-99bd405ed3ec273403c8",
+      "id": "wire-5f988be7fb42af9680dc",
       "publisher": "ESPN",
-      "title": "Transfer rumors, news: Arsenal eye Real Betis winger Abde Ezzalzouli",
-      "published": "2026-12-11T20:42:32Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50750245/transfer-rumors-news-man-united-chelsea-antonio-rudiger",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758783_1296x729_16-9.jpg",
+      "title": "Man City and Chelsea refuse to 'cry' about VAR after dramatic draw",
+      "published": "2026-12-12T21:37:51Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50763442/man-city-chelsea-var-premier-league-maresca-alonso-anderson",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759168_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-3b8b21cc4700f4df3558",
+      "id": "wire-39758b2a9898dc4dadac",
       "publisher": "ESPN",
-      "title": "Andy Burnham publishes Man City records detailing 54 events during time as mayor",
-      "published": "2026-12-11T20:38:39Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50753950/andy-burnham-man-city-54-events",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758760_1296x729_16-9.jpg",
+      "title": "Late drama, VAR controversy and goals aplenty: Man City-Chelsea had it all",
+      "published": "2026-12-12T21:31:02Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759147_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-c0df2018ae279471616f",
+      "id": "wire-4f42556461f8d5a30253",
       "publisher": "ESPN",
-      "title": "2027 Women's World Cup: Ireland can compete with 'world-class' USWNT, says boss",
-      "published": "2026-12-11T19:55:45Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50752962/women-world-cup-draw-ireland-uswnt",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758704_1296x729_16-9.jpg",
+      "title": "Cristiano Ronaldo goal tracker: Road to 1,000 career goals",
+      "published": "2026-12-12T21:28:41Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/46751020/cristiano-ronaldo-goal-tracker-road-1000-career-goals",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759162_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-24755fb46bb3296457a4",
+      "id": "wire-cc871189969973e7d379",
       "publisher": "ESPN",
-      "title": "Julen Lopetegui exits as Qatar coach amid links to Roberto Martinez",
-      "published": "2026-12-11T19:55:22Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50754028/qatar-coach-julen-lopetegui-roberto-martinez",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758767_1296x729_16-9.jpg",
+      "title": "Transfer rumors, news: Erling Haaland wants Barcelona if Man City exit happens",
+      "published": "2026-12-12T21:09:08Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50758796/transfer-rumors-news-erling-haaland-barcelona-man-city",
+      "image": "https://a.espncdn.com/photo/2026/1206/r1756321_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-fc87e16c5a1354570c8d",
+      "id": "wire-675d1d14861e46eac8f5",
+      "publisher": "ESPN",
+      "title": "Morgan Rogers explains handcuffs celebration with Cole Palmer after hotel incident",
+      "published": "2026-12-12T21:01:26Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50762950/cole-palmer-morgan-rogers-chelsea",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759152_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-993b7009f72f47279e9a",
       "publisher": "Sky Sports",
-      "title": "Burnham met with Man City officials at 54 events",
-      "published": "2026-12-11T18:50:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13622299/andy-burnham-no-10-releases-details-of-54-events-where-prime-minister-met-with-man-city-officials-while-mayor-of-manchester",
+      "title": "Chelsea latest: Rogers explains his and Palmer's goal celebration",
+      "published": "2026-12-12T20:35:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-cbfdbe8bf7a8b261757d",
+      "publisher": "ESPN",
+      "title": "Steve Cherundolo reveals ongoing talks but defers decision on USMNT future",
+      "published": "2026-12-12T20:32:51Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50761157/steve-cherundolo-usmnt-permanent-coach-jamaica",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759036_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-bf5aadcb617dcd3cf756",
+      "publisher": "ESPN",
+      "title": "Premier League recap: Manchester City draw with Chelsea after frantic end",
+      "published": "2026-12-12T20:07:31Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759122_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-fdc55afdc1b871e4641e",
+      "publisher": "ESPN",
+      "title": "Scott Parker: 'Humongous pressure' lifted after West Ham win over Bristol City",
+      "published": "2026-12-12T20:04:57Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50762335/scott-parker-west-ham-bristol-city",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759109_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e0b912cf2ed4fdaa2651",
+      "publisher": "ESPN",
+      "title": "Andoni Iraola unconcerned by Liverpool goal drought, boos after Leeds draw",
+      "published": "2026-12-12T20:02:46Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50762260/andoni-iraola-liverpool-leeds-boos",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759102_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5ee2c592d02061b71b61",
+      "publisher": "Sky Sports",
+      "title": "Jesus scores twice as Barcelona thrash Malaga",
+      "published": "2026-12-12T20:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jesus-gabriel-barcelona_7431681.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-8917e358c37ceda621cb",
+      "publisher": "Sky Sports",
+      "title": "Man City and Chelsea share dramatic draw as VAR takes centre stage again",
+      "published": "2026-12-12T20:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-morgan-rogers-cole-palmer_7431618.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-0f5be21c1fc873645879",
+      "publisher": "ESPN",
+      "title": "Gabriel Jesus scores brace as Barcelona rout Málaga for 10th straight win",
+      "published": "2026-12-12T19:58:55Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401882770",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759126_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4f01fc2b36dd370847f8",
+      "publisher": "ESPN",
+      "title": "Levi Colwill own goal sees Man City snatch point from Chelsea in thriller",
+      "published": "2026-12-12T19:49:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401878742",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759111_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-58cd3aa1085f70b8a906",
+      "publisher": "Sky Sports",
+      "title": "Leeds latest: Merson says Leeds looking good to qualify for Europe",
+      "published": "2026-12-12T19:15:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13353569/leeds-united-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-leeds-club-blog_7326700.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-25e7ddb1facbb20db9fd",
+      "publisher": "ESPN",
+      "title": "Gary O'Neil addresses Ipswich future after being taunted by own fans vs. Newcastle",
+      "published": "2026-12-12T19:11:38Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50762166/gary-oneil-ipswich-newcastle",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759096_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-08fb2549a982a87e652e",
+      "publisher": "Sky Sports",
+      "title": "Liverpool latest: Szoboszlai says Reds must do better in final third",
+      "published": "2026-12-12T18:47:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-31730e464d3b6511307b",
+      "publisher": "ESPN",
+      "title": "PSG go 11 points clear in Ligue 1 with straightforward derby win over Paris FC",
+      "published": "2026-12-12T18:41:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401876370",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759081_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-95baaad9d6e9c8f8ad56",
+      "publisher": "ESPN",
+      "title": "Cristiano Ronaldo scores goal No. 989, adds assist as Al Nassr go level at the top",
+      "published": "2026-12-12T18:32:14Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50761904/cristiano-ronaldo-goal-989-al-nassr-al-shabab",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759079_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-8cf4c48d58e807c0d12b",
+      "publisher": "ESPN",
+      "title": "Liverpool miss chance to put pressure on rivals as Leeds battle for 0-0 draw",
+      "published": "2026-12-12T18:01:34Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401878743",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759039_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-b2d0261258cb0214ddc8",
+      "publisher": "Sky Sports",
+      "title": "Boos heard at Anfield as Liverpool held to goalless draw by Leeds",
+      "published": "2026-12-12T17:25:00Z",
+      "sourceUrl": "https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-e8f5d6a4ae5576ddd4fb",
+      "publisher": "ESPN",
+      "title": "Virgil van Dijk streak over! Liverpool captain misses Leeds tie, ends 53-game run",
+      "published": "2026-12-12T17:21:13Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50760364/virgil-van-dijk-streak-liverpool-leeds-injured",
+      "image": "https://a.espncdn.com/photo/2026/1211/r1758602_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-3f836fdbbc058c3519d0",
+      "publisher": "Sky Sports",
+      "title": "Mukasa and Pablo see West Ham past Bristol City",
+      "published": "2026-12-12T17:15:00Z",
+      "sourceUrl": "https://www.skysports.com/football/west-ham-united-vs-bristol-city/report/560748",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-af68ece2428f4b15dbbe",
+      "publisher": "ESPN",
+      "title": "Newcastle bounce back from derby loss to pile pressure on Ipswich's Gary O'Neil",
+      "published": "2026-12-12T17:06:46Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401878744",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759038_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-16f97236a6fc4258d662",
+      "publisher": "Sky Sports",
+      "title": "Ipswich blown away inside 10 minutes by Newcastle",
+      "published": "2026-12-12T17:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/ipswich-town-vs-newcastle-united/report/559590",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-newscastle-ipswich_7431343.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-191306d80303a3923817",
+      "publisher": "Sky Sports",
+      "title": "Lewis-Potter shines as Brentford cruise to win at Fulham",
+      "published": "2026-12-12T17:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/fulham-vs-brentford/report/559588",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-keane-lewis-potter_7431546.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9de0115120dd33ed3e3d",
+      "publisher": "ESPN",
+      "title": "Anthony Gordon reveals struggles with 'challenging' late kickoffs at Barcelona",
+      "published": "2026-12-12T16:46:25Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50761016/anthony-gordon-barcelona",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759030_1296x729_16-9.jpg",
       "summary": ""
     },
     {
       "id": "wire-b2847f8638e8e46a7ec9",
       "publisher": "ESPN",
       "title": "England's 2027 Women's World Cup to-do list: Five issues Sarina Wiegman must solve",
-      "published": "2026-12-11T18:48:19Z",
+      "published": "2026-12-12T16:08:42Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50732461/england-world-cup-do-list-sarina-wiegman",
       "image": "https://a.espncdn.com/photo/2026/1209/r1757735_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-2895da32dc8684848b4a",
+      "id": "wire-248ffdb86e76a8788ff3",
       "publisher": "ESPN",
-      "title": "2027 FIFA Women's World Cup: Format, groups, who has qualified",
-      "published": "2026-12-11T18:46:23Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/48983407/everything-need-know-2027-womens-world-cup-format-qualified-more",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1756021_1296x729_16-9.jpg",
+      "title": "Ivan Toney slams controversial offside as Al Ahli denied winner: 'Must be new rule'",
+      "published": "2026-12-12T15:49:09Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50760644/ivan-toney-al-ahli-al-ittihad",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759011_1296x729_16-9.jpg",
       "summary": ""
     },
     {
-      "id": "wire-7263e5aea689a371d062",
-      "publisher": "ESPN",
-      "title": "2027 Women's World Cup draw recap: USWNT get Philippines, Ireland, Sweden",
-      "published": "2026-12-11T18:41:20Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50717362/2027-womens-world-cup-draw-live-updates-uswnt",
-      "image": "https://a.espncdn.com/photo/2026/1211/r1758721_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-b83d28ee044d4e5beca3",
-      "publisher": "ESPN",
-      "title": "Ollie Watkins bags twice as Al Hilal draw with Al Kholood",
-      "published": "2026-12-11T18:33:47Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50753268/ollie-watkins-al-hilal-saudi-pro-league",
-      "image": "https://a.espncdn.com/photo/2026/1209/r1757907_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-3eb5d0e7451e23fec5c9",
+      "id": "wire-e1a04c6872fa876b96d6",
       "publisher": "Sky Sports",
-      "title": "Fernandez pays tribute to Maresca ahead of Chelsea reunion",
-      "published": "2026-12-11T17:10:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13622733/enzo-fernandez-praises-man-city-boss-enzo-maresca-ahead-of-their-reunion-with-former-club-chelsea",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-enzo-maresca-fernandez_7430597.jpg",
+      "title": "Chelsea thrash London City to go five points clear at top of WSL",
+      "published": "2026-12-12T15:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/chelsea-women-vs-london-city-lionesses/report/575834",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-wieke-kaptein-chelsea_7431132.jpg",
       "summary": ""
     },
     {
-      "id": "wire-5e6ac7889d8bd290a701",
+      "id": "wire-6c1d873e73c217f8e51c",
       "publisher": "Sky Sports",
-      "title": "Man Utd latest: Pochettino backs Rashford to shine and hails 'priceless' Bruno",
-      "published": "2026-12-11T14:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-993b7009f72f47279e9a",
-      "publisher": "Sky Sports",
-      "title": "Chelsea latest: Lacroix returns as Alonso opens up on January transfer plans",
-      "published": "2026-12-11T13:58:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "title": "Boro go top after Wolves held; Cardiff thrash Southampton - EFL highlights",
+      "published": "2026-12-12T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13622874/stoke-vs-west-brom-live-championship-match-updates-score-stream-and-free-highlights",
       "image": "",
       "summary": ""
     },
     {
-      "id": "wire-21370df9f2f4812b2223",
+      "id": "wire-e28d13b5403f207e439e",
       "publisher": "Sky Sports",
-      "title": "Pochettino embracing Man Utd chaos as signs of progress emerge",
-      "published": "2026-12-11T12:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13622310/mauricio-pochettino-how-man-utd-boss-is-embracing-chaos-and-showing-signs-of-progress-amid-fan-unrest",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-reporter-notebook_7429586.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-08fb2549a982a87e652e",
-      "publisher": "Sky Sports",
-      "title": "Liverpool latest: Iraola on Van Dijk fitness and 'huge' players missing vs Leeds",
-      "published": "2026-12-11T11:01:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7be9c1ddc046001d3899",
-      "publisher": "Sky Sports",
-      "title": "'The title is still up for grabs' - Jacquet on Liverpool life and Van Dijk help",
-      "published": "2026-12-11T10:38:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13622648/jeremy-jacquet-interview-liverpool-defender-reveals-why-hes-settled-into-life-at-anfield-so-well-including-the-help-from-virgil-van-dijk",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-premier-league-jeremy-jacquet_7314615.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-6b11b55bc37c461e7a84",
-      "publisher": "Sky Sports",
-      "title": "Robertson's Man City education helping him excel in new role at Cardiff",
-      "published": "2026-12-11T10:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13622320/alex-robertson-exclusive-cardiff-city-midfielder-on-flourishing-in-his-new-role-under-brian-barry-murphy",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-4557c387734eb039d55d",
-      "publisher": "Sky Sports",
-      "title": "Man City latest: Maresca coy on reasons for Chelsea exit",
-      "published": "2026-12-11T09:25:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-b97c4b7816207a5fdaf6",
-      "publisher": "Sky Sports",
-      "title": "How close are London City to challenging the WSL elite?",
-      "published": "2026-12-11T09:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13621320/how-close-are-london-city-lionesses-to-challenging-womens-super-league-elite-clubs-chelsea-manchester-city-and-arsenal",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-london-city-lionesses_7429962.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-03d16c0a0362f9b9f31a",
-      "publisher": "Sky Sports",
-      "title": "Premier League predictor - play and see how the table could look!",
-      "published": "2026-12-11T08:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-b9ec7607b1bf9590650c",
-      "publisher": "Sky Sports",
-      "title": "Calm, balance & line-breaking passing: What Nyoni brings to Liverpool's midfield",
-      "published": "2026-12-11T08:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13621935/trey-nyoni-how-liverpool-midfielder-has-become-integral-to-andoni-iraolas-side",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7428862.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-867ddda96e812b57710f",
-      "publisher": "Sky Sports",
-      "title": "PL Predictions: How will your team fare this weekend?",
-      "published": "2026-12-10T18:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13621754/premier-league-predictions-jones-knows-best-bets-manchester-city-vs-chelsea-arsenal-vs-bournemouth-and-more",
-      "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-dad9c682269bd08ca474",
-      "publisher": "Sky Sports",
-      "title": "Why has Liverpool's uptick stalled under Iraola?",
-      "published": "2026-12-10T15:50:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13622308/why-have-liverpool-not-kicked-on-under-andoni-iraola-after-manchester-united-thrashing-in-november",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-graphic-liverpool_7429655.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f8c1008ca28220921947",
-      "publisher": "Sky Sports",
-      "title": "Morrison on two decades at West Brom: 'It just shows you how quickly time flies'",
-      "published": "2026-12-10T10:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13621880/james-morrison-interview-west-brom-boss-on-his-near-20-years-at-the-club-and-their-upturn-this-season",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-james-morrison-west-brom_7428697.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-3a34a439f3ba884f197e",
-      "publisher": "Sky Sports",
-      "title": "How tactical change could help Palmer shine on Man City return",
-      "published": "2026-12-09T10:24:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13621845/chelseas-cole-palmer-is-benefitting-from-a-tactical-change-which-could-help-him-star-on-return-to-man-city",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-palmer-chelsea-rogers_7428682.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-93b5fc5e9481bd32cfc9",
-      "publisher": "Sky Sports",
-      "title": "Man City's attacking drop-off proving costly",
-      "published": "2026-12-09T09:33:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13621820/man-city-attacking-stats-have-dropped-off-and-cost-them-in-recent-premier-league-and-champions-league-run",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-erling-haaland-man-city_7428269.jpg",
+      "title": "West Ham latest:  Parker admits 'humongous pressure' lifted after win",
+      "published": "2026-12-11T17:45:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg",
       "summary": ""
     }
   ]
