@@ -1,10 +1,217 @@
 {
-  "updatedAt": "2026-12-18T07:22:45Z",
+  "updatedAt": "2026-12-18T14:21:04Z",
   "sourceTimes": {
-    "ESPN": "2026-12-18T07:22:45Z",
-    "Sky Sports": "2026-12-18T07:22:45Z"
+    "ESPN": "2026-12-18T14:21:04Z",
+    "Sky Sports": "2026-12-18T14:21:04Z"
   },
   "articles": [
+    {
+      "id": "wire-9eb2ab079bf2eb9c58c8",
+      "publisher": "Sky Sports",
+      "title": "Arsenal latest: Arteta confirms Odegaard contract talks",
+      "published": "2026-12-18T13:55:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-08fb2549a982a87e652e",
+      "publisher": "Sky Sports",
+      "title": "Liverpool latest: Iraola defends Isak form and explains midfield conundrum",
+      "published": "2026-12-18T13:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-301f749225f7dcc6faa6",
+      "publisher": "Sky Sports",
+      "title": "Arsenal, Chelsea and Man City discover WCL knockout opponents",
+      "published": "2026-12-18T12:35:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13625225/arsenal-chelsea-and-man-city-discover-womens-champions-league-knockout-round-opponents",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-4ded9f2ca9264a41351f",
+      "publisher": "Sky Sports",
+      "title": "Tottenham latest: Spurs have right to match future Lankshear offers",
+      "published": "2026-12-18T12:20:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-7d0ec8b1e2f545b58e59",
+      "publisher": "ESPN",
+      "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
+      "published": "2026-12-18T12:18:51Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-151982add792998aa50c",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
+      "published": "2026-12-18T12:18:12Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758087_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-1c1ca6f67791fe3591d1",
+      "publisher": "ESPN",
+      "title": "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out",
+      "published": "2026-12-18T12:03:23Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/0816/r1702464_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-8b00e3a7b2629d745c03",
+      "publisher": "ESPN",
+      "title": "Enzo Maresca: Man City uncertainty won't impact January transfers",
+      "published": "2026-12-18T11:58:44Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817425/enzo-maresca-man-city-january-transfers",
+      "image": "https://a.espncdn.com/photo/2026/1202/r1754783_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d26283f2c92ac333c1fc",
+      "publisher": "Sky Sports",
+      "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
+      "published": "2026-12-18T11:47:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-b4fbc53e020dcc36642e",
+      "publisher": "ESPN",
+      "title": "Carlos Tevez: 'Special' Lionel Messi told me 'I'll be there' for farewell match",
+      "published": "2026-12-18T11:44:03Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817002/carlos-tevez-lionel-messi-farewell",
+      "image": "https://a.espncdn.com/photo/2025/0416/r1479483_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d928f57d352a4b3fb764",
+      "publisher": "Sky Sports",
+      "title": "Poch: Man Utd still more attractive than 90 per cent of clubs",
+      "published": "2026-12-18T11:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13625264/mauricio-pochettino-says-manchester-united-still-more-attractive-for-new-players-than-90-per-cent-of-clubs-in-the-world",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-29991c8c94221977a444",
+      "publisher": "Sky Sports",
+      "title": "Maresca: Appeal process will not impact players wanting to join in January",
+      "published": "2026-12-18T10:50:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13625253/man-city-transfer-news-enzo-maresca-says-appeal-over-premier-league-charges-will-not-impact-players-wanting-to-join-in-january-window",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-enzo-maresca-man-city_7436415.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-409e2f5f60b5369e1e53",
+      "publisher": "ESPN",
+      "title": "Beer at Real Madrid and Barcelona? LaLiga chief wants ban ended",
+      "published": "2026-12-18T10:44:00Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761512_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4557c387734eb039d55d",
+      "publisher": "Sky Sports",
+      "title": "Man City latest: Haaland is tired, he deserved midweek rest - Maresca",
+      "published": "2026-12-18T10:10:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f3bb5d6d3cc6dddb709e",
+      "publisher": "ESPN",
+      "title": "Ollie Watkins in bust-up with Crysencio Summerville, dragged away by manager",
+      "published": "2026-12-18T10:02:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50816814/ollie-watkins-crysencio-summerville-al-hilal",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761509_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-8cfd3ce4654c9997d59c",
+      "publisher": "ESPN",
+      "title": "Rio Ferdinand's son Tate named on Brighton bench for first time",
+      "published": "2026-12-18T09:50:42Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50816672/rio-ferdinand-tate-brighton-debut",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761505_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-fa9d5147d70c1eebf423",
+      "publisher": "ESPN",
+      "title": "Hearts lost the title to Celtic and their manager to Rangers. Can they contend again?",
+      "published": "2026-12-18T09:43:25Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50800972/hearts-scottish-title-heartbreak-celtic-rangers",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761307_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-39f793d1cf3cc0950904",
+      "publisher": "ESPN",
+      "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
+      "published": "2026-12-18T09:02:44Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
+      "image": "https://a.espncdn.com/photo/2026/1210/261216_soc_women-top-50_16x9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-528cec7710a82628e35d",
+      "publisher": "Sky Sports",
+      "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
+      "published": "2026-12-18T09:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7435328.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5267b5af94fc210088b5",
+      "publisher": "ESPN",
+      "title": "Top 50 USMNT players, ranked by club performance: Which Americans end 2026 in form?",
+      "published": "2026-12-18T08:56:51Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50805080/ranked-top-50-usmnt-players-club-form-2026-performance-index",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761049_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4c0aa60c747a80e30fd8",
+      "publisher": "ESPN",
+      "title": "For Vancouver, more than just MLS Cup is at stake -- so is the Whitecaps' future",
+      "published": "2026-12-18T08:52:31Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50813380/mls-cup-vancouver-whitecaps-relocation-savethecaps",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761408_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-2cadb04ef0a1de693ab1",
+      "publisher": "Sky Sports",
+      "title": "Fergie, freedom and a Flower of Evil - but did Cantona say it?",
+      "published": "2026-12-18T08:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13624546/eric-cantona-documentary-man-utd-legend-on-search-for-freedom-and-how-sir-alex-fergusons-backing-helped-discover-his-best",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-5e6ac7889d8bd290a701",
+      "publisher": "Sky Sports",
+      "title": "Man Utd latest: Poch reveals Rashford talks after nightclub incident",
+      "published": "2026-12-18T08:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-a4c660ad5716b0f00fbd",
       "publisher": "ESPN",
@@ -12,15 +219,6 @@
       "published": "2026-12-18T01:13:12Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
       "image": "https://a.espncdn.com/photo/2026/0827/r1707823_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-846397d86377b1f474ef",
-      "publisher": "Sky Sports",
-      "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
-      "published": "2026-12-17T23:52:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
-      "image": "",
       "summary": ""
     },
     {
@@ -78,15 +276,6 @@
       "summary": ""
     },
     {
-      "id": "wire-53f47c196baacebcb670",
-      "publisher": "Sky Sports",
-      "title": "Hearts win at Pafos to progress to Conference League play-offs",
-      "published": "2026-12-17T22:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/pafos-vs-hearts/report/577988",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-heart_7436177.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-8c9044b26d9f125b1416",
       "publisher": "ESPN",
       "title": "Brighton scrape through in Conference League after Panathinaikos draw",
@@ -107,7 +296,7 @@
     {
       "id": "wire-9bb5486e43b0f99fa885",
       "publisher": "Sky Sports",
-      "title": "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+      "title": "Carabao Cup semis confirmed as four HUGE fixture pile-ups revealed",
       "published": "2026-12-17T22:21:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13624995/carabao-cup-semi-final-draw-everton-play-man-city-liverpool-draw-crystal-palace-in-last-four",
       "image": "https://e0.365dm.com/26/08/1920x1080/skysports-carabao-cup-trophy_7311954.jpg",
@@ -120,24 +309,6 @@
       "published": "2026-12-17T22:00:43Z",
       "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401932186",
       "image": "https://a.espncdn.com/photo/2026/1217/r1761340_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f17bb7a2127aa9172af0",
-      "publisher": "Sky Sports",
-      "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
-      "published": "2026-12-17T21:55:00Z",
-      "sourceUrl": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-bf1dcbd085550c964ca1",
-      "publisher": "Sky Sports",
-      "title": "Brighton into Conference League last 16 after draw at Panathinaikos",
-      "published": "2026-12-17T21:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/panathinaikos-vs-brighton-and-hove-albion/report/577989",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-brighton-fc_7436047.jpg",
       "summary": ""
     },
     {
@@ -159,156 +330,12 @@
       "summary": ""
     },
     {
-      "id": "wire-993b7009f72f47279e9a",
-      "publisher": "Sky Sports",
-      "title": "Chelsea latest: Blues prioritising summer window to recruit top targets",
-      "published": "2026-12-17T21:11:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-3b80e2840490c1c02133",
-      "publisher": "ESPN",
-      "title": "USWNT's Swanson signs 'landmark' high impact player deal with Chicago",
-      "published": "2026-12-17T20:53:08Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50811853/uswnt-mallory-swanson-new-deal-chicago-stars",
-      "image": "https://a.espncdn.com/photo/2025/0312/r1463120_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-8b40d2b9d27643c90c45",
-      "publisher": "ESPN",
-      "title": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
-      "published": "2026-12-17T20:29:07Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
-      "image": "https://a.espncdn.com/photo/2026/0718/r1691026_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-2b554bd37b44266a9c1c",
-      "publisher": "ESPN",
-      "title": "Sullivan makes USWNT return for January camp, Macario still out",
-      "published": "2026-12-17T19:27:27Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50802285/united-states-women-soccer-andi-sullivan-catarina-macario",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760962_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9eb2ab079bf2eb9c58c8",
-      "publisher": "Sky Sports",
-      "title": "Arsenal latest: I always wanted to remain with Gunners, says Timber",
-      "published": "2026-12-17T19:07:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-531dd2565cfde6e64e41",
-      "publisher": "ESPN",
-      "title": "João Pedro in line for Chelsea return vs. Aston Villa after 2 months out",
-      "published": "2026-12-17T18:25:33Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50810749/chelsea-joao-pedro-injury-return-aston-villa",
-      "image": "https://a.espncdn.com/photo/2026/0916/r1717671_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9b6d8ef084bb53120a5f",
-      "publisher": "ESPN",
-      "title": "Two men charged after Spurs' Udogie was allegedly threatened with gun",
-      "published": "2026-12-17T17:52:18Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50810568/tottenham-destiny-udogie-gun-threatened-police-charge",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761252_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-49117912ddd7972321d0",
-      "publisher": "ESPN",
-      "title": "Christian Chivu backs John Stones, Djed Spence and Curtis Jones at Inter",
-      "published": "2026-12-17T17:41:26Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50809822/christian-chivu-inter-serie-england-john-stones-djed-spence-curtis-jones",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761214_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-500954d7f750aa98511a",
-      "publisher": "ESPN",
-      "title": "Dallas to host Concacaf Gold Cup final on July 11",
-      "published": "2026-12-17T17:36:14Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50810418/dallas-host-concacaf-gold-cup-final-july-11",
-      "image": "https://a.espncdn.com/photo/2026/0714/r1689254_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-f2466a495aeef09abc61",
       "publisher": "Sky Sports",
       "title": "Fernandes sums up Man Utd's shot problem as White unlocks Arsenal",
       "published": "2026-12-17T17:25:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-ben-white_7435832.png",
-      "summary": ""
-    },
-    {
-      "id": "wire-9bf51c08ef4989e76583",
-      "publisher": "ESPN",
-      "title": "Chicago Fire's Robert Lewandowski wishes he could help Bayern Munich amid injury crisis",
-      "published": "2026-12-17T16:55:23Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50810204/chicago-fire-robert-lewandowski-bayern-munich",
-      "image": "https://a.espncdn.com/photo/2026/1129/r1752869_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-e3029df35281c4d8605e",
-      "publisher": "ESPN",
-      "title": "Orlando City hires Club América icon André Jardine to coach through 2030",
-      "published": "2026-12-17T16:40:53Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50809781/mls-orlando-city-andre-jardin-coach-2030",
-      "image": "https://a.espncdn.com/photo/2026/0604/r1667880_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-0acb10d3f75a379292b0",
-      "publisher": "ESPN",
-      "title": "MLS Cup predictions: Will Vancouver's revenge tour extend Revs' winless run?",
-      "published": "2026-12-17T15:11:04Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50789828/mls-cup-predictions-vancouver-new-england",
-      "image": "https://a.espncdn.com/photo/2026/1215/r1760358_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-3e75cda8c02660c28fde",
-      "publisher": "ESPN",
-      "title": "2026-27 ASEAN Club Championship: Fixtures, results, standings, how to watch",
-      "published": "2026-12-17T15:10:38Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50070775/2026-27-asean-club-championship-fixtures-results-standings-how-watch",
-      "image": "https://a.espncdn.com/photo/2026/0930/r1724115_1296x729_16-9.png",
-      "summary": ""
-    },
-    {
-      "id": "wire-9895af0c316bb1c8f5a6",
-      "publisher": "ESPN",
-      "title": "Lennart Thy the hero as Lion City Sailors avoid shock loss at PKR Svay Rieng",
-      "published": "2026-12-17T15:07:19Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50809244/lennart-thy-hero-lion-city-sailors",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761161_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-56d6c13b936182026b01",
-      "publisher": "ESPN",
-      "title": "Paul Scholes backs Wayne Rooney on blasting underperforming Man United players",
-      "published": "2026-12-17T14:44:55Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50809148/paul-scholes-rooney-man-united-fernandes-shaw-rashford",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761159_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-1d2b76e0f847950118ab",
-      "publisher": "Sky Sports",
-      "title": "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
-      "published": "2026-12-17T14:14:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13624917/chelsea-transfer-news-xabi-alonso-insists-the-blues-do-not-need-a-new-striker-in-january-and-he-does-not-regret-letting-nicolas-jackson-leave",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-chelsea_7435657.jpg",
       "summary": ""
     },
     {
@@ -321,48 +348,12 @@
       "summary": ""
     },
     {
-      "id": "wire-31e855c64f3187d08e66",
-      "publisher": "Sky Sports",
-      "title": "Man Utd make contact with Al Nassr over defender Simakan",
-      "published": "2026-12-17T13:42:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13624899/mohamed-simakan-manchester-united-make-contact-with-al-nassr-over-french-defender",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-simakan-man-utd_7435565.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-8c36a98e11f93287aa9a",
-      "publisher": "Sky Sports",
-      "title": "Who is Nick Cushing and why do Arsenal want him?",
-      "published": "2026-12-17T13:15:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13624807/nick-cushing-to-arsenal-women-who-is-the-former-man-city-women-head-coach-and-why-do-the-gunners-want-him",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-f083351e6e16fa72fe6e",
-      "publisher": "ESPN",
-      "title": "Jermain Defoe reflects on failed Man United move: 'I wanted it to happen'",
-      "published": "2026-12-17T13:01:22Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50808567/jermain-defoe-man-united-west-ham-tottenham-england",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761097_4_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-37e18b8ac727c8d855fc",
       "publisher": "Sky Sports",
       "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
       "published": "2026-12-17T13:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7434543.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f5e0c1cc7d1c3cbc07f1",
-      "publisher": "ESPN",
-      "title": "Samuel Umtiti reveals battle with depression after 2018 World Cup triumph",
-      "published": "2026-12-17T12:37:21Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50808512/samuel-umtiti-world-cup-depression",
-      "image": "https://a.espncdn.com/photo/2025/0915/r1546109_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -375,30 +366,12 @@
       "summary": ""
     },
     {
-      "id": "wire-5ee2c592d02061b71b61",
+      "id": "wire-94f48381ae12eb7a8ec3",
       "publisher": "Sky Sports",
-      "title": "Euro latest: Endrick reasserts desire to leave Real Madrid after cup win",
-      "published": "2026-12-17T07:15:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-endrick-real-madrid_7436217.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-a178c745c3f0c70143a8",
-      "publisher": "Sky Sports",
-      "title": "Brighton latest: Hurzeler delighted as they ‘finish the job’ in Conference League",
-      "published": "2026-12-16T22:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-b498ceb6ff0dd6b20229",
-      "publisher": "Sky Sports",
-      "title": "Palace latest: Man Utd discuss Mateta move - but Eagles set to stand firm",
-      "published": "2026-12-16T21:40:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg",
+      "title": "'It still hurts' - Peck determined to lead Sheff Utd to PL after Wembley heartache",
+      "published": "2026-12-17T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13623727/sydie-peck-interview-it-still-hurts-sheffield-united-midfielder-determined-to-make-up-for-play-off-final-defeat",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-sydie-peck-sheffield-united_7432970.jpg",
       "summary": ""
     },
     {
@@ -411,12 +384,12 @@
       "summary": ""
     },
     {
-      "id": "wire-d15fce422c1bf38a258c",
+      "id": "wire-03d16c0a0362f9b9f31a",
       "publisher": "Sky Sports",
-      "title": "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
-      "published": "2026-12-16T11:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13624416/man-utd-transfer-news-january-window-plans-bruno-fernandes-future-and-potential-outgoings-analysed",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7434333.jpg",
+      "title": "Premier League predictor - play and see how the table could look!",
+      "published": "2026-12-11T08:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg",
       "summary": ""
     }
   ]
