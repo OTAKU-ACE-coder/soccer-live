@@ -1,10 +1,109 @@
 {
-  "updatedAt": "2026-12-17T22:36:11Z",
+  "updatedAt": "2026-12-18T01:45:55Z",
   "sourceTimes": {
-    "ESPN": "2026-12-17T22:36:11Z",
-    "Sky Sports": "2026-12-17T22:36:11Z"
+    "ESPN": "2026-12-18T01:45:55Z",
+    "Sky Sports": "2026-12-18T01:45:55Z"
   },
   "articles": [
+    {
+      "id": "wire-a4c660ad5716b0f00fbd",
+      "publisher": "ESPN",
+      "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
+      "published": "2026-12-18T01:13:12Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
+      "image": "https://a.espncdn.com/photo/2026/0827/r1707823_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-846397d86377b1f474ef",
+      "publisher": "Sky Sports",
+      "title": "Papers: Man Utd consider ex-Inter chief Ausilio for sporting director role",
+      "published": "2026-12-17T23:52:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13625170/man-utd-transfer-news-former-inter-milan-chief-piero-ausilio-among-names-considered-for-sporting-director-role-paper-talk",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-512b1b745a3c29e069eb",
+      "publisher": "ESPN",
+      "title": "RB Leipzig rule out January transfer for Arsenal-linked Antonio Nusa",
+      "published": "2026-12-17T23:22:12Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761390_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-31cecd25a5e5305d043e",
+      "publisher": "ESPN",
+      "title": "Mitrovic downplays Revs' past finals heartbreak ahead of MLS Cup",
+      "published": "2026-12-17T23:15:25Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50812977/mitrovic-downplays-new-england-revolution-finals-heartbreak-mls-cup",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761363_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-a2dde16e0ac7064c8861",
+      "publisher": "ESPN",
+      "title": "Endrick asks for January exit from Madrid: 'I want to leave, to get minutes'",
+      "published": "2026-12-17T23:11:45Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50812794/endrick-real-madrid-january-transfer",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761374_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-b941f01e5ee1a295e7ae",
+      "publisher": "ESPN",
+      "title": "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
+      "published": "2026-12-17T22:59:25Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50812205/carabao-cup-semifinal-draw-2026-2027-liverpool-man-city-everton",
+      "image": "https://a.espncdn.com/photo/2026/0810/r1700000_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-861c742d3f01bda86bf5",
+      "publisher": "Sky Sports",
+      "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
+      "published": "2026-12-17T22:58:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-597c3cd700544e8d3a97",
+      "publisher": "ESPN",
+      "title": "Sorensen defends Whitecaps' turf field, predicts 'electric' final with Revs",
+      "published": "2026-12-17T22:39:32Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50812017/sorensen-defends-whitecaps-turf-field-predicts-electric-final-revs",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761366_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-53f47c196baacebcb670",
+      "publisher": "Sky Sports",
+      "title": "Hearts win at Pafos to progress to Conference League play-offs",
+      "published": "2026-12-17T22:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/pafos-vs-hearts/report/577988",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-heart_7436177.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-8c9044b26d9f125b1416",
+      "publisher": "ESPN",
+      "title": "Brighton scrape through in Conference League after Panathinaikos draw",
+      "published": "2026-12-17T22:26:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401915616",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761352_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5f43fba461e2d8d1f590",
+      "publisher": "ESPN",
+      "title": "Vinícius starts, scores as Madrid beat 4th-tier Avila in Copa del Rey",
+      "published": "2026-12-17T22:21:27Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401938083",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761354_1024x576_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-9bb5486e43b0f99fa885",
       "publisher": "Sky Sports",
@@ -15,9 +114,18 @@
       "summary": ""
     },
     {
+      "id": "wire-b3ea5b88737373148fb8",
+      "publisher": "ESPN",
+      "title": "Everton end Fleetwood's fairytale run to reach Carabao Cup semifinals",
+      "published": "2026-12-17T22:00:43Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401932186",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761340_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
       "id": "wire-f17bb7a2127aa9172af0",
       "publisher": "Sky Sports",
-      "title": "Barry scores twice as Everton cruise into Carabao Cup semi-finals",
+      "title": "Barry scores twice as Everton ease into Carabao Cup semi-finals",
       "published": "2026-12-17T21:55:00Z",
       "sourceUrl": "https://www.skysports.com/football/fleetwood-town-vs-everton/report/579049",
       "image": "",
@@ -33,6 +141,24 @@
       "summary": ""
     },
     {
+      "id": "wire-af1ab68578b48700547b",
+      "publisher": "ESPN",
+      "title": "Police rush to Bayern Munich's training ground after masked man climbs floodlight",
+      "published": "2026-12-17T21:29:01Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50810299/bayern-munich-police-training-masked-man",
+      "image": "https://a.espncdn.com/photo/2018/1019/r449201_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4975c48e2b41d4c23548",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Man United looking to Saudi Arabia for new center back",
+      "published": "2026-12-17T21:23:42Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
+      "image": "https://a.espncdn.com/photo/2026/1217/r1761335_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
       "id": "wire-993b7009f72f47279e9a",
       "publisher": "Sky Sports",
       "title": "Chelsea latest: Blues prioritising summer window to recruit top targets",
@@ -42,21 +168,21 @@
       "summary": ""
     },
     {
+      "id": "wire-3b80e2840490c1c02133",
+      "publisher": "ESPN",
+      "title": "USWNT's Swanson signs 'landmark' high impact player deal with Chicago",
+      "published": "2026-12-17T20:53:08Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50811853/uswnt-mallory-swanson-new-deal-chicago-stars",
+      "image": "https://a.espncdn.com/photo/2025/0312/r1463120_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
       "id": "wire-8b40d2b9d27643c90c45",
       "publisher": "ESPN",
       "title": "FIFA 'surprised' by Belgium weighing legal action over Balogun case",
       "published": "2026-12-17T20:29:07Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50808810/belgium-fifa-folarin-balogun-ban",
       "image": "https://a.espncdn.com/photo/2026/0718/r1691026_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7aeaabfcb778b14ddce2",
-      "publisher": "Sky Sports",
-      "title": "Ince charged with assaulting police officer and motoring offences",
-      "published": "2026-12-17T20:08:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13625052/paul-ince-former-england-midfielder-charged-with-assaulting-police-officer-and-motoring-offences",
-      "image": "",
       "summary": ""
     },
     {
@@ -78,30 +204,12 @@
       "summary": ""
     },
     {
-      "id": "wire-5ec321587e5a7f322b2f",
-      "publisher": "ESPN",
-      "title": "USMNT snubs left Revs keeper Turner '100%' with chip on shoulder",
-      "published": "2026-12-17T18:50:51Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50804427/usmnt-snubs-revolution-matt-turner",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1760990_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-531dd2565cfde6e64e41",
       "publisher": "ESPN",
       "title": "João Pedro in line for Chelsea return vs. Aston Villa after 2 months out",
       "published": "2026-12-17T18:25:33Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50810749/chelsea-joao-pedro-injury-return-aston-villa",
       "image": "https://a.espncdn.com/photo/2026/0916/r1717671_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-af1ab68578b48700547b",
-      "publisher": "ESPN",
-      "title": "Police rush to Bayern Munich's training ground after masked man climbs floodlight",
-      "published": "2026-12-17T17:57:06Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50810299/bayern-munich-police-training-masked-man",
-      "image": "https://a.espncdn.com/photo/2018/1019/r449201_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -222,15 +330,6 @@
       "summary": ""
     },
     {
-      "id": "wire-9c7997172e034da7e5b5",
-      "publisher": "ESPN",
-      "title": "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-      "published": "2026-12-17T13:19:44Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "image": "https://a.espncdn.com/photo/2026/1201/r1753922_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-8c36a98e11f93287aa9a",
       "publisher": "Sky Sports",
       "title": "Who is Nick Cushing and why do Arsenal want him?",
@@ -249,48 +348,12 @@
       "summary": ""
     },
     {
-      "id": "wire-37e18b8ac727c8d855fc",
-      "publisher": "Sky Sports",
-      "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
-      "published": "2026-12-17T13:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7434543.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-f5e0c1cc7d1c3cbc07f1",
       "publisher": "ESPN",
       "title": "Samuel Umtiti reveals battle with depression after 2018 World Cup triumph",
       "published": "2026-12-17T12:37:21Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50808512/samuel-umtiti-world-cup-depression",
       "image": "https://a.espncdn.com/photo/2025/0915/r1546109_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9a34eb439194530e7875",
-      "publisher": "ESPN",
-      "title": "Matheus Cunha: Man United 'completely capable' of beating Arsenal at Emirates",
-      "published": "2026-12-17T12:09:13Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50807815/man-united-arsenal-matheus-cunha-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761080_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-dc1499f066fe86cb11ed",
-      "publisher": "ESPN",
-      "title": "James McConnell admits he may leave Liverpool in search of more playing time",
-      "published": "2026-12-17T12:00:10Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50808308/james-mcconnell-liverpool-future-bournemouth",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760874_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-306cc816a049008e0c59",
-      "publisher": "Sky Sports",
-      "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
-      "published": "2026-12-17T12:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg",
       "summary": ""
     },
     {
@@ -303,111 +366,21 @@
       "summary": ""
     },
     {
-      "id": "wire-4975c48e2b41d4c23548",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Man United eye Dortmund defender Nico Schlotterbeck",
-      "published": "2026-12-17T11:06:18Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50807551/transfer-rumors-news-man-united-schlotterbeck-dortmund",
-      "image": "https://a.espncdn.com/photo/2026/0613/r1672541_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-c0f87df96b0fa3ebc450",
-      "publisher": "ESPN",
-      "title": "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
-      "published": "2026-12-17T11:04:35Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760654_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-6bf8f8fbfcd8c40ecf38",
-      "publisher": "ESPN",
-      "title": "Viktor Gyökeres named Sweden's best player of 2026, wins Golden Ball",
-      "published": "2026-12-17T10:58:19Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50808160/viktor-gyokeres-sweden-arsenal-golden-ball-2026",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761091_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-ad6854e17bb6ceb2ee4d",
-      "publisher": "ESPN",
-      "title": "Erling Haaland takes dig at Man United struggles -- while dressed as Santa Claus",
-      "published": "2026-12-17T10:25:34Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761083_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-c82889700b1ccf643eed",
-      "publisher": "ESPN",
-      "title": "Carabao Cup semifinal draw: When is it, how to watch?",
-      "published": "2026-12-17T07:51:49Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50797142/2026-27-carabao-cup-semifinal-draw-schedule",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760614_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-861c742d3f01bda86bf5",
+      "id": "wire-5ee2c592d02061b71b61",
       "publisher": "Sky Sports",
-      "title": "Transfer Centre LIVE! Barcelona's Balde discusses future amid Man Utd links",
-      "published": "2026-12-17T07:40:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-alejandro-balde-barcelona_7394671.jpg",
+      "title": "Euro latest: Endrick reasserts desire to leave Real Madrid after cup win",
+      "published": "2026-12-17T07:15:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-endrick-real-madrid_7436217.jpg",
       "summary": ""
     },
     {
-      "id": "wire-f8ac9b4154c1457ec1cd",
-      "publisher": "ESPN",
-      "title": "Neil Etheridge sees Philippine football's progress but believes more is needed",
-      "published": "2026-12-17T06:51:59Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50807134/neil-etheridge-philippine-football-more-progress",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761073_2_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-15f6553aed21fbc7b299",
-      "publisher": "ESPN",
-      "title": "Auckland FC sacks Pedro Moreira, John Hutchinson exits Central Coast Mariners",
-      "published": "2026-12-17T04:36:07Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50806088/aleague-coach-exits-men-auckland-central-coast-mariners",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761058_1295x729_16-9.png",
-      "summary": ""
-    },
-    {
-      "id": "wire-67a76dce7ff0c600cbfc",
-      "publisher": "ESPN",
-      "title": "Müller: Criticism of MLS not about pro-rel, just want every game to 'matter'",
-      "published": "2026-12-17T01:33:39Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50803899/thomas-muller-mls-promotion-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1760967_1024x576_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-bc18b548121110f4225f",
-      "publisher": "ESPN",
-      "title": "Sources: Gil travels to Spain on Kraft's jet for child's birth ahead of MLS Cup",
-      "published": "2026-12-17T00:12:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50803589/mls-cup-final-carles-gil-new-england-revolution-spain-child",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760961_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-15e684d1e8ae3b5001c3",
-      "publisher": "ESPN",
-      "title": "Liverpool flex the strength in depth they'll need for holiday fixtures",
-      "published": "2026-12-17T00:09:29Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50802895/liverpool-depth-carabao-cup-bournemouth",
-      "image": "https://a.espncdn.com/photo/2026/1216/r1760928_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-cca60e39aa0da838ff8b",
+      "id": "wire-a178c745c3f0c70143a8",
       "publisher": "Sky Sports",
-      "title": "Redknapp: Nyoni could be Liverpool's No 6 for next decade",
-      "published": "2026-12-16T23:11:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13624655/trey-nyoni-could-be-liverpools-no-6-for-next-decade-after-outstanding-performance-vs-bournemouth-says-jamie-redknapp",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-trey-nyoni-liverpool_7435014.jpg",
+      "title": "Brighton latest: Hurzeler delighted as they ‘finish the job’ in Conference League",
+      "published": "2026-12-16T22:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg",
       "summary": ""
     },
     {
