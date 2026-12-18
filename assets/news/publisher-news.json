@@ -1,17 +1,134 @@
 {
-  "updatedAt": "2026-12-18T19:07:23Z",
+  "updatedAt": "2026-12-18T22:54:04Z",
   "sourceTimes": {
-    "ESPN": "2026-12-18T19:07:23Z",
-    "Sky Sports": "2026-12-18T19:07:23Z"
+    "ESPN": "2026-12-18T22:54:04Z",
+    "Sky Sports": "2026-12-18T22:54:04Z"
   },
   "articles": [
     {
-      "id": "wire-8b2e56c0649834ca8ef4",
+      "id": "wire-5ee2c592d02061b71b61",
       "publisher": "Sky Sports",
-      "title": "West Brom vs Sheff Utd team news LIVE!",
-      "published": "2026-12-18T19:01:00Z",
-      "sourceUrl": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/live/560760",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-west-brom-sheff-utd_7432945.jpg",
+      "title": "Euro latest: Bayern bounce back to beat Bremen, Lazio hit Frosinone for six",
+      "published": "2026-12-18T22:34:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-luis-diaz-bayern_7436991.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4ded9f2ca9264a41351f",
+      "publisher": "Sky Sports",
+      "title": "Tottenham latest: De Zerbi says Richarlison 'decided everything'",
+      "published": "2026-12-18T22:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-d663b4ce7efd35a681dd",
+      "publisher": "ESPN",
+      "title": "Juan Carlos Amorós on shortlist for new Denver Summit FC head coach - sources",
+      "published": "2026-12-18T22:04:01Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50820433/denver-summit-nwsl-nick-cushing-juan-carlos-amoros",
+      "image": "https://a.espncdn.com/photo/2026/0425/r1649251_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-2e5fcd0ca1c346cc8514",
+      "publisher": "ESPN",
+      "title": "Kansas City Current announce arrival of teen star Kaylane in $1 million deal",
+      "published": "2026-12-18T22:03:41Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50820796/kansas-city-current-kaylane-flamengo-brazil-nwsl",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761733_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d338add41fa48d2b29df",
+      "publisher": "ESPN",
+      "title": "How should U.S. fans feel about Martinez as next coach? Will he succeed?",
+      "published": "2026-12-18T22:02:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819933/roberto-martinez-coach-united-states-soccer",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761731_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d8fccd71d7061af0c6f1",
+      "publisher": "Sky Sports",
+      "title": "West Brom beat lacklustre Sheff Utd to go third",
+      "published": "2026-12-18T22:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/west-bromwich-albion-vs-sheffield-united/report/560760",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-whitwell-west-brom_7436887.png",
+      "summary": ""
+    },
+    {
+      "id": "wire-966d846312674dba9293",
+      "publisher": "ESPN",
+      "title": "Third wave of Women's World Cup ticket sales to start",
+      "published": "2026-12-18T20:49:01Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819231/third-wave-ticket-sales-women-world-cup-starts-dec-21",
+      "image": "https://a.espncdn.com/photo/2026/0603/r1667518_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c6652c83d37dce504fa4",
+      "publisher": "ESPN",
+      "title": "Sources: Martínez nears deal to replace Pochettino as USMNT coach",
+      "published": "2026-12-18T19:55:22Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761616_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d09c924fb625746f39f8",
+      "publisher": "ESPN",
+      "title": "Why USMNT wants Roberto Martinez as manager: attacking play and talent development",
+      "published": "2026-12-18T19:36:20Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761676_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9df4fa8556f8e184b7ae",
+      "publisher": "ESPN",
+      "title": "Marseille to appeal Europa League home stadium ban for fan violence",
+      "published": "2026-12-18T19:32:48Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50820006/marseille-appeal-europa-league-home-stadium-ban-violence",
+      "image": "https://a.espncdn.com/photo/2026/1201/r1754163_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-1b2d3b310ea87551868e",
+      "publisher": "ESPN",
+      "title": "Marseille docked one point in financial watchdog ruling",
+      "published": "2026-12-18T19:18:35Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817775/marseille-docked-one-point-financial-watchdog-ruling",
+      "image": "https://a.espncdn.com/photo/2026/0920/r1719690_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4e7e1c7ace3cbddfffb2",
+      "publisher": "Sky Sports",
+      "title": "VAR Review: Were penalties involving Rangers, Hibs, Celtic, Hearts & more right?",
+      "published": "2026-12-18T19:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13429187/scottish-football-var-review-scottish-premiership-league-cup-scottish-cup-decisions-analysed",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-db020ceacc5556a4b015",
+      "publisher": "ESPN",
+      "title": "New York City FC hire Lee Johnson as new manager",
+      "published": "2026-12-18T18:56:23Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819851/new-york-city-fc-hire-lee-johnson-new-manager",
+      "image": "https://a.espncdn.com/photo/2018/0122/r317798_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-36fb0f1dc5e26083adce",
+      "publisher": "ESPN",
+      "title": "'Irritated' Thomas Frank brings receipts to rant about Palace fixture congestion",
+      "published": "2026-12-18T18:52:36Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819852/thomas-frank-crystal-palace-fixture-congestion",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761668_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -24,6 +141,24 @@
       "summary": ""
     },
     {
+      "id": "wire-6af6eafe5e06f1b20a28",
+      "publisher": "ESPN",
+      "title": "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
+      "published": "2026-12-18T18:01:06Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819562/ruben-amorim-ac-milan-man-united",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761657_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-1fc983c8181c1219d1da",
+      "publisher": "ESPN",
+      "title": "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+      "published": "2026-12-18T17:43:30Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819445/gary-oneil-ipswich",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761655_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
       "id": "wire-7d8a5699902191b55ab7",
       "publisher": "Sky Sports",
       "title": "Hull City under investigation by Independent Football Regulator",
@@ -33,12 +168,21 @@
       "summary": ""
     },
     {
-      "id": "wire-023b89f0be86f8b929d1",
-      "publisher": "Sky Sports",
-      "title": "Arsenal Women appoint Cushing",
-      "published": "2026-12-18T17:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13625263/arsenal-women-appoint-nick-cushing-as-head-coach-after-paying-denver-summit-release-fee",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-nick-cushing-arsenak_7434783.jpg",
+      "id": "wire-3baf64cbb59177335c4b",
+      "publisher": "ESPN",
+      "title": "Arsenal appoint WSL-winner Nick Cushing as head coach",
+      "published": "2026-12-18T17:15:59Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50816524/arsenal-wsl-nick-cushing-head-coach",
+      "image": "https://a.espncdn.com/photo/2022/1110/r1089041_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-1e8fb332843f730ba3a9",
+      "publisher": "ESPN",
+      "title": "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+      "published": "2026-12-18T17:05:49Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817840/trey-nyoni-liverpool-breakout-season",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761541_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -48,15 +192,6 @@
       "published": "2026-12-18T16:35:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13623874/devs-digest-dilan-markanday-mal-benning-rohan-luthra-arjan-raikhy-kam-kandola-write-to-aiff-in-bid-to-play-for-india",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-south-asians-in-football_7434355.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-c6652c83d37dce504fa4",
-      "publisher": "ESPN",
-      "title": "Sources: Martínez near deal to replace Pochettino as USMNT coach",
-      "published": "2026-12-18T16:34:06Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761616_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -150,15 +285,6 @@
       "summary": ""
     },
     {
-      "id": "wire-1b2d3b310ea87551868e",
-      "publisher": "ESPN",
-      "title": "Marseille docked one point in financial watchdog ruling",
-      "published": "2026-12-18T13:34:07Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817775/marseille-docked-one-point-financial-watchdog-ruling",
-      "image": "https://a.espncdn.com/photo/2026/0920/r1719690_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-08fb2549a982a87e652e",
       "publisher": "Sky Sports",
       "title": "Liverpool latest: Iraola defends Isak form and explains midfield conundrum",
@@ -213,15 +339,6 @@
       "summary": ""
     },
     {
-      "id": "wire-d26283f2c92ac333c1fc",
-      "publisher": "Sky Sports",
-      "title": "How are Iraola and De Zerbi's Liverpool and Spurs projects progressing?",
-      "published": "2026-12-18T11:47:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13625006/liverpool-vs-spurs-two-clubs-in-transition-meet-as-andoni-iraola-and-roberto-de-zerbi-try-to-make-their-mark",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-b4fbc53e020dcc36642e",
       "publisher": "ESPN",
       "title": "Carlos Tevez: 'Special' Lionel Messi told me 'I'll be there' for farewell match",
@@ -267,57 +384,12 @@
       "summary": ""
     },
     {
-      "id": "wire-8cfd3ce4654c9997d59c",
-      "publisher": "ESPN",
-      "title": "Rio Ferdinand's son Tate named on Brighton bench for first time",
-      "published": "2026-12-18T09:50:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50816672/rio-ferdinand-tate-brighton-debut",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761505_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-fa9d5147d70c1eebf423",
-      "publisher": "ESPN",
-      "title": "Hearts lost the title to Celtic and their manager to Rangers. Can they contend again?",
-      "published": "2026-12-18T09:43:25Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50800972/hearts-scottish-title-heartbreak-celtic-rangers",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761307_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-39f793d1cf3cc0950904",
-      "publisher": "ESPN",
-      "title": "ESPN FC Women's Rank: Top 50 soccer players of 2026",
-      "published": "2026-12-18T09:02:44Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-      "image": "https://a.espncdn.com/photo/2026/1210/261216_soc_women-top-50_16x9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-528cec7710a82628e35d",
       "publisher": "Sky Sports",
       "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
       "published": "2026-12-18T09:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7435328.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5267b5af94fc210088b5",
-      "publisher": "ESPN",
-      "title": "Top 50 USMNT players, ranked by club performance: Which Americans end 2026 in form?",
-      "published": "2026-12-18T08:56:51Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50805080/ranked-top-50-usmnt-players-club-form-2026-performance-index",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761049_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4c0aa60c747a80e30fd8",
-      "publisher": "ESPN",
-      "title": "For Vancouver, more than just MLS Cup is at stake -- so is the Whitecaps' future",
-      "published": "2026-12-18T08:52:31Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50813380/mls-cup-vancouver-whitecaps-relocation-savethecaps",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761408_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -330,38 +402,20 @@
       "summary": ""
     },
     {
-      "id": "wire-a4c660ad5716b0f00fbd",
-      "publisher": "ESPN",
-      "title": "FIFA confirms Netflix U.S. broadcast rights for 2030, '34 World Cups",
-      "published": "2026-12-18T01:13:12Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50813725/fifa-netflix-us-broadcast-2030-2034-world-cups",
-      "image": "https://a.espncdn.com/photo/2026/0827/r1707823_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-512b1b745a3c29e069eb",
-      "publisher": "ESPN",
-      "title": "RB Leipzig rule out January transfer for Arsenal-linked Antonio Nusa",
-      "published": "2026-12-17T23:22:12Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50813013/rb-leipzig-arsenal-antonio-nusa-transfer",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761390_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-31cecd25a5e5305d043e",
-      "publisher": "ESPN",
-      "title": "Mitrovic downplays Revs' past finals heartbreak ahead of MLS Cup",
-      "published": "2026-12-17T23:15:25Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50812977/mitrovic-downplays-new-england-revolution-finals-heartbreak-mls-cup",
-      "image": "https://a.espncdn.com/photo/2026/1217/r1761363_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-861c742d3f01bda86bf5",
       "publisher": "Sky Sports",
       "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
       "published": "2026-12-17T22:58:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-30ce6bea86901d6c22d4",
+      "publisher": "Sky Sports",
+      "title": "USA working on deal to appoint Martinez as Pochettino successor",
+      "published": "2026-12-17T18:58:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
       "image": "",
       "summary": ""
     },
@@ -381,24 +435,6 @@
       "published": "2026-12-17T14:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13624095/premier-league-predictions-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
       "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-306cc816a049008e0c59",
-      "publisher": "Sky Sports",
-      "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
-      "published": "2026-12-17T12:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-94f48381ae12eb7a8ec3",
-      "publisher": "Sky Sports",
-      "title": "'It still hurts' - Peck determined to lead Sheff Utd to PL after Wembley heartache",
-      "published": "2026-12-17T12:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13623727/sydie-peck-interview-it-still-hurts-sheffield-united-midfielder-determined-to-make-up-for-play-off-final-defeat",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-sydie-peck-sheffield-united_7432970.jpg",
       "summary": ""
     }
   ]
