@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T01:45:55Z",
+  "updatedAt": "2026-12-18T07:22:45Z",
   "sourceTimes": {
-    "ESPN": "2026-12-18T01:45:55Z",
-    "Sky Sports": "2026-12-18T01:45:55Z"
+    "ESPN": "2026-12-18T07:22:45Z",
+    "Sky Sports": "2026-12-18T07:22:45Z"
   },
   "articles": [
     {
@@ -348,6 +348,15 @@
       "summary": ""
     },
     {
+      "id": "wire-37e18b8ac727c8d855fc",
+      "publisher": "Sky Sports",
+      "title": "Should Liverpool have kept Robertson with Kerkez still struggling?",
+      "published": "2026-12-17T13:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-liverpool_7434543.jpg",
+      "summary": ""
+    },
+    {
       "id": "wire-f5e0c1cc7d1c3cbc07f1",
       "publisher": "ESPN",
       "title": "Samuel Umtiti reveals battle with depression after 2018 World Cup triumph",
@@ -357,12 +366,12 @@
       "summary": ""
     },
     {
-      "id": "wire-5e6ac7889d8bd290a701",
+      "id": "wire-306cc816a049008e0c59",
       "publisher": "Sky Sports",
-      "title": "Man Utd latest: Bruno can stay but the rest can go, says Scholes",
-      "published": "2026-12-17T11:35:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
+      "title": "Believe the hype: Ngumoha and Williams-Barnett shining ahead of Anfield clash",
+      "published": "2026-12-17T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rio-ngumoha-luca-williams-barnett_7434371.jpg",
       "summary": ""
     },
     {
@@ -390,15 +399,6 @@
       "published": "2026-12-16T21:40:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
       "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-baee706217b035cb36ae",
-      "publisher": "Sky Sports",
-      "title": "Cunha: Mindset is holding Man Utd back - but we can beat Arsenal",
-      "published": "2026-12-16T16:20:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-matheus-cunha-man-utd_7425291.jpg",
       "summary": ""
     },
     {
