@@ -1,10 +1,109 @@
 {
-  "updatedAt": "2026-12-19T21:11:21Z",
+  "updatedAt": "2026-12-19T23:55:57Z",
   "sourceTimes": {
-    "ESPN": "2026-12-19T21:11:21Z",
-    "Sky Sports": "2026-12-19T21:11:21Z"
+    "ESPN": "2026-12-19T23:55:57Z",
+    "Sky Sports": "2026-12-19T23:55:57Z"
   },
   "articles": [
+    {
+      "id": "wire-15bfb6de7a67205b6eaf",
+      "publisher": "ESPN",
+      "title": "Barcelona keeper Joan García suffers broken nose after collision with Cubarsí",
+      "published": "2026-12-19T23:28:22Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50831566/barcelona-goalkeeper-joan-garcia-broken-nose-cubarsi",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762142_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e3cfb6fdcd213125fd57",
+      "publisher": "ESPN",
+      "title": "Mikel Arteta on 7 years at Arsenal, being 'guided' by Man United's Pochettino",
+      "published": "2026-12-19T22:45:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50825838/mikel-arteta-arsenal-man-united-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761897_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-0fab9590a9858a07b286",
+      "publisher": "Sky Sports",
+      "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
+      "published": "2026-12-19T22:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-e85b015d7adc2af54389",
+      "publisher": "ESPN",
+      "title": "Raphinha scores 2 early goals as Barça cruise to win over Real Sociedad",
+      "published": "2026-12-19T22:24:43Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401882762",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762102_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5754e21e57f68205dd07",
+      "publisher": "ESPN",
+      "title": "PSG stroll to victory over fifth-tier amateur side Saint-Pierre Milizac",
+      "published": "2026-12-19T22:17:29Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401937577",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762098_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c89eda1b431a72532c9f",
+      "publisher": "ESPN",
+      "title": "Cody Gakpo shows he is vital for Liverpool as they beat Spurs",
+      "published": "2026-12-19T22:07:20Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762097_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-7d4958532a3af4f797f1",
+      "publisher": "ESPN",
+      "title": "Ex-England boss Steve McClaren returns to management at League Two Rotherham",
+      "published": "2026-12-19T21:23:03Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50830111/steve-mcclaren-rotherham",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762078_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-66c5a3440a9eb7f3024f",
+      "publisher": "ESPN",
+      "title": "Iraola heaps praise on Gakpo after he comes back to haunt Spurs again",
+      "published": "2026-12-19T21:22:32Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50830177/cody-gakpo-liverpool-andoni-iraola-spurs",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762079_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-7a244b1e156d68c95da1",
+      "publisher": "ESPN",
+      "title": "USMNT star Christian Pulisic scores 50th AC Milan goal in draw with Como",
+      "published": "2026-12-19T21:02:34Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762009_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5b6288af54c9b677dede",
+      "publisher": "ESPN",
+      "title": "Gianluigi Donnarumma backed by Man City boss despite leaving him 'shaking'",
+      "published": "2026-12-19T21:01:04Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828609/enzo-maresca-gianluigi-donnarumma-error-man-city-hull",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762008_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d67fe2bcfd099d568606",
+      "publisher": "ESPN",
+      "title": "Tottenham's De Zerbi slams officials in defeat: 'We're waiting for another excuse'",
+      "published": "2026-12-19T20:55:22Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762070_1296x729_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-4ded9f2ca9264a41351f",
       "publisher": "Sky Sports",
@@ -12,6 +111,15 @@
       "published": "2026-12-19T20:30:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-9dcd5466eddb71ef22d3",
+      "publisher": "ESPN",
+      "title": "Thomas Müller says some MLS players 'wouldn't play here' if they worked harder",
+      "published": "2026-12-19T20:29:50Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50829342/thomas-muller-mls-players-work-cup-final-vancouver-whitecaps",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762051_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -84,24 +192,6 @@
       "published": "2026-12-19T19:24:19Z",
       "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401875044",
       "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-5b6288af54c9b677dede",
-      "publisher": "ESPN",
-      "title": "Gianluigi Donnarumma backed by Man City boss despite leaving him 'shaking'",
-      "published": "2026-12-19T19:20:50Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828609/enzo-maresca-gianluigi-donnarumma-error-man-city-hull",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762008_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7a244b1e156d68c95da1",
-      "publisher": "ESPN",
-      "title": "USMNT star Christian Pulisic scores 50th AC Milan goal in draw with Como",
-      "published": "2026-12-19T19:11:57Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762009_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -240,129 +330,12 @@
       "summary": ""
     },
     {
-      "id": "wire-bc00c2d4b2f74f97f9d4",
-      "publisher": "ESPN",
-      "title": "Ten-man Brentford thumped at home by Newcastle",
-      "published": "2026-12-19T14:37:40Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879203",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761921_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-be557e20f1d3d2920ea6",
-      "publisher": "Sky Sports",
-      "title": "Barnes hits double as Newcastle run riot at 10-man Brentford after Kelleher red",
-      "published": "2026-12-19T14:20:00Z",
-      "sourceUrl": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-harvey-barnes-newcastle-united_7437286.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-0934f260aff495c7dd7a",
-      "publisher": "ESPN",
-      "title": "Rangers issue statement after VAR audio explains why penalty appeal ignored",
-      "published": "2026-12-19T13:47:53Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50826794/rangers-statement-var-audio-hibernian",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761912_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-575118c19270076df67e",
-      "publisher": "ESPN",
-      "title": "Mauricio Pochettino vows not to punish Man United players like schoolchildren",
-      "published": "2026-12-19T13:20:18Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50826583/man-united-mauricio-pochettino-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1130/r1753577_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7e7d4ac24d260715e735",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Arsenal, Man United eye Ollie Watkins after teammate row",
-      "published": "2026-12-19T12:48:00Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761886_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-6b0282b1427e05d89423",
-      "publisher": "ESPN",
-      "title": "Carlos Tevez farewell match: Who's playing with Messi, how to watch, kickoff time",
-      "published": "2026-12-19T12:46:09Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50780601/carlos-tevez-farewell-match-lionel-messi-disney",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761643_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-bb25a0ffd160c11bf3c6",
-      "publisher": "ESPN",
-      "title": "José Mourinho: Door 'even more firmly shut' to Endrick exiting Real Madrid",
-      "published": "2026-12-19T12:35:40Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761898_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-3dec75d0c9b5ea4ffb30",
       "publisher": "Sky Sports",
       "title": "Boro stay top, Wolves beaten & West Ham win - EFL highlights",
       "published": "2026-12-19T11:30:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13625569/birmingham-vs-west-ham-live-championship-match-updates-score-stream-and-free-highlights",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tommy-conway-middlesbrough_7437546.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7552af6d5255561f0c46",
-      "publisher": "ESPN",
-      "title": "Müller celebrates 36th career title with Vancouver's MLS Cup",
-      "published": "2026-12-19T08:47:00Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50825054/thomas-muller-celebrates-36th-career-title-vancouver-mls-cup",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761875_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-bf6e60b8a7d9fe5b5892",
-      "publisher": "ESPN",
-      "title": "'Amazing' Matt Turner can't save New England from latest MLS Cup heartbreak",
-      "published": "2026-12-19T06:31:45Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50824869/matt-turner-mls-cup-final-saves-new-england-revolution-vancouver",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761872_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-75b51cd98c1585fa0bde",
-      "publisher": "ESPN",
-      "title": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
-      "published": "2026-12-19T06:30:38Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50823420/relocation-vancouver-whitecaps-win-mls-cup",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761860_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-d5e5180955945b887582",
-      "publisher": "ESPN",
-      "title": "MLS Cup: All-time winners list, MVP and more stats to know",
-      "published": "2026-12-19T05:46:45Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/42777641/mls-cup-all-winners-list-mvp-more-stats-know",
-      "image": "https://a.espncdn.com/photo/2023/1208/r1263820_608x342_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-631969954e28727f5496",
-      "publisher": "ESPN",
-      "title": "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
-      "published": "2026-12-19T05:04:19Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50388883/every-eliminated-mls-team-worked-didnt-2026-needs-improving-2027",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761862_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-baf2c801a0db1e869d43",
-      "publisher": "ESPN",
-      "title": "Laborda winner lifts Whitecaps to first MLS Cup in 1-0 triumph over Revolution",
-      "published": "2026-12-19T04:42:21Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401938809",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761857_1296x729_16-9.jpg",
       "summary": ""
     }
   ]
