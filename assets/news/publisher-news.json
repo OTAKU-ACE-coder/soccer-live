@@ -1,10 +1,82 @@
 {
-  "updatedAt": "2026-12-18T22:54:04Z",
+  "updatedAt": "2026-12-19T02:00:04Z",
   "sourceTimes": {
-    "ESPN": "2026-12-18T22:54:04Z",
-    "Sky Sports": "2026-12-18T22:54:04Z"
+    "ESPN": "2026-12-19T02:00:04Z",
+    "Sky Sports": "2026-12-19T02:00:04Z"
   },
   "articles": [
+    {
+      "id": "wire-c6652c83d37dce504fa4",
+      "publisher": "ESPN",
+      "title": "Sources: Martínez nears deal to replace Pochettino as USMNT coach",
+      "published": "2026-12-19T00:57:57Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761616_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9712f3a118fa19a95282",
+      "publisher": "ESPN",
+      "title": "Gattuso quips leader Lazio met 'safety' after rout of Frosinone",
+      "published": "2026-12-19T00:18:57Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50821749/gattuso-quips-leader-lazio-safety-goal-rout-frosinone",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761782_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-058c8c471a8080dca4fb",
+      "publisher": "ESPN",
+      "title": "Arsenal vs. PSG in UWCL, no repeat of Barcelona vs. OL Lyonnes final",
+      "published": "2026-12-19T00:10:20Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817665/arsenal-psg-uwcl-barcelona-ol-lyoness-final",
+      "image": "https://a.espncdn.com/photo/2026/0220/r1617668_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-01a2b5005fb1ca8bf2b3",
+      "publisher": "ESPN",
+      "title": "Real Madrid drawn against giant killers Europa in Copa del Rey round of 16",
+      "published": "2026-12-19T00:05:12Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817837/real-madrid-europa-barcelona",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761545_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-7efb0439cc36beffc3ad",
+      "publisher": "Sky Sports",
+      "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
+      "published": "2026-12-18T23:18:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-d09c924fb625746f39f8",
+      "publisher": "ESPN",
+      "title": "Why USMNT wants Roberto Martinez as manager: attacking play and talent development",
+      "published": "2026-12-18T22:50:04Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761676_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d338add41fa48d2b29df",
+      "publisher": "ESPN",
+      "title": "How should U.S. fans feel about Martinez as next coach? Will he succeed?",
+      "published": "2026-12-18T22:47:57Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819933/roberto-martinez-coach-united-states-soccer",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761731_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d663b4ce7efd35a681dd",
+      "publisher": "ESPN",
+      "title": "Juan Carlos Amorós on shortlist for new Denver Summit FC head coach - sources",
+      "published": "2026-12-18T22:42:04Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50820433/denver-summit-nwsl-nick-cushing-juan-carlos-amoros",
+      "image": "https://a.espncdn.com/photo/2026/0425/r1649251_1296x729_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-5ee2c592d02061b71b61",
       "publisher": "Sky Sports",
@@ -24,12 +96,48 @@
       "summary": ""
     },
     {
-      "id": "wire-d663b4ce7efd35a681dd",
+      "id": "wire-151982add792998aa50c",
       "publisher": "ESPN",
-      "title": "Juan Carlos Amorós on shortlist for new Denver Summit FC head coach - sources",
-      "published": "2026-12-18T22:04:01Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50820433/denver-summit-nwsl-nick-cushing-juan-carlos-amoros",
-      "image": "https://a.espncdn.com/photo/2026/0425/r1649251_1296x729_16-9.jpg",
+      "title": "Transfer rumors, news: Spurs could move for former Juventus striker Vlahovic",
+      "published": "2026-12-18T22:28:17Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761753_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-db020ceacc5556a4b015",
+      "publisher": "ESPN",
+      "title": "NYCFC hire Lee Johnson from sister club Lommel after Robbie Keane links",
+      "published": "2026-12-18T22:24:36Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819851/new-york-city-fc-hire-lee-johnson-new-manager",
+      "image": "https://a.espncdn.com/photo/2018/0122/r317798_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-966d846312674dba9293",
+      "publisher": "ESPN",
+      "title": "Third wave of Women's World Cup ticket sales to start Monday",
+      "published": "2026-12-18T22:24:17Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819231/third-wave-ticket-sales-women-world-cup-starts-dec-21",
+      "image": "https://a.espncdn.com/photo/2026/0603/r1667518_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5c9a5c4efb601924db40",
+      "publisher": "ESPN",
+      "title": "Díaz helps Bayern get back on track with win over Bremen",
+      "published": "2026-12-18T22:23:14Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401884700",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761743_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-da817ce4772dcdb4d70d",
+      "publisher": "ESPN",
+      "title": "Xabi Alonso happy to bank on Danny Welbeck as injuries hit Chelsea forward line",
+      "published": "2026-12-18T22:13:01Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50821031/chelsea-xabi-alonso-danny-welbeck-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761747_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -42,15 +150,6 @@
       "summary": ""
     },
     {
-      "id": "wire-d338add41fa48d2b29df",
-      "publisher": "ESPN",
-      "title": "How should U.S. fans feel about Martinez as next coach? Will he succeed?",
-      "published": "2026-12-18T22:02:39Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819933/roberto-martinez-coach-united-states-soccer",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761731_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-d8fccd71d7061af0c6f1",
       "publisher": "Sky Sports",
       "title": "West Brom beat lacklustre Sheff Utd to go third",
@@ -60,30 +159,12 @@
       "summary": ""
     },
     {
-      "id": "wire-966d846312674dba9293",
-      "publisher": "ESPN",
-      "title": "Third wave of Women's World Cup ticket sales to start",
-      "published": "2026-12-18T20:49:01Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819231/third-wave-ticket-sales-women-world-cup-starts-dec-21",
-      "image": "https://a.espncdn.com/photo/2026/0603/r1667518_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-c6652c83d37dce504fa4",
-      "publisher": "ESPN",
-      "title": "Sources: Martínez nears deal to replace Pochettino as USMNT coach",
-      "published": "2026-12-18T19:55:22Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50818700/roberto-martinez-usmnt-head-coach-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761616_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-d09c924fb625746f39f8",
-      "publisher": "ESPN",
-      "title": "Why USMNT wants Roberto Martinez as manager: attacking play and talent development",
-      "published": "2026-12-18T19:36:20Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761676_1296x729_16-9.jpg",
+      "id": "wire-41e28aba7c36365e3c9a",
+      "publisher": "Sky Sports",
+      "title": "EFL latest: Rosenborg in advanced talks with Plymouth to appoint Cleverley",
+      "published": "2026-12-18T21:39:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+      "image": "https://e0.365dm.com/26/07/1920x1080/skysports-tom-cleverley-plymouth_7309277.jpg",
       "summary": ""
     },
     {
@@ -111,15 +192,6 @@
       "published": "2026-12-18T19:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13429187/scottish-football-var-review-scottish-premiership-league-cup-scottish-cup-decisions-analysed",
       "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-db020ceacc5556a4b015",
-      "publisher": "ESPN",
-      "title": "New York City FC hire Lee Johnson as new manager",
-      "published": "2026-12-18T18:56:23Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50819851/new-york-city-fc-hire-lee-johnson-new-manager",
-      "image": "https://a.espncdn.com/photo/2018/0122/r317798_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -222,15 +294,6 @@
       "summary": ""
     },
     {
-      "id": "wire-151982add792998aa50c",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-      "published": "2026-12-18T15:10:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50816453/transfer-rumors-news-arsenal-winger-shortlist-nusa",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758087_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-c7f6e9925d30f5f0c028",
       "publisher": "ESPN",
       "title": "FA chief executive Mark Bullingham's annual pay rises 8% to £958,000",
@@ -276,15 +339,6 @@
       "summary": ""
     },
     {
-      "id": "wire-01a2b5005fb1ca8bf2b3",
-      "publisher": "ESPN",
-      "title": "Real Madrid drawn against giant killers Europa in Copa del Rey round of 16",
-      "published": "2026-12-18T13:37:51Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817837/real-madrid-europa-barcelona",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761545_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-08fb2549a982a87e652e",
       "publisher": "Sky Sports",
       "title": "Liverpool latest: Iraola defends Isak form and explains midfield conundrum",
@@ -300,24 +354,6 @@
       "published": "2026-12-18T13:00:36Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817470/tenerife-players-honour-de-miguel-copa-del-rey-andorra",
       "image": "https://a.espncdn.com/photo/2026/1115/r1746148_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7d0ec8b1e2f545b58e59",
-      "publisher": "ESPN",
-      "title": "Mauricio Pochettino: Man United transfers not 'the only way to survive'",
-      "published": "2026-12-18T12:18:51Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817141/man-united-transfers-mauricio-pochettino-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1755972_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-1c1ca6f67791fe3591d1",
-      "publisher": "ESPN",
-      "title": "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out",
-      "published": "2026-12-18T12:03:23Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/0816/r1702464_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -339,15 +375,6 @@
       "summary": ""
     },
     {
-      "id": "wire-b4fbc53e020dcc36642e",
-      "publisher": "ESPN",
-      "title": "Carlos Tevez: 'Special' Lionel Messi told me 'I'll be there' for farewell match",
-      "published": "2026-12-18T11:44:03Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817002/carlos-tevez-lionel-messi-farewell",
-      "image": "https://a.espncdn.com/photo/2025/0416/r1479483_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-d928f57d352a4b3fb764",
       "publisher": "Sky Sports",
       "title": "Poch: Man Utd still more attractive than 90 per cent of clubs",
@@ -366,48 +393,12 @@
       "summary": ""
     },
     {
-      "id": "wire-409e2f5f60b5369e1e53",
-      "publisher": "ESPN",
-      "title": "Beer at Real Madrid and Barcelona? LaLiga chief wants ban ended",
-      "published": "2026-12-18T10:44:00Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50817093/beer-barcelona-real-madrid-laliga",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761512_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f3bb5d6d3cc6dddb709e",
-      "publisher": "ESPN",
-      "title": "Ollie Watkins in bust-up with Crysencio Summerville, dragged away by manager",
-      "published": "2026-12-18T10:02:39Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50816814/ollie-watkins-crysencio-summerville-al-hilal",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761509_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-528cec7710a82628e35d",
       "publisher": "Sky Sports",
       "title": "Man Utd need to play 'survival football' but will that work against Arsenal?",
       "published": "2026-12-18T09:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13624047/should-mauricio-pochettino-wait-to-change-man-utd-style-of-play-until-after-arsenal-trip",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7435328.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5e6ac7889d8bd290a701",
-      "publisher": "Sky Sports",
-      "title": "Man Utd latest: Poch reveals Rashford talks after nightclub incident",
-      "published": "2026-12-18T08:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-861c742d3f01bda86bf5",
-      "publisher": "Sky Sports",
-      "title": "Transfer Centre LIVE! Arsenal's hopes of signing Nusa dealt blow",
-      "published": "2026-12-17T22:58:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "image": "",
       "summary": ""
     },
     {
