@@ -1,10 +1,145 @@
 {
-  "updatedAt": "2026-12-20T10:28:22Z",
+  "updatedAt": "2026-12-20T15:48:17Z",
   "sourceTimes": {
-    "ESPN": "2026-12-20T10:28:22Z",
-    "Sky Sports": "2026-12-20T10:28:22Z"
+    "ESPN": "2026-12-20T15:48:17Z",
+    "Sky Sports": "2026-12-20T15:48:17Z"
   },
   "articles": [
+    {
+      "id": "wire-a1595077bfa95829d129",
+      "publisher": "ESPN",
+      "title": "Arsenal vs. Man United team news, lineups: Marcus Rashford starts",
+      "published": "2026-12-20T15:25:18Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50837657/marcus-rashford-starts-arsenal-vs-manchester-united-team-news",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762327_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4126c65e1dff489be5a0",
+      "publisher": "ESPN",
+      "title": "Premier League live updates: Can Arsenal send Man United to foot of the table?",
+      "published": "2026-12-20T15:15:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762325_1024x576_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-757b90b0e5f4abc33db3",
+      "publisher": "ESPN",
+      "title": "Erling Haaland service is Man City 'duty' - Enzo Maresca",
+      "published": "2026-12-20T14:45:59Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50837543/erling-haaland-man-city-enzo-maresca",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761963_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4e584e1082040529acce",
+      "publisher": "Sky Sports",
+      "title": "Rashford starts and Pochettino shuffles defence at Arsenal LIVE!",
+      "published": "2026-12-20T14:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/arsenal-vs-manchester-united/live/559594",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-man-utd-premier-league_7432927.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d009909f02266ccd0956",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
+      "published": "2026-12-20T14:28:20Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
+      "image": "https://a.espncdn.com/photo/2026/1011/r1729179_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6caa4c67abb7418549a9",
+      "publisher": "Sky Sports",
+      "title": "WSL: Man City thrash Everton as Russo nets in Arsenal win",
+      "published": "2026-12-20T14:15:00Z",
+      "sourceUrl": "https://www.skysports.com/football/manchester-city-women-vs-everton-women/report/575843",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-beth-mead-man-city_7438225.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6b0282b1427e05d89423",
+      "publisher": "ESPN",
+      "title": "Carlos Tevez farewell match: Who's playing with Messi, how to watch, kickoff time",
+      "published": "2026-12-20T13:52:21Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50780601/carlos-tevez-farewell-match-lionel-messi-disney",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761643_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-a64ed84bc44c051b74fa",
+      "publisher": "Sky Sports",
+      "title": "Duran stars as Celtic cruise to win at Aberdeen",
+      "published": "2026-12-20T13:50:00Z",
+      "sourceUrl": "https://www.skysports.com/football/aberdeen-vs-celtic/report/558441",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-celtic-aberdeen-camilo_7438159.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9b05399f8d7d8d75ee27",
+      "publisher": "Sky Sports",
+      "title": "Sunderland latest: Another blow! Le Bris explains Brobbey absence",
+      "published": "2026-12-20T13:25:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-45cdbe30dc72df3c6eab",
+      "publisher": "ESPN",
+      "title": "Tottenham will be successful under Roberto De Zerbi - Andy Robertson",
+      "published": "2026-12-20T12:59:26Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50836908/andy-robertson-tottenham-hotspur-successful",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762000_608x342_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e5ca78d32cc6ad8880c2",
+      "publisher": "Sky Sports",
+      "title": "Mukiele heads in to get Sunderland back in game with Crystal Palace LIVE!",
+      "published": "2026-12-20T12:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/sunderland-vs-crystal-palace/live/559603",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-b1c08c4d3949f41d3234",
+      "publisher": "Sky Sports",
+      "title": "Ipswich falling apart as Brighton score a fourth LIVE!",
+      "published": "2026-12-20T12:23:00Z",
+      "sourceUrl": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/live/559597",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-d67fe2bcfd099d568606",
+      "publisher": "ESPN",
+      "title": "Tottenham's De Zerbi slams officials in defeat: 'We're waiting for another excuse'",
+      "published": "2026-12-20T11:42:52Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762070_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-0f27bfb0796dbcb5ef07",
+      "publisher": "ESPN",
+      "title": "How Santiago Espíndola, 18, turned River Plate's season around",
+      "published": "2026-12-20T11:32:26Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50832861/santiago-espindola-river-plate-copa-libertadores",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762229_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-73940c388451d5dbb376",
+      "publisher": "Sky Sports",
+      "title": "Rangers hit two quick goals vs Hearts LIVE!",
+      "published": "2026-12-20T10:44:00Z",
+      "sourceUrl": "https://www.skysports.com/football/rangers-vs-hearts/live/558445",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-nico-raskin-rangers_7438366.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-ed1a6d794db98fcc6668",
       "publisher": "ESPN",
@@ -15,30 +150,12 @@
       "summary": ""
     },
     {
-      "id": "wire-d009909f02266ccd0956",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Real Madrid eye Liverpool's Szoboszlai",
-      "published": "2026-12-20T10:06:35Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
-      "image": "https://a.espncdn.com/photo/2026/1011/r1729179_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-8bb2a80124b49e6682f2",
       "publisher": "ESPN",
       "title": "Matheus Cunha: Relegation 'a worry' - we 'forgot what Man United is'",
       "published": "2026-12-20T08:00:11Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50827274/man-united-matheus-cunha-premier-league-relegation",
       "image": "https://a.espncdn.com/photo/2026/1208/r1757331_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7a244b1e156d68c95da1",
-      "publisher": "ESPN",
-      "title": "USMNT star Christian Pulisic scores 50th AC Milan goal in draw with Como",
-      "published": "2026-12-19T23:43:40Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762009_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -66,15 +183,6 @@
       "published": "2026-12-19T22:45:39Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50825838/mikel-arteta-arsenal-man-united-pochettino",
       "image": "https://a.espncdn.com/photo/2026/1219/r1761897_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-0fab9590a9858a07b286",
-      "publisher": "Sky Sports",
-      "title": "Papers: Man Utd and Arsenal in race to sign Watkins",
-      "published": "2026-12-19T22:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk",
-      "image": "",
       "summary": ""
     },
     {
@@ -120,33 +228,6 @@
       "published": "2026-12-19T21:22:32Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50830177/cody-gakpo-liverpool-andoni-iraola-spurs",
       "image": "https://a.espncdn.com/photo/2026/1219/r1762079_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5b6288af54c9b677dede",
-      "publisher": "ESPN",
-      "title": "Gianluigi Donnarumma backed by Man City boss despite leaving him 'shaking'",
-      "published": "2026-12-19T21:01:04Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828609/enzo-maresca-gianluigi-donnarumma-error-man-city-hull",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762008_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-d67fe2bcfd099d568606",
-      "publisher": "ESPN",
-      "title": "Tottenham's De Zerbi slams officials in defeat: 'We're waiting for another excuse'",
-      "published": "2026-12-19T20:55:22Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762070_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4ded9f2ca9264a41351f",
-      "publisher": "Sky Sports",
-      "title": "Spurs latest: De Zerbi backs Solanke to rediscover form despite Liverpool misses",
-      "published": "2026-12-19T20:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
       "summary": ""
     },
     {
@@ -204,15 +285,6 @@
       "summary": ""
     },
     {
-      "id": "wire-4557c387734eb039d55d",
-      "publisher": "Sky Sports",
-      "title": "Man City latest: 'Donnarumma problem looms over Maresca'",
-      "published": "2026-12-19T19:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-07f00897d80ebf7b76e9",
       "publisher": "Sky Sports",
       "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
@@ -231,24 +303,6 @@
       "summary": ""
     },
     {
-      "id": "wire-224fcc7d637b0417c6fb",
-      "publisher": "ESPN",
-      "title": "Alex Scott head injury not a 'big concern' - Bournemouth boss",
-      "published": "2026-12-19T19:03:15Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828972/alex-scott-injury-bournemouth-marco-rose",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762028_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-002fc6e21c44057305ce",
-      "publisher": "ESPN",
-      "title": "Wrexham send visiting co-owner Ryan Reynolds home with 'important win'",
-      "published": "2026-12-19T18:46:24Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828782/wrexham-ryan-reynolds-owner-qpr-championship-phil-parkinson",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762021_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-c740b761097a88e54bff",
       "publisher": "Sky Sports",
       "title": "Maresca admits he was 'shaking' after Donnarumma error",
@@ -258,66 +312,12 @@
       "summary": ""
     },
     {
-      "id": "wire-1fa45659d17f3f13f1e3",
-      "publisher": "ESPN",
-      "title": "Calvert-Lewin leads Leeds past 10-man Fulham",
-      "published": "2026-12-19T17:20:21Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879201",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761980_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9ffc107cb649056726b0",
-      "publisher": "ESPN",
-      "title": "Haaland strikes twice, Man City edge past Hull",
-      "published": "2026-12-19T17:14:57Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879199",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761963_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-405e86d78c7563ca34db",
-      "publisher": "ESPN",
-      "title": "Kaboré, Moore strikes see Wrexham past QPR; playoff spots back in sight",
-      "published": "2026-12-19T17:06:50Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401880077",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761968_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-3385dacbc077c74471fe",
-      "publisher": "Sky Sports",
-      "title": "Sakamoto's late header earns Coventry crucial point at Bournemouth",
-      "published": "2026-12-19T17:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/bournemouth-vs-coventry-city/report/559595",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tatsuhiro-sakamoto_7437574.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-43425e6b82982c904438",
       "publisher": "Sky Sports",
       "title": "Haaland sees off Hull despite scare after Donnarumma error",
       "published": "2026-12-19T17:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
       "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-d2dcdb1b7def73f76b43",
-      "publisher": "Sky Sports",
-      "title": "Leeds late show sinks 10-man Fulham as VAR takes centre-stage",
-      "published": "2026-12-19T17:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-dominic-clavert-lewin_7437562.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-3dec75d0c9b5ea4ffb30",
-      "publisher": "Sky Sports",
-      "title": "Boro stay top, Wolves beaten & West Ham win - EFL highlights",
-      "published": "2026-12-19T11:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13625569/birmingham-vs-west-ham-live-championship-match-updates-score-stream-and-free-highlights",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-tommy-conway-middlesbrough_7437546.jpg",
       "summary": ""
     },
     {
@@ -345,6 +345,15 @@
       "published": "2026-12-17T14:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13624095/premier-league-predictions-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
       "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-a976425800631f642271",
+      "publisher": "Sky Sports",
+      "title": "Forest lead but Everton back in it through Armstrong LIVE!",
+      "published": "2026-11-10T13:24:00Z",
+      "sourceUrl": "https://www.skysports.com/football/nottingham-forest-vs-everton/live/559602",
+      "image": "",
       "summary": ""
     }
   ]
