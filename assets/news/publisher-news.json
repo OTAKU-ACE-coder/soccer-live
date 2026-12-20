@@ -1,10 +1,28 @@
 {
-  "updatedAt": "2026-12-19T23:55:57Z",
+  "updatedAt": "2026-12-20T04:48:11Z",
   "sourceTimes": {
-    "ESPN": "2026-12-19T23:55:57Z",
-    "Sky Sports": "2026-12-19T23:55:57Z"
+    "ESPN": "2026-12-20T04:48:11Z",
+    "Sky Sports": "2026-12-20T04:48:11Z"
   },
   "articles": [
+    {
+      "id": "wire-7a244b1e156d68c95da1",
+      "publisher": "ESPN",
+      "title": "USMNT star Christian Pulisic scores 50th AC Milan goal in draw with Como",
+      "published": "2026-12-19T23:43:40Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1762009_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-60e994f599f835883e02",
+      "publisher": "ESPN",
+      "title": "Players' union blasts Perth Glory over late payments as A-Leagues CBA nears",
+      "published": "2026-12-19T23:40:46Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50825216/aleague-perth-glory-payments-pfa-cba",
+      "image": "https://a.espncdn.com/photo/2026/1219/r1761882_1296x518_5-2.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-15bfb6de7a67205b6eaf",
       "publisher": "ESPN",
@@ -75,15 +93,6 @@
       "published": "2026-12-19T21:22:32Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50830177/cody-gakpo-liverpool-andoni-iraola-spurs",
       "image": "https://a.espncdn.com/photo/2026/1219/r1762079_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7a244b1e156d68c95da1",
-      "publisher": "ESPN",
-      "title": "USMNT star Christian Pulisic scores 50th AC Milan goal in draw with Como",
-      "published": "2026-12-19T21:02:34Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1762009_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -318,15 +327,6 @@
       "published": "2026-12-19T17:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/leeds-united-vs-fulham/report/559599",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-dominic-clavert-lewin_7437562.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-a929d002ff2948d8a4f7",
-      "publisher": "ESPN",
-      "title": "Yoane Wissa's attempt to prod Brentford fans backfires spectacularly",
-      "published": "2026-12-19T15:32:31Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50827240/yoane-wissa-brentford-newcastle",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761935_1296x729_16-9.jpg",
       "summary": ""
     },
     {
