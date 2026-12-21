@@ -1,10 +1,280 @@
 {
-  "updatedAt": "2026-12-21T08:46:23Z",
+  "updatedAt": "2026-12-21T18:16:51Z",
   "sourceTimes": {
-    "ESPN": "2026-12-21T08:46:23Z",
-    "Sky Sports": "2026-12-21T08:46:23Z"
+    "ESPN": "2026-12-21T18:16:51Z",
+    "Sky Sports": "2026-12-21T18:16:51Z"
   },
   "articles": [
+    {
+      "id": "wire-5e6ac7889d8bd290a701",
+      "publisher": "Sky Sports",
+      "title": "Man Utd latest: Carra urges Poch to fix defence to avoid relegation",
+      "published": "2026-12-21T17:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-10f1701a67e4ae08a6e5",
+      "publisher": "ESPN",
+      "title": "Messi: I'll miss being part of Argentina team but made right decision",
+      "published": "2026-12-21T16:54:00Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50849180/lionel-messi-miss-argentina-made-right-decision",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762669_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-0b6752dcc67150d1a120",
+      "publisher": "ESPN",
+      "title": "Man City's Jérémy Doku fined over Mercedes speeding incident",
+      "published": "2026-12-21T16:36:04Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50849053/man-city-jeremy-doku",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762848_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f28c5f0eb0b0690e39ac",
+      "publisher": "ESPN",
+      "title": "Barcelona to temporarily move out of Camp Nou again in 2027",
+      "published": "2026-12-21T16:30:30Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50849048/barcelona-temporarily-move-camp-nou-2027",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762846_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d7ecc79ce113049a0fd1",
+      "publisher": "ESPN",
+      "title": "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
+      "published": "2026-12-21T15:28:20Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847289/man-united-relegation-premier-league-arsenal",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-19b8733f677b546b7ad3",
+      "publisher": "ESPN",
+      "title": "Man United will struggle to attract new players in January - Wayne Rooney",
+      "published": "2026-12-21T15:15:57Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847429/manchester-united-transfers-wayne-rooney-alan-shearer",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762761_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e6a2833210a9278837fa",
+      "publisher": "Sky Sports",
+      "title": "Does being top or bottom of Premiership at Christmas mean triumph and misery?",
+      "published": "2026-12-21T15:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-8d518ff3b7541c0301f3",
+      "publisher": "ESPN",
+      "title": "How new USMNT boss Roberto Martínez will be different from Mauricio Pochettino",
+      "published": "2026-12-21T14:51:21Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50846666/usmnt-roberto-martinez-pochettino-ussf-world-cup",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762743_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-107574d77b0f93930b05",
+      "publisher": "ESPN",
+      "title": "Enzo Maresca insists Rayan Cherki and Enzo Fernández can play in same team",
+      "published": "2026-12-21T14:42:54Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50848455/man-city-rayan-cherki-enzo-fernandez-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762819_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e28d13b5403f207e439e",
+      "publisher": "Sky Sports",
+      "title": "West Ham latest: 'It's been a whirlwind' - Parker reflects on Hammers start",
+      "published": "2026-12-21T14:40:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9b75995bd28ca2860937",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Bayern eye Man United's Joshua Zirkzee to replace Harry Kane",
+      "published": "2026-12-21T14:22:25Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
+      "image": "https://a.espncdn.com/photo/2026/0819/r1704047_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-957a1d6e9b7a4052cb22",
+      "publisher": "ESPN",
+      "title": "Roberto Martínez succeeds Mauricio Pochettino as USMNT coach",
+      "published": "2026-12-21T14:20:35Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50844220/roberto-martinez-named-usa-coach-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762651_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-30ce6bea86901d6c22d4",
+      "publisher": "Sky Sports",
+      "title": "Martinez named as Pochettino successor at USA",
+      "published": "2026-12-21T14:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-8d9beef4e3a6d77f590d",
+      "publisher": "Sky Sports",
+      "title": "Man Utd's most significant transfer window ever - but can they spend?",
+      "published": "2026-12-21T14:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626463/man-utd-transfers",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7423526.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-b6eb84e08b8f5d68a67c",
+      "publisher": "ESPN",
+      "title": "FIFPRO report flags workload, fixture concerns ahead of Women's World Cup",
+      "published": "2026-12-21T12:29:22Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50841514/fifpro-report-flags-concerns-ahead-womens-world-cup",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762527_594x334_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d8aab82d947a848a4863",
+      "publisher": "ESPN",
+      "title": "Liverpool's Milos Kerkez hits back at social media critics: 'I don't need that stuff'",
+      "published": "2026-12-21T12:00:13Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847466/liverpool-milos-kerkez",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762763_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-034761b7b06bd0431ace",
+      "publisher": "Sky Sports",
+      "title": "Why 'good guy' Cushing is the perfect tactical fit for Arsenal",
+      "published": "2026-12-21T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626422/why-nick-cushing-will-suit-arsenals-style-of-play-as-they-seek-to-turn-failing-womens-super-league-season-around",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-3384f44e8af5970856b5",
+      "publisher": "Sky Sports",
+      "title": "WATCH and VOTE: Best PL saves and assists of 2026",
+      "published": "2026-12-21T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13197324/premier-league-team-news-injury-latest-suspensions-previews-and-fantasy-football-live-updates",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-993ddc90fd498f144fdf",
+      "publisher": "Sky Sports",
+      "title": "Ref Watch: Maguire incident not a penalty as Sherwood warns over 'reputation'",
+      "published": "2026-12-21T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-dddd9946f28b7266ae97",
+      "publisher": "Sky Sports",
+      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
+      "published": "2026-12-21T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-d646a32ef1f3ae2b34ad",
+      "publisher": "Sky Sports",
+      "title": "#AskKaveh: Your questions answered on Man Utd, Man City, Arsenal and more!",
+      "published": "2026-12-21T11:48:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-kaveh-solhekol-ask-kaveh_7414639.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-08fb2549a982a87e652e",
+      "publisher": "Sky Sports",
+      "title": "Liverpool latest: Reds to resist Bayern Munich interest in Ngumoha",
+      "published": "2026-12-21T11:21:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f35a0e95310ae6e9f399",
+      "publisher": "ESPN",
+      "title": "Carlos Tevez scores four in emotional farewell match, Lionel Messi three",
+      "published": "2026-12-21T11:11:42Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50844414/carlos-tevez-lionel-messi-exhibition-match-adios-apache",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762668_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e738e3dee655e2aaf729",
+      "publisher": "ESPN",
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "published": "2026-12-21T11:06:56Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "image": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4a949f0f243eb31d9826",
+      "publisher": "ESPN",
+      "title": "Recap Carlos Tevez's farewell as Lionel Messi leads star-studded tribute at La Bombonera",
+      "published": "2026-12-21T10:42:09Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847186/carlos-tevez-farewell-leo-messi-boca-juniors-bombonera",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762757_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f6b49ca1f8345ee96a4a",
+      "publisher": "ESPN",
+      "title": "Gabriel Batistuta after Carlos Tevez match: I 'couldn't walk' four years ago",
+      "published": "2026-12-21T10:26:00Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847075/gabriel-batistuta-carlos-tevez-messi",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762749_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-1d5e6aac80441a047bce",
+      "publisher": "ESPN",
+      "title": "USMNT's Sebastian Berhalter suffers gruesome finger injury",
+      "published": "2026-12-21T09:43:16Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50846856/usmnt-sebastian-berhalter-suffers-gruesome-finger-injury",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762746_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-a9c7632c0d9c8f8fe046",
+      "publisher": "Sky Sports",
+      "title": "Euro Debrief: We need to talk about Raphinha",
+      "published": "2026-12-21T09:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13625649/raphinha-kylian-mbappe-and-jude-bellingham-in-the-goals-as-lazio-score-six-and-leverkusen-go-top-euro-debrief",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-raphinha-barcelona_7438955.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4ded9f2ca9264a41351f",
+      "publisher": "Sky Sports",
+      "title": "Spurs latest: Trabzonspor agree £10m Richarlison fee",
+      "published": "2026-12-21T09:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-83576b1cdd5bc6b62a8d",
+      "publisher": "Sky Sports",
+      "title": "Everton latest: Watch as 'fuming' Moyes tells Barry to 'stop falling down'",
+      "published": "2026-12-21T09:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-8d2da71c382e6832e109",
       "publisher": "ESPN",
@@ -15,39 +285,12 @@
       "summary": ""
     },
     {
-      "id": "wire-f35a0e95310ae6e9f399",
-      "publisher": "ESPN",
-      "title": "Carlos Tevez scores four in emotional farewell match, Lionel Messi three",
-      "published": "2026-12-21T08:39:31Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50844414/carlos-tevez-lionel-messi-exhibition-match-adios-apache",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762668_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-ef9580ff8f7ef3422438",
       "publisher": "ESPN",
       "title": "The MLS season is over. Now what? Inside the first days of the offseason",
       "published": "2026-12-21T08:38:11Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50840544/mls-cup-championship-offseason",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762487_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9b75995bd28ca2860937",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Bayern eye Man United's Joshua Zirkzee to replace Harry Kane",
-      "published": "2026-12-21T08:34:52Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
-      "image": "https://a.espncdn.com/photo/2026/0819/r1704047_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-993ddc90fd498f144fdf",
-      "publisher": "Sky Sports",
-      "title": "Ref Watch LIVE! Send in your questions for Dermot",
-      "published": "2026-12-21T08:25:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
-      "image": "",
       "summary": ""
     },
     {
@@ -62,7 +305,7 @@
     {
       "id": "wire-4c82d8740a680ad46faa",
       "publisher": "Sky Sports",
-      "title": "Merson: The next six games will decide Chelsea's season",
+      "title": "Merson: Chelsea could become Arsenal's closest challengers",
       "published": "2026-12-21T08:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-merse-says-chelsea_7433152.jpg",
@@ -105,15 +348,6 @@
       "summary": ""
     },
     {
-      "id": "wire-aeb831b0d551576ef6f7",
-      "publisher": "ESPN",
-      "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
-      "published": "2026-12-21T02:11:27Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762414_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-1899c6a035dfd553e67c",
       "publisher": "ESPN",
       "title": "A-League Women Stocks: Melbourne Victory's 1,344-day wait for derby delight",
@@ -132,120 +366,12 @@
       "summary": ""
     },
     {
-      "id": "wire-e1b30cac89f66fdc6354",
-      "publisher": "Sky Sports",
-      "title": "Papers: Chiesa to leave Liverpool, Richarlison set for Turkey switch",
-      "published": "2026-12-20T22:45:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13626330/transfer-news-federico-chiesa-to-leave-liverpool-in-january-as-spurs-outcast-richarlison-nears-move-to-turkey-paper-talk",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-b85ddd273cdcf25e8f69",
       "publisher": "ESPN",
       "title": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
       "published": "2026-12-20T22:42:43Z",
       "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401882763",
       "image": "https://a.espncdn.com/photo/2026/1220/r1762522_2_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5ee2c592d02061b71b61",
-      "publisher": "Sky Sports",
-      "title": "Euro latest: Bellingham scores Real Madrid's last goal of 2026 in win at Deportivo",
-      "published": "2026-12-20T22:15:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-51e27f5700056f13199d",
-      "publisher": "ESPN",
-      "title": "Mauricio Pochettino: Bottom three a 'disaster' but Man United will survive",
-      "published": "2026-12-20T22:02:48Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762442_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-c9c7b4e04dd801613948",
-      "publisher": "ESPN",
-      "title": "Bruno Fernandes: Relegation 'won't happen' to Man United",
-      "published": "2026-12-20T21:27:04Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762429_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-2b7a73d2866934e6d4a6",
-      "publisher": "ESPN",
-      "title": "Arsenal hold on to leave Man United bottom at Christmas",
-      "published": "2026-12-20T20:51:24Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879204",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762416_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-21289cec5ebfbdffce8e",
-      "publisher": "ESPN",
-      "title": "Unwanted Premier League record broken for games without a clean sheet",
-      "published": "2026-12-20T20:18:16Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50838835/ipswich-premier-league-record-clean-sheet",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762408_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-3cb403b83221490c25e3",
-      "publisher": "ESPN",
-      "title": "Ipswich sack Gary O'Neil as Premier League relegation fears increase",
-      "published": "2026-12-20T20:16:51Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761507_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-ffab07c794300a58d929",
-      "publisher": "ESPN",
-      "title": "Cristiano Ronaldo fails to edge closer to 1,000 goals, but notches crucial assist",
-      "published": "2026-12-20T20:16:39Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50839529/cristiano-ronaldo-goals-assist-al-nassr-1000",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762441_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f90d4b141db5e9322948",
-      "publisher": "ESPN",
-      "title": "Mikel Arteta: 'Never a penalty' on Harry Maguire in Arsenal win",
-      "published": "2026-12-20T20:10:55Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50839608/arteta-gabriel-foul-maguire-never-penalty",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762431_2_594x334_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-aa9d946d4d5b0ccd4709",
-      "publisher": "Sky Sports",
-      "title": "Rashford debate: EVERY word of Keane and Richards' heated exchange",
-      "published": "2026-12-20T20:10:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13626292/marcus-rashford-debate-every-word-of-roy-keane-and-micah-richards-heated-exchange-about-the-man-utd-player",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-marcus-rashford-arsenal_7438857.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7de3fd583d658f74163d",
-      "publisher": "Sky Sports",
-      "title": "Ipswich latest: Three candidates in running for manager's job",
-      "published": "2026-12-20T20:09:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-ipswich-news-rumours_7331921.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-8a8443fc045aa090c881",
-      "publisher": "ESPN",
-      "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
-      "published": "2026-12-20T20:01:58Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762433_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -258,24 +384,6 @@
       "summary": ""
     },
     {
-      "id": "wire-cacd11f4c85fdcb2f5be",
-      "publisher": "ESPN",
-      "title": "VAR review: Man United fortunate to get penalty decision in defeat at Arsenal",
-      "published": "2026-12-20T19:42:46Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762412_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9eb2ab079bf2eb9c58c8",
-      "publisher": "Sky Sports",
-      "title": "Stale, lacking control and disrespectful - what pundits said about Arsenal win",
-      "published": "2026-12-20T19:08:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-28ffe6c07d5f57b6e377",
       "publisher": "Sky Sports",
       "title": "Fernandes says relegation 'won't happen' to Man Utd",
@@ -285,66 +393,12 @@
       "summary": ""
     },
     {
-      "id": "wire-5e6ac7889d8bd290a701",
+      "id": "wire-6c7adf7818154ff1ed43",
       "publisher": "Sky Sports",
-      "title": "Man Utd bottom at Christmas - all the key relegation stats",
-      "published": "2026-12-20T18:50:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-6b0282b1427e05d89423",
-      "publisher": "ESPN",
-      "title": "Carlos Tevez farewell match: Who's playing with Messi, how to watch, kickoff time",
-      "published": "2026-12-20T18:38:24Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50780601/carlos-tevez-farewell-match-lionel-messi-disney",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761643_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-6d2dec5d9bab30d5291a",
-      "publisher": "Sky Sports",
-      "title": "Arsenal edge thriller to leave Man Utd bottom at Christmas",
-      "published": "2026-12-20T18:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-4126c65e1dff489be5a0",
-      "publisher": "ESPN",
-      "title": "Premier League recap: Arsenal's win keeps Man United bottom of the table",
-      "published": "2026-12-20T18:26:12Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50801001/premier-league-live-updates-arsenal-manchester-united",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762378_2_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-76a09034c2423ecf5f7d",
-      "publisher": "Sky Sports",
-      "title": "Sunderland snatch late point as Palace sacrifice another lead",
-      "published": "2026-12-20T16:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/sunderland-vs-crystal-palace/report/559603",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-ba5714ea1d53e4a2bfb0",
-      "publisher": "Sky Sports",
-      "title": "PL Predictions: Christmas cards on the agenda on MNF?",
-      "published": "2026-12-17T14:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13624095/premier-league-predictions-jones-knows-best-bets-liverpool-vs-tottenham-arsenal-vs-manchester-united-and-more",
-      "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f9ef8b998d20dd893652",
-      "publisher": "Sky Sports",
-      "title": "Ipswich sack manager O'Neil",
-      "published": "2026-12-12T17:23:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13623119/ipswich-sack-manager-gary-oneil-after-heavy-defeat-at-brighton-with-club-in-premier-league-relegation-zone",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gary-o-neil-ipswich_7431312.jpg",
+      "title": "'Not many places better than Villa' -  McGinn ahead of Rogers & Martinez reunion",
+      "published": "2026-12-19T10:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-john-mcginn_7436435.jpg",
       "summary": ""
     }
   ]
