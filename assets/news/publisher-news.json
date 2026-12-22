@@ -1,10 +1,181 @@
 {
-  "updatedAt": "2026-12-22T15:08:02Z",
+  "updatedAt": "2026-12-22T20:53:52Z",
   "sourceTimes": {
-    "ESPN": "2026-12-22T15:08:02Z",
-    "Sky Sports": "2026-12-22T15:08:02Z"
+    "ESPN": "2026-12-22T20:53:52Z",
+    "Sky Sports": "2026-12-22T20:53:52Z"
   },
   "articles": [
+    {
+      "id": "wire-032bdf69acbb3014bf8c",
+      "publisher": "ESPN",
+      "title": "Maradona doctors, caregivers get 3-10 year prison sentences",
+      "published": "2026-12-22T19:46:06Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50858656/diego-maradona-doctors-caregivers-prison-sentences",
+      "image": "https://a.espncdn.com/photo/2024/0913/r1385699_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-80c407aa1c900701ab1e",
+      "publisher": "ESPN",
+      "title": "England assistant coach Anthony Barry in talks over Ipswich vacancy",
+      "published": "2026-12-22T19:38:42Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50860700/england-assistant-coach-anthony-barry-talks-ipswich",
+      "image": "https://a.espncdn.com/photo/2026/0929/r1723557_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-b77d1ee880849a7bf273",
+      "publisher": "ESPN",
+      "title": "De Zerbi: 'Nothing is decided' about Richarlison, January transfers",
+      "published": "2026-12-22T19:37:08Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50860279/roberto-de-zerbi-decided-richarlison-transfers",
+      "image": "https://a.espncdn.com/photo/2026/0831/r1709588_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-dfdd4e0ce4f6401ec33f",
+      "publisher": "ESPN",
+      "title": "Report: Nico O'Reilly set to sign new Manchester City deal",
+      "published": "2026-12-22T19:16:52Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50860513/nico-oreilly-sign-new-manchester-city-deal-report",
+      "image": "https://a.espncdn.com/photo/2026/0911/r1714794_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-81afb9c92936912f08c5",
+      "publisher": "ESPN",
+      "title": "Richarlison verbally agrees Trabzonspor move from Tottenham - sources",
+      "published": "2026-12-22T19:05:21Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50857086/richarlison-trabzonspor-tottenhaam",
+      "image": "https://a.espncdn.com/photo/2026/0801/r1696282_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6ef900726c761a4948cf",
+      "publisher": "ESPN",
+      "title": "Man United fans plan another protest before Forest match",
+      "published": "2026-12-22T18:35:13Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50859804/manchester-united-fans-plan-protest-nottingham-forest",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1755891_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-7de3fd583d658f74163d",
+      "publisher": "Sky Sports",
+      "title": "Ipswich latest: England No. 2 Barry frontrunner to take over",
+      "published": "2026-12-22T18:33:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-anthony-barry-england_7440076.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-28b6fdc2aeaa90b19f1b",
+      "publisher": "ESPN",
+      "title": "Barcelona fend off WSL threat as Patri Guijarro extends deal to '29",
+      "published": "2026-12-22T18:32:48Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50859451/patri-guijarro-extends-barcelona-contract-2029",
+      "image": "https://a.espncdn.com/photo/2026/1013/r1730133_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-08fb2549a982a87e652e",
+      "publisher": "Sky Sports",
+      "title": "Liverpool latest: Bayern target Ngumoha provides update on his future",
+      "published": "2026-12-22T17:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4ded9f2ca9264a41351f",
+      "publisher": "Sky Sports",
+      "title": "Spurs latest: No new striker? De Zerbi sends clear Solanke message",
+      "published": "2026-12-22T17:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-50899d2581fd2abdf5e7",
+      "publisher": "ESPN",
+      "title": "Sam Kerr returns to Chelsea just six months after move to NWSL",
+      "published": "2026-12-22T16:50:41Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50858776/sam-kerr-transfer-chelsea-wsl-gotham-fc",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763251_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c5994f1ffc747447c4c9",
+      "publisher": "ESPN",
+      "title": "January transfer needs for all 14 Women's Super League teams",
+      "published": "2026-12-22T16:38:56Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847695/january-transfer-needs-women-super-league-teams",
+      "image": "https://a.espncdn.com/photo/2026/0429/r1650953_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-8409d43f0c646388cdbd",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Arsenal want FC Porto midfielder Victor Froholdt",
+      "published": "2026-12-22T16:38:23Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763150_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-40e1aec7ea584a16a591",
+      "publisher": "Sky Sports",
+      "title": "Club legend Kerr to rejoin Chelsea Women",
+      "published": "2026-12-22T16:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-5e8f975d9a6f1673a32f",
+      "publisher": "Sky Sports",
+      "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
+      "published": "2026-12-22T16:15:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games",
+      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-badges_7380864.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-0546705925099e510dc7",
+      "publisher": "Sky Sports",
+      "title": "Man Utd consider Toney move as January striker search intensifies",
+      "published": "2026-12-22T16:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626854/man-utd-transfer-news-ivan-toney-among-striker-targets-as-united-consider-january-move-for-al-ahli-forward",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-5e6ac7889d8bd290a701",
+      "publisher": "Sky Sports",
+      "title": "Man Utd latest: Poch targetting early January deals",
+      "published": "2026-12-22T16:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-989fc17b4f1eaa0a8497",
+      "publisher": "ESPN",
+      "title": "Emotional Jude Bellingham 'humbled' to receive Freedom of Dudley",
+      "published": "2026-12-22T15:56:07Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50858556/jude-bellingham-freedom-dudley-birmingham",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763234_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-0cc178037c8e9491530a",
+      "publisher": "ESPN",
+      "title": "NWSL's Denver Summit set to sign Kenza Dali from San Diego Wave - sources",
+      "published": "2026-12-22T15:44:05Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50858174/nwsl-denver-summit-kenza-dali-sources-san-diego-wave",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763219_1296x729_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-864dcbb2a22ee0dbbfa5",
       "publisher": "Sky Sports",
@@ -48,33 +219,6 @@
       "published": "2026-12-22T13:51:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-transfers_7439756.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-81afb9c92936912f08c5",
-      "publisher": "ESPN",
-      "title": "Richarlison verbally agrees Trabzonspor move from Tottenham - sources",
-      "published": "2026-12-22T13:07:59Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50857086/richarlison-trabzonspor-tottenhaam",
-      "image": "https://a.espncdn.com/photo/2026/0801/r1696282_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-8409d43f0c646388cdbd",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Arsenal want FC Porto midfielder Victor Froholdt",
-      "published": "2026-12-22T13:06:46Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763150_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4ded9f2ca9264a41351f",
-      "publisher": "Sky Sports",
-      "title": "Spurs latest: Richarlison agrees to join Trabzonspor",
-      "published": "2026-12-22T12:36:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
       "summary": ""
     },
     {
@@ -159,15 +303,6 @@
       "summary": ""
     },
     {
-      "id": "wire-4557c387734eb039d55d",
-      "publisher": "Sky Sports",
-      "title": "Man City latest: Atletico interested in Ait-Nouri",
-      "published": "2026-12-22T09:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-cacd11f4c85fdcb2f5be",
       "publisher": "ESPN",
       "title": "VAR review: Why João Gomes shouldn't have been sent off vs. Chelsea",
@@ -192,15 +327,6 @@
       "published": "2026-12-22T08:04:04Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
       "image": "https://a.espncdn.com/photo/2026/1218/r1761624_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-c5994f1ffc747447c4c9",
-      "publisher": "ESPN",
-      "title": "January transfer needs for all 14 Women's Super League teams",
-      "published": "2026-12-22T08:02:30Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847695/january-transfer-needs-women-super-league-teams",
-      "image": "https://a.espncdn.com/photo/2026/0429/r1650953_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -267,33 +393,6 @@
       "summary": ""
     },
     {
-      "id": "wire-3b0c4ffd2ed2745a604b",
-      "publisher": "ESPN",
-      "title": "Chelsea's failing transfer strategy on full display in Aston Villa loss",
-      "published": "2026-12-22T00:38:03Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1763038_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-66c633723801386fd367",
-      "publisher": "ESPN",
-      "title": "Unai Emery: Aston Villa's win at Chelsea 'is my Christmas'",
-      "published": "2026-12-21T23:57:47Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1763033_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-6d2e71223cf6c8a5631d",
-      "publisher": "ESPN",
-      "title": "USL Super League to adopt new revenue-sharing plan",
-      "published": "2026-12-21T23:42:15Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50852447/usl-super-league-adopts-new-revenue-sharing-plan",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1763023_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-10be5317c47b34af5dc6",
       "publisher": "Sky Sports",
       "title": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
@@ -303,30 +402,12 @@
       "summary": ""
     },
     {
-      "id": "wire-c4cd34a92e47f1d38c2c",
-      "publisher": "Sky Sports",
-      "title": "Papers: Man Utd set to revive interest in Premier League defender",
-      "published": "2026-12-21T22:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-4b8e869b471adce6156c",
       "publisher": "Sky Sports",
       "title": "Aston Villa latest: Ref was 'very fast' to send Gomes off, says McGinn",
       "published": "2026-12-21T22:25:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-20426a5ea252cd695b91",
-      "publisher": "ESPN",
-      "title": "Sources: Chelsea eye Sam Kerr return six months after exit",
-      "published": "2026-12-21T22:17:19Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50851646/chelsea-sam-kerr-return-gotham-six-months-exit",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762998_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -348,15 +429,6 @@
       "summary": ""
     },
     {
-      "id": "wire-5e6ac7889d8bd290a701",
-      "publisher": "Sky Sports",
-      "title": "Man Utd latest: Carra hits out at 'ridiculous' Fernandes criticism",
-      "published": "2026-12-21T20:19:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-09e4df6f8da82ac9bad8",
       "publisher": "Sky Sports",
       "title": "Man City appeal hearing concludes",
@@ -366,39 +438,12 @@
       "summary": ""
     },
     {
-      "id": "wire-30ce6bea86901d6c22d4",
-      "publisher": "Sky Sports",
-      "title": "VOTE! Neville and Carra reveal their PL TotS so far - but who wins?",
-      "published": "2026-12-21T19:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-8d9beef4e3a6d77f590d",
       "publisher": "Sky Sports",
       "title": "Man Utd's most significant transfer window ever - but can they spend?",
       "published": "2026-12-21T14:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13626463/man-utd-transfers",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7423526.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-dddd9946f28b7266ae97",
-      "publisher": "Sky Sports",
-      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
-      "published": "2026-12-21T12:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-d646a32ef1f3ae2b34ad",
-      "publisher": "Sky Sports",
-      "title": "#AskKaveh: Your questions answered on Man Utd, Man City, Arsenal and more!",
-      "published": "2026-12-21T11:48:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-kaveh-solhekol-ask-kaveh_7414639.jpg",
       "summary": ""
     },
     {
