@@ -1,17 +1,107 @@
 {
-  "updatedAt": "2026-12-23T15:10:22Z",
+  "updatedAt": "2026-12-23T20:47:09Z",
   "sourceTimes": {
-    "ESPN": "2026-12-23T15:10:22Z",
-    "Sky Sports": "2026-12-23T15:10:22Z"
+    "ESPN": "2026-12-23T20:47:09Z",
+    "Sky Sports": "2026-12-23T20:47:09Z"
   },
   "articles": [
     {
-      "id": "wire-a178c745c3f0c70143a8",
+      "id": "wire-a624afc2017785261df6",
+      "publisher": "ESPN",
+      "title": "Cristiano Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
+      "published": "2026-12-23T19:31:52Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763660_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-30ce6bea86901d6c22d4",
       "publisher": "Sky Sports",
-      "title": "Brighton latest: Dunk signs one-year contract extension",
-      "published": "2026-12-23T15:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279295/brighton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-brighton-club-blog_7326693.jpg",
+      "title": "Ronaldo edges closer to goal 1,000 in Super Cup triumph",
+      "published": "2026-12-23T19:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7440702.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d82d6f202c66679be4ee",
+      "publisher": "ESPN",
+      "title": "New York Cosmos cease operations, seventh team to fold in USL pyramid",
+      "published": "2026-12-23T18:37:13Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50867343/new-york-cosmos-cease-operations-usl-league-one",
+      "image": "https://a.espncdn.com/photo/2024/0201/r1285327_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9199cbf703e5e757e95e",
+      "publisher": "ESPN",
+      "title": "Sources: Reign in talks to sign USWNT's Michelle Cooper from KC Current",
+      "published": "2026-12-23T17:47:08Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50867540/seattle-reign-talks-sign-uswnt-michelle-cooper-current",
+      "image": "https://a.espncdn.com/photo/2026/0901/r1709791_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d1c0e1b7b8149efc2761",
+      "publisher": "ESPN",
+      "title": "Quincy Promes loses appeal against conviction for cocaine smuggling, stabbing",
+      "published": "2026-12-23T17:19:45Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50867401/quincy-promes-loses-appeal-conviction-cocaine-smuggling",
+      "image": "https://a.espncdn.com/photo/2024/0904/r1381855_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-1b4f83f8d3d4406fbd11",
+      "publisher": "ESPN",
+      "title": "Xabi Alonso channels Mick McCarthy as he warns Chelsea position could get worse",
+      "published": "2026-12-23T16:59:40Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50867198/xabi-alsono-mick-mccarthy-meme-chelsea-can",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763621_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-05f11b30ab9098f712a2",
+      "publisher": "ESPN",
+      "title": "Arteta: Bukayo Saka recovery ahead of schedule but Arteta cautious",
+      "published": "2026-12-23T16:37:49Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50866988/mikel-arteta-bukayo-saka-injury",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763612_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6a6ebd41284d1aae9888",
+      "publisher": "ESPN",
+      "title": "Liverpool's Iraola hails Ngumoha impact, sidesteps questions over future",
+      "published": "2026-12-23T16:35:09Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
+      "image": "https://a.espncdn.com/photo/2026/1216/r1760839_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-8d86317bd5dc9d1e533e",
+      "publisher": "ESPN",
+      "title": "2027 Women's World Cup: How do teams qualify via interconfederation playoffs?",
+      "published": "2026-12-23T16:32:42Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50594146/2027-womens-world-cup-interconfederation-playoffs",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756075_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-2895da32dc8684848b4a",
+      "publisher": "ESPN",
+      "title": "2027 FIFA Women's World Cup: Format, groups, who has qualified",
+      "published": "2026-12-23T16:26:42Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/48983407/everything-need-know-2027-womens-world-cup-format-qualified-more",
+      "image": "https://a.espncdn.com/photo/2026/1205/r1756021_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-7421c32b21557ed06fa5",
+      "publisher": "ESPN",
+      "title": "Piero Hincapié signs new long-term Arsenal contract",
+      "published": "2026-12-23T15:42:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763572_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -21,6 +111,15 @@
       "published": "2026-12-23T14:55:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-40a1acc38171608d672e",
+      "publisher": "Sky Sports",
+      "title": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
+      "published": "2026-12-23T14:55:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
+      "image": "",
       "summary": ""
     },
     {
@@ -69,39 +168,12 @@
       "summary": ""
     },
     {
-      "id": "wire-9b05399f8d7d8d75ee27",
-      "publisher": "Sky Sports",
-      "title": "Sunderland latest: Brobbey suffers 'significant' injury, says Le Bris",
-      "published": "2026-12-23T13:45:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-0baba822ed225d778127",
       "publisher": "ESPN",
       "title": "Cole Palmer's home burgled during Chelsea defeat to Aston Villa - sources",
       "published": "2026-12-23T13:43:12Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50866307/cole-palmer-burglary-chelsea-aston-villa",
       "image": "https://a.espncdn.com/photo/2026/1223/r1763576_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7421c32b21557ed06fa5",
-      "publisher": "ESPN",
-      "title": "Piero Hincapié signs new long-term Arsenal contract",
-      "published": "2026-12-23T12:08:25Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763572_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-41e28aba7c36365e3c9a",
-      "publisher": "Sky Sports",
-      "title": "EFL latest: Boss says Carey to remain interim Bristol City manager",
-      "published": "2026-12-23T12:01:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bristol-city-louis_7440495.jpg",
       "summary": ""
     },
     {
@@ -195,15 +267,6 @@
       "summary": ""
     },
     {
-      "id": "wire-b498ceb6ff0dd6b20229",
-      "publisher": "Sky Sports",
-      "title": "Crystal Palace latest: No Mateta in training ahead of Arsenal game",
-      "published": "2026-12-23T09:55:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-727d3e35c10763adfe17",
       "publisher": "ESPN",
       "title": "Geyse Ferreira helps Club América win title in front of record 74,095 fans",
@@ -219,15 +282,6 @@
       "published": "2026-12-23T09:29:22Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50865681/arturo-ruiz-brighton-boss-wsl",
       "image": "https://a.espncdn.com/photo/2026/1223/r1763544_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-6376f9e297adfc0d72f5",
-      "publisher": "Sky Sports",
-      "title": "Hull latest: Coyle ruled out of Liverpool game",
-      "published": "2026-12-23T09:25:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg",
       "summary": ""
     },
     {
@@ -294,69 +348,6 @@
       "summary": ""
     },
     {
-      "id": "wire-e738e3dee655e2aaf729",
-      "publisher": "ESPN",
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "published": "2026-12-23T07:46:24Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "image": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5fb61d49b99ab76f9893",
-      "publisher": "ESPN",
-      "title": "What do the A-Leagues want to be? Time is running out to decide",
-      "published": "2026-12-23T03:55:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50853919/aleague-men-women-sustainable-future-steve-rosich",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763094_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-fcea7d32c9a9e05079d8",
-      "publisher": "ESPN",
-      "title": "Whitecaps win in MLS Cup nears 1.3M viewers, biggest audience in 4 years",
-      "published": "2026-12-23T02:15:19Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50862984/whitecaps-mls-cup-biggest-audience",
-      "image": "https://a.espncdn.com/photo/2026/1219/r1761857_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-db6676e25e53d093f5de",
-      "publisher": "ESPN",
-      "title": "Gattuso gets first trophy with Lazio with win over Inter in Super Cup",
-      "published": "2026-12-22T23:30:21Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50862172/gattuso-first-trophy-lazio-inter-milan-super-cup",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763438_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9e25298f9988f7941045",
-      "publisher": "ESPN",
-      "title": "Serie A leaders Lazio take down Inter in Italian Super Cup",
-      "published": "2026-12-22T22:46:27Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401928184",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763422_1024x576_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-8409d43f0c646388cdbd",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
-      "published": "2026-12-22T21:21:21Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt",
-      "image": "https://a.espncdn.com/photo/2026/1222/r1763398_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-80c407aa1c900701ab1e",
-      "publisher": "ESPN",
-      "title": "England assistant coach Anthony Barry in talks over Ipswich vacancy",
-      "published": "2026-12-22T19:38:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50860700/england-assistant-coach-anthony-barry-talks-ipswich",
-      "image": "https://a.espncdn.com/photo/2026/0929/r1723557_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-0490ccc3e986e4bd6583",
       "publisher": "Sky Sports",
       "title": "PL Predictions: How will your team fare on Boxing Day?",
@@ -366,18 +357,9 @@
       "summary": ""
     },
     {
-      "id": "wire-7de3fd583d658f74163d",
-      "publisher": "Sky Sports",
-      "title": "Ipswich latest: England assistant Barry frontrunner to take over",
-      "published": "2026-12-22T18:33:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ipswich-barry-club_7440484.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-4ded9f2ca9264a41351f",
       "publisher": "Sky Sports",
-      "title": "Spurs latest: De Zerbi - We have been unlucky with penalties",
+      "title": "Spurs latest: 'We have been unlucky with penalties' - De Zerbi",
       "published": "2026-12-22T17:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "",
@@ -393,11 +375,20 @@
       "summary": ""
     },
     {
-      "id": "wire-c599a4ad8181ff5cd4f6",
+      "id": "wire-f5d8c5d7ad52ed40838b",
       "publisher": "Sky Sports",
-      "title": "Forest latest: Norwich loan offer for goalkeeper turned down",
-      "published": "2026-12-22T14:45:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "title": "Arsenal bottom of the class? WSL mid-season grades",
+      "published": "2026-12-22T15:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626758/chelsea-and-tottenham-excel-with-arsenal-bottom-of-the-pile-in-sky-sports-wsl-mid-season-grades",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-27586656ad7ead8d83a3",
+      "publisher": "Sky Sports",
+      "title": "Why Manzambi is such a fun addition to the Premier League",
+      "published": "2026-12-22T14:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13616075/johan-manzambi-brings-more-than-assists-to-aston-villa-8211-he-is-one-of-the-most-fun-players-to-watch-in-the-premier-league",
       "image": "",
       "summary": ""
     },
@@ -407,7 +398,16 @@
       "title": "Every Premier League club's January transfer plans revealed",
       "published": "2026-12-22T13:51:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-transfer-transfers_7440404.jpg",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-d6aa56d84b55047d71ff",
+      "publisher": "Sky Sports",
+      "title": "The tactical tweak that could save Man Utd from relegation",
+      "published": "2026-12-22T11:34:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+      "image": "",
       "summary": ""
     },
     {
@@ -420,12 +420,30 @@
       "summary": ""
     },
     {
-      "id": "wire-83576b1cdd5bc6b62a8d",
+      "id": "wire-e6a2833210a9278837fa",
       "publisher": "Sky Sports",
-      "title": "Everton latest: Keane unlikely to leave amid Palace interest",
-      "published": "2026-12-21T09:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg",
+      "title": "Does being top or bottom of Premiership at Christmas mean triumph and misery?",
+      "published": "2026-12-21T15:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-8d9beef4e3a6d77f590d",
+      "publisher": "Sky Sports",
+      "title": "Man Utd's most significant transfer window ever - but can they spend?",
+      "published": "2026-12-21T14:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626463/man-utd-transfers",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7423526.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-dddd9946f28b7266ae97",
+      "publisher": "Sky Sports",
+      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
+      "published": "2026-12-21T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+      "image": "",
       "summary": ""
     },
     {
