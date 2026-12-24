@@ -1,10 +1,28 @@
 {
-  "updatedAt": "2026-12-24T00:57:20Z",
+  "updatedAt": "2026-12-24T07:21:00Z",
   "sourceTimes": {
-    "ESPN": "2026-12-24T00:57:20Z",
-    "Sky Sports": "2026-12-24T00:57:20Z"
+    "ESPN": "2026-12-24T07:21:00Z",
+    "Sky Sports": "2026-12-24T07:21:00Z"
   },
   "articles": [
+    {
+      "id": "wire-7f221a3acc38189020dc",
+      "publisher": "Sky Sports",
+      "title": "Take the Sky Sports football Christmas quiz!",
+      "published": "2026-12-24T07:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7435780.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-a624afc2017785261df6",
+      "publisher": "ESPN",
+      "title": "Cristiano Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
+      "published": "2026-12-24T01:50:30Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763660_1296x729_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-4f42556461f8d5a30253",
       "publisher": "ESPN",
@@ -48,15 +66,6 @@
       "published": "2026-12-23T21:46:14Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
       "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-a624afc2017785261df6",
-      "publisher": "ESPN",
-      "title": "Cristiano Ronaldo scores 992nd career goal as Al Nassr win Saudi Super Cup",
-      "published": "2026-12-23T19:31:52Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50867848/cristiano-ronaldo-992nd-goal-al-nassr-saudi-super-cup",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763660_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -183,15 +192,6 @@
       "published": "2026-12-23T14:08:42Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50865778/women-champions-league-arsenal-lyonnes-chelsea-barcelona",
       "image": "https://a.espncdn.com/photo/2026/1223/r1763583_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-993b7009f72f47279e9a",
-      "publisher": "Sky Sports",
-      "title": "Chelsea latest: James and Hato expected  to return 'after festive period'",
-      "published": "2026-12-23T14:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
       "summary": ""
     },
     {
@@ -336,15 +336,6 @@
       "published": "2026-12-23T09:04:11Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50800399/premier-league-quality-arsenal-man-city-liverpool",
       "image": "https://a.espncdn.com/photo/2026/1221/r1762916_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-d8d4efc6dabdc564a214",
-      "publisher": "ESPN",
-      "title": "Roberto De Zerbi would rather lose than see Tottenham dive to win a penalty",
-      "published": "2026-12-23T08:38:46Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50865476/roberto-de-zerbi-tottenham-penalties",
-      "image": "https://a.espncdn.com/photo/2026/1019/r1733146_1296x729_16-9.jpg",
       "summary": ""
     },
     {
