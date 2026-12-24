@@ -1,17 +1,80 @@
 {
-  "updatedAt": "2026-12-24T14:58:39Z",
+  "updatedAt": "2026-12-24T20:35:34Z",
   "sourceTimes": {
-    "ESPN": "2026-12-24T14:58:39Z",
-    "Sky Sports": "2026-12-24T14:58:39Z"
+    "ESPN": "2026-12-24T20:35:34Z",
+    "Sky Sports": "2026-12-24T20:35:34Z"
   },
   "articles": [
     {
-      "id": "wire-7de3fd583d658f74163d",
+      "id": "wire-4755b383c8a1f572bd61",
+      "publisher": "ESPN",
+      "title": "Morocco confirms exit of 2023 World Cup-winning coach Jorge Vilda",
+      "published": "2026-12-24T20:19:09Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50874713/morocco-confirms-jorge-vilda-exit-two-months-replacement",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763990_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-896b55b510d98397cc88",
+      "publisher": "ESPN",
+      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
+      "published": "2026-12-24T20:03:20Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763944_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c25bade25f206c994ee0",
+      "publisher": "ESPN",
+      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
+      "published": "2026-12-24T19:59:11Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-53bef4e557397069f49d",
+      "publisher": "ESPN",
+      "title": "Brazil's clubs rule South America. Why is national team so far behind Argentina?",
+      "published": "2026-12-24T19:48:52Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50863824/brazil-argentina-club-vs-country-world-cup-success",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763765_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-67c47b8a2d8e7ff46b14",
+      "publisher": "ESPN",
+      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
+      "published": "2026-12-24T18:06:09Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-2ba9e24476f419289e75",
+      "publisher": "ESPN",
+      "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
+      "published": "2026-12-24T16:24:06Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
+      "image": "https://a.espncdn.com/photo/2026/1224/r1763895_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5e6ac7889d8bd290a701",
       "publisher": "Sky Sports",
-      "title": "Ipswich latest: Why did Tractor Boys' Barry pursuit fall down?",
-      "published": "2026-12-24T14:20:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg",
+      "title": "Man Utd latest: Pochettino outlines need for 'warriors' in January",
+      "published": "2026-12-24T15:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d1c63e0689011d868a68",
+      "publisher": "Sky Sports",
+      "title": "WATCH: 25 moments from 2026 you need to see again",
+      "published": "2026-12-24T15:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13620025/sky-sports-top-videos-of-2026-world-cup-premier-league-rory-mcilory-luke-littler-and-other-thrilling-moments-of-the-year",
+      "image": "",
       "summary": ""
     },
     {
@@ -20,24 +83,6 @@
       "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
       "published": "2026-12-24T13:30:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-c25bade25f206c994ee0",
-      "publisher": "ESPN",
-      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
-      "published": "2026-12-24T13:24:13Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4ded9f2ca9264a41351f",
-      "publisher": "Sky Sports",
-      "title": "Spurs latest: Richarlison exit makes it four years in a row top scorer leaves",
-      "published": "2026-12-24T13:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "",
       "summary": ""
     },
@@ -57,15 +102,6 @@
       "published": "2026-12-24T12:34:19Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
       "image": "https://a.espncdn.com/photo/2026/1224/r1763879_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-2ba9e24476f419289e75",
-      "publisher": "ESPN",
-      "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
-      "published": "2026-12-24T12:25:07Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763895_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -114,21 +150,21 @@
       "summary": ""
     },
     {
+      "id": "wire-993b7009f72f47279e9a",
+      "publisher": "Sky Sports",
+      "title": "Chelsea latest: Penders signs contract extension",
+      "published": "2026-12-24T11:38:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
       "id": "wire-6dec98d35d30e62d96b4",
       "publisher": "ESPN",
       "title": "Norwich set to appoint Jon Dahl Tomasson amid Philippe Clement's cancer treatment",
       "published": "2026-12-24T10:47:18Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872259/norwich-jon-dahl-tomasson-philippe-clement",
       "image": "https://a.espncdn.com/photo/2026/1224/r1763888_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-53bef4e557397069f49d",
-      "publisher": "ESPN",
-      "title": "Brazil's clubs rule South America. Why is national team so far behind Argentina?",
-      "published": "2026-12-24T10:32:46Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50863824/brazil-argentina-club-vs-country-world-cup-success",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763765_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -321,39 +357,12 @@
       "summary": ""
     },
     {
-      "id": "wire-8d86317bd5dc9d1e533e",
-      "publisher": "ESPN",
-      "title": "2027 Women's World Cup: How do teams qualify via interconfederation playoffs?",
-      "published": "2026-12-23T16:32:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50594146/2027-womens-world-cup-interconfederation-playoffs",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1756075_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-2895da32dc8684848b4a",
-      "publisher": "ESPN",
-      "title": "2027 FIFA Women's World Cup: Format, groups, who has qualified",
-      "published": "2026-12-23T16:26:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/48983407/everything-need-know-2027-womens-world-cup-format-qualified-more",
-      "image": "https://a.espncdn.com/photo/2026/1205/r1756021_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-08fb2549a982a87e652e",
       "publisher": "Sky Sports",
       "title": "Liverpool latest: Reds identify new technical director target",
       "published": "2026-12-23T14:55:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-40a1acc38171608d672e",
-      "publisher": "Sky Sports",
-      "title": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
-      "published": "2026-12-23T14:55:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons",
-      "image": "",
       "summary": ""
     },
     {
