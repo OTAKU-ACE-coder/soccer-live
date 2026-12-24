@@ -1,10 +1,55 @@
 {
-  "updatedAt": "2026-12-23T20:47:09Z",
+  "updatedAt": "2026-12-24T00:57:20Z",
   "sourceTimes": {
-    "ESPN": "2026-12-23T20:47:09Z",
-    "Sky Sports": "2026-12-23T20:47:09Z"
+    "ESPN": "2026-12-24T00:57:20Z",
+    "Sky Sports": "2026-12-24T00:57:20Z"
   },
   "articles": [
+    {
+      "id": "wire-4f42556461f8d5a30253",
+      "publisher": "ESPN",
+      "title": "Cristiano Ronaldo goal tracker: Road to 1,000 career goals",
+      "published": "2026-12-23T23:32:43Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/46751020/cristiano-ronaldo-goal-tracker-road-1000-career-goals",
+      "image": "https://a.espncdn.com/photo/2026/1212/r1759162_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d82d6f202c66679be4ee",
+      "publisher": "ESPN",
+      "title": "New York Cosmos cease operations, seventh team to fold in USL pyramid",
+      "published": "2026-12-23T22:42:40Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50867343/new-york-cosmos-cease-operations-usl-league-one",
+      "image": "https://a.espncdn.com/photo/2024/0201/r1285327_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9dac2acaa70bbab43a12",
+      "publisher": "Sky Sports",
+      "title": "Papers: Man Utd linked with 'Mick Jagger lookalike'",
+      "published": "2026-12-23T22:15:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-0baba822ed225d778127",
+      "publisher": "ESPN",
+      "title": "Cole Palmer's home burgled during Chelsea defeat to Aston Villa - sources",
+      "published": "2026-12-23T22:06:08Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50866307/cole-palmer-burglary-chelsea-aston-villa",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763576_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9cd32855f66079b44c9e",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
+      "published": "2026-12-23T21:46:14Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-a624afc2017785261df6",
       "publisher": "ESPN",
@@ -21,15 +66,6 @@
       "published": "2026-12-23T19:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
       "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7440702.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-d82d6f202c66679be4ee",
-      "publisher": "ESPN",
-      "title": "New York Cosmos cease operations, seventh team to fold in USL pyramid",
-      "published": "2026-12-23T18:37:13Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50867343/new-york-cosmos-cease-operations-usl-league-one",
-      "image": "https://a.espncdn.com/photo/2024/0201/r1285327_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -132,15 +168,6 @@
       "summary": ""
     },
     {
-      "id": "wire-9cd32855f66079b44c9e",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Monaco open to exit for Man United target Folarin Balogun",
-      "published": "2026-12-23T14:20:23Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763542_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-9ebd16a3104422a216c2",
       "publisher": "ESPN",
       "title": "Marc Bernal extends contract with Barcelona through 2031",
@@ -165,15 +192,6 @@
       "published": "2026-12-23T14:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-0baba822ed225d778127",
-      "publisher": "ESPN",
-      "title": "Cole Palmer's home burgled during Chelsea defeat to Aston Villa - sources",
-      "published": "2026-12-23T13:43:12Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50866307/cole-palmer-burglary-chelsea-aston-villa",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763576_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -330,39 +348,12 @@
       "summary": ""
     },
     {
-      "id": "wire-8d2b00d6c42785f11519",
-      "publisher": "ESPN",
-      "title": "David Beckham, Sir Alex Ferguson attend Harry Redknapp's Christmas lunch",
-      "published": "2026-12-23T08:28:47Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50865403/david-beckham-sir-alex-ferguson-harry-redknapp-christmas",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763540_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4cdd02e2ce707d9db654",
-      "publisher": "ESPN",
-      "title": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
-      "published": "2026-12-23T07:46:38Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762507_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-0490ccc3e986e4bd6583",
       "publisher": "Sky Sports",
       "title": "PL Predictions: How will your team fare on Boxing Day?",
       "published": "2026-12-22T19:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13626869/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-nottingham-forest-crystal-palace-vs-arsenal-and-more",
       "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4ded9f2ca9264a41351f",
-      "publisher": "Sky Sports",
-      "title": "Spurs latest: 'We have been unlucky with penalties' - De Zerbi",
-      "published": "2026-12-22T17:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
       "summary": ""
     },
     {
