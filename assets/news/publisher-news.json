@@ -1,10 +1,19 @@
 {
-  "updatedAt": "2026-12-25T14:55:15Z",
+  "updatedAt": "2026-12-25T20:30:09Z",
   "sourceTimes": {
-    "ESPN": "2026-12-25T14:55:15Z",
-    "Sky Sports": "2026-12-25T14:55:15Z"
+    "ESPN": "2026-12-25T20:30:09Z",
+    "Sky Sports": "2026-12-25T20:30:09Z"
   },
   "articles": [
+    {
+      "id": "wire-73f755ab1479ce627013",
+      "publisher": "Sky Sports",
+      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+      "published": "2026-12-25T16:35:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
+      "image": "",
+      "summary": ""
+    },
     {
       "id": "wire-01f89cb9f069b23c310b",
       "publisher": "ESPN",
@@ -21,15 +30,6 @@
       "published": "2026-12-25T10:03:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-fc349ada8d2f1340e516",
-      "publisher": "Sky Sports",
-      "title": "Newcastle latest: Jaissle says Toon must stop Haaland on Boxing Day",
-      "published": "2026-12-25T09:45:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg",
       "summary": ""
     },
     {
