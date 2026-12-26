@@ -1,10 +1,145 @@
 {
-  "updatedAt": "2026-12-26T06:34:45Z",
+  "updatedAt": "2026-12-26T13:42:06Z",
   "sourceTimes": {
-    "ESPN": "2026-12-26T06:34:45Z",
-    "Sky Sports": "2026-12-26T06:34:45Z"
+    "ESPN": "2026-12-26T13:42:06Z",
+    "Sky Sports": "2026-12-26T13:42:06Z"
   },
   "articles": [
+    {
+      "id": "wire-074e3d9ee1c8b6f3575a",
+      "publisher": "Sky Sports",
+      "title": "Everton vs Sunderland team news LIVE!",
+      "published": "2026-12-26T13:29:00Z",
+      "sourceUrl": "https://www.skysports.com/football/everton-vs-sunderland/live/559607",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-7974695153ee6c76ec4a",
+      "publisher": "Sky Sports",
+      "title": "Spurs vs Bournemouth team news LIVE!",
+      "published": "2026-12-26T13:28:00Z",
+      "sourceUrl": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/live/559613",
+      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-james-maddison-goal_7381102.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-95d01602ecea072d3184",
+      "publisher": "ESPN",
+      "title": "Alysson misses Aston Villa's clash against Leeds due to 'personal issue'",
+      "published": "2026-12-26T13:22:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50883936/alysson-aston-villa-vs-leeds-absence-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764291_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-183482a32a019661dfc3",
+      "publisher": "ESPN",
+      "title": "Premier League to end sponsorship deals with unlicensed betting firms",
+      "published": "2026-12-26T12:54:52Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50883751/premier-league-unlicensed-betting-firms-sponsors",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764285_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-33458551c8480a607f37",
+      "publisher": "Sky Sports",
+      "title": "Fulham vs Brighton team news LIVE!",
+      "published": "2026-12-26T12:51:00Z",
+      "sourceUrl": "https://www.skysports.com/football/fulham-vs-brighton-and-hove-albion/live/559608",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-calvin-basse-bassey_7423197.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6bc7162f4c3585a471ba",
+      "publisher": "Sky Sports",
+      "title": "Ipswich vs Brentford team news LIVE!",
+      "published": "2026-12-26T12:50:00Z",
+      "sourceUrl": "https://www.skysports.com/football/ipswich-town-vs-brentford/live/559610",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-4cdd02e2ce707d9db654",
+      "publisher": "ESPN",
+      "title": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
+      "published": "2026-12-26T12:13:01Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1220/r1762507_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e738e3dee655e2aaf729",
+      "publisher": "ESPN",
+      "title": "Which Premier League players are banned for Boxing Day?",
+      "published": "2026-12-26T12:12:29Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "image": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-95db1dffc1964369ae15",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
+      "published": "2026-12-26T11:57:43Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "image": "https://a.espncdn.com/photo/2026/0826/r1707044_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-68781ecd30e4173566aa",
+      "publisher": "ESPN",
+      "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Mo Salah? Is Pulisic the answer?",
+      "published": "2026-12-26T11:57:27Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah",
+      "image": "https://a.espncdn.com/photo/2026/1222/r1763208_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-b762fdb34715678fb3a8",
+      "publisher": "ESPN",
+      "title": "How USMNT's Jack McGlynn bounced back after 'worst day of my life' World Cup snub",
+      "published": "2026-12-26T11:57:09Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761573_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-72e59b9a5be69923a2bb",
+      "publisher": "ESPN",
+      "title": "Premier League live updates: Spurs host Bournemouth for Boxing Day bash",
+      "published": "2026-12-26T11:56:32Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+      "image": "https://a.espncdn.com/photo/2026/1019/r1733102_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-79ec8ad10b4da73f41b9",
+      "publisher": "Sky Sports",
+      "title": "Brereton Diaz strikes! Sheff Utd lead Boro LIVE!",
+      "published": "2026-12-26T11:10:00Z",
+      "sourceUrl": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/live/560770",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7441670.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-41181a8b69290a8ed6bc",
+      "publisher": "Sky Sports",
+      "title": "Howler! Comical Leeds own goal puts Villa two up LIVE!",
+      "published": "2026-12-26T11:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/aston-villa-vs-leeds-united/live/559604",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-ilia-gruev-leeds-united_7441676.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-41e28aba7c36365e3c9a",
+      "publisher": "Sky Sports",
+      "title": "EFL latest: Bristol City approach Ramsey over managerial vacancy",
+      "published": "2026-12-26T10:20:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+      "image": "",
+      "summary": ""
+    },
     {
       "id": "wire-6f1bb663059b73c4c5a0",
       "publisher": "ESPN",
@@ -21,24 +156,6 @@
       "published": "2026-12-25T20:20:52Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
       "image": "https://a.espncdn.com/photo/2026/1210/r1758110_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-73f755ab1479ce627013",
-      "publisher": "Sky Sports",
-      "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
-      "published": "2026-12-25T16:35:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-4b8e869b471adce6156c",
-      "publisher": "Sky Sports",
-      "title": "Aston Villa latest: Buendia pens new Villa deal",
-      "published": "2026-12-25T10:03:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
       "summary": ""
     },
     {
@@ -66,33 +183,6 @@
       "published": "2026-12-25T08:26:15Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
       "image": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_01_16x9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-d08193458195e6bffd5d",
-      "publisher": "Sky Sports",
-      "title": "The stories that defined sport in 2026",
-      "published": "2026-12-25T08:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13619995/englands-familiar-failings-rory-mcilroy-goes-back-to-back-luke-littler-makes-more-history-the-stories-that-defined-sport-in-2026",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7428551.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4cdd02e2ce707d9db654",
-      "publisher": "ESPN",
-      "title": "Man United bottom at Christmas: Here are the 12% escapees who didn't go down",
-      "published": "2026-12-25T07:51:48Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50841051/man-united-premier-league-relegation-survival-mauricio-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762507_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-e738e3dee655e2aaf729",
-      "publisher": "ESPN",
-      "title": "Which Premier League players are banned for Boxing Day?",
-      "published": "2026-12-25T07:51:27Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "image": "https://a.espncdn.com/photo/2025/1227/r1593934_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -195,39 +285,12 @@
       "summary": ""
     },
     {
-      "id": "wire-9eb2ab079bf2eb9c58c8",
-      "publisher": "Sky Sports",
-      "title": "Arsenal latest: Vini Jr or Nusa? Who would be the better signing?",
-      "published": "2026-12-24T12:20:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-1c12cf1494de1aa309be",
       "publisher": "ESPN",
       "title": "Chelsea goalkeeper Mike Penders re-signs until 2033",
       "published": "2026-12-24T12:05:42Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
       "image": "https://a.espncdn.com/photo/2026/1224/r1763892_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-861c742d3f01bda86bf5",
-      "publisher": "Sky Sports",
-      "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
-      "published": "2026-12-24T12:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-c211933bce34be467456",
-      "publisher": "Sky Sports",
-      "title": "Ipswich fail to reach agreement with England's Barry as new head coach",
-      "published": "2026-12-24T11:55:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627258/ipswich-head-coach-anthony-barry-talks-break-down-as-tractor-boys-seek-gary-oneil-successor",
-      "image": "",
       "summary": ""
     },
     {
@@ -258,11 +321,11 @@
       "summary": ""
     },
     {
-      "id": "wire-25a7791033b9867afa8f",
+      "id": "wire-d6d57086b316e16b5e72",
       "publisher": "Sky Sports",
-      "title": "Arsenal may reignite Vinicius Jr interest in January",
-      "published": "2026-12-24T09:31:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627209/arsenal-transfer-news-real-madrid-forward-vinicius-jr-could-be-targeted-again-in-january",
+      "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
+      "published": "2026-12-24T10:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
       "image": "",
       "summary": ""
     },
@@ -273,15 +336,6 @@
       "published": "2026-12-24T09:12:47Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50866379/senne-lammens-manchester-united-nottingham-forest-premier-league",
       "image": "https://a.espncdn.com/photo/2026/1011/r1729104_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-daf0fd65f34cc861b6aa",
-      "publisher": "Sky Sports",
-      "title": "Do Arsenal have a midfield dilemma?",
-      "published": "2026-12-24T09:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg",
       "summary": ""
     },
     {
@@ -309,69 +363,6 @@
       "published": "2026-12-24T08:48:39Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50871891/west-brom-derby-goalkeeper-russell-hoult",
       "image": "https://a.espncdn.com/photo/2026/1224/r1763878_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-df6e12c28960aedf8947",
-      "publisher": "ESPN",
-      "title": "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank",
-      "published": "2026-12-24T08:47:01Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50871890/crystal-palace-jean-philippe-mateta-thomas-frank",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763876_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-da1bbfe093811fc34a1d",
-      "publisher": "ESPN",
-      "title": "Roberto De Zerbi explains Luca Williams-Barnett role as Tottenham prepare to rotate",
-      "published": "2026-12-24T08:28:06Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50871830/roberto-de-zerbi-tottenham-luca-williams-barnett",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763874_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-b9b9509d270660b64561",
-      "publisher": "ESPN",
-      "title": "Morgan Rogers follows Jude Bellingham by receiving Freedom of Dudley",
-      "published": "2026-12-24T07:56:11Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50871748/morgan-rogers-jude-bellingham-chelsea",
-      "image": "https://a.espncdn.com/photo/2026/1112/r1745051_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-930dd1e17c40308cbf2c",
-      "publisher": "ESPN",
-      "title": "Sam Allardyce hits back at Jamie Carragher: 'I would keep Man United up'",
-      "published": "2026-12-24T07:36:16Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50865777/sam-allardyce-jamie-carragher-man-united",
-      "image": "https://a.espncdn.com/photo/2023/0503/r1168035_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7f221a3acc38189020dc",
-      "publisher": "Sky Sports",
-      "title": "Take the Sky Sports football Christmas quiz!",
-      "published": "2026-12-24T07:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13624988/sky-sports-football-christmas-quiz-test-your-knowledge-on-premier-league-transfers-world-cup-and-more-from-2026",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-eoy-eoy-2026-end-of-year_7435780.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4f42556461f8d5a30253",
-      "publisher": "ESPN",
-      "title": "Cristiano Ronaldo goal tracker: Road to 1,000 career goals",
-      "published": "2026-12-23T23:32:43Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/46751020/cristiano-ronaldo-goal-tracker-road-1000-career-goals",
-      "image": "https://a.espncdn.com/photo/2026/1212/r1759162_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-08fb2549a982a87e652e",
-      "publisher": "Sky Sports",
-      "title": "Liverpool latest: Reds identify new technical director target",
-      "published": "2026-12-23T14:55:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
       "summary": ""
     },
     {
@@ -407,6 +398,24 @@
       "title": "The tactical tweak that could save Man Utd from relegation",
       "published": "2026-12-22T11:34:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-e6a2833210a9278837fa",
+      "publisher": "Sky Sports",
+      "title": "Does being top or bottom of Premiership at Christmas mean triumph and misery?",
+      "published": "2026-12-21T15:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626444/scottish-premiership-rangers-top-for-christmas-kilmarnock-bottom-but-does-that-mean-triumph-and-misery",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-789fba98dd6aa8a71abe",
+      "publisher": "Sky Sports",
+      "title": "From Irish league to Championship star: The rise of Jack Moylan",
+      "published": "2026-12-21T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13618815/jack-moylan-cardiff-city-forwards-rise-from-irish-league-to-championship-star",
       "image": "",
       "summary": ""
     },
