@@ -1,10 +1,28 @@
 {
-  "updatedAt": "2026-12-25T20:30:09Z",
+  "updatedAt": "2026-12-26T00:31:41Z",
   "sourceTimes": {
-    "ESPN": "2026-12-25T20:30:09Z",
-    "Sky Sports": "2026-12-25T20:30:09Z"
+    "ESPN": "2026-12-26T00:31:41Z",
+    "Sky Sports": "2026-12-26T00:31:41Z"
   },
   "articles": [
+    {
+      "id": "wire-6f1bb663059b73c4c5a0",
+      "publisher": "ESPN",
+      "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
+      "published": "2026-12-25T22:44:37Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50880233/tottenham-roberto-de-zerbi-dominic-solanke",
+      "image": "https://a.espncdn.com/photo/2026/1031/r1738998_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-01f89cb9f069b23c310b",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
+      "published": "2026-12-25T20:20:52Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/1210/r1758110_1296x729_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-73f755ab1479ce627013",
       "publisher": "Sky Sports",
@@ -12,15 +30,6 @@
       "published": "2026-12-25T16:35:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
       "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-01f89cb9f069b23c310b",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-      "published": "2026-12-25T11:27:06Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid",
-      "image": "https://a.espncdn.com/photo/2026/1210/r1758110_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -354,15 +363,6 @@
       "published": "2026-12-23T23:32:43Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/46751020/cristiano-ronaldo-goal-tracker-road-1000-career-goals",
       "image": "https://a.espncdn.com/photo/2026/1212/r1759162_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9cd32855f66079b44c9e",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Liverpool eye Camara for January move to bolster midfield",
-      "published": "2026-12-23T21:46:14Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50865436/transfer-rumors-news-manchester-united-balogun",
-      "image": "https://a.espncdn.com/photo/2026/1223/r1763737_1296x729_16-9.jpg",
       "summary": ""
     },
     {
