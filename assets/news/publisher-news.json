@@ -1,26 +1,170 @@
 {
-  "updatedAt": "2026-12-26T18:29:07Z",
+  "updatedAt": "2026-12-26T22:22:57Z",
   "sourceTimes": {
-    "ESPN": "2026-12-26T18:29:07Z",
-    "Sky Sports": "2026-12-26T18:29:07Z"
+    "ESPN": "2026-12-26T22:22:57Z",
+    "Sky Sports": "2026-12-26T22:22:57Z"
   },
   "articles": [
     {
-      "id": "wire-2f3035b3b196cf38d4f3",
+      "id": "wire-907dc5f3478eb4f8e848",
+      "publisher": "ESPN",
+      "title": "Liverpool's Joe Gomez on controversial Hull goal: 'Don't know the rules at this point'",
+      "published": "2026-12-26T21:38:29Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50886428/joe-gomez-liverpool-hull",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764426_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-06daa6d6ee4befc8c73a",
+      "publisher": "ESPN",
+      "title": "Liverpool boss Andoni Iraola blasts referee 'mistake' leading to Hull equaliser",
+      "published": "2026-12-26T21:21:14Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50886374/liverpool-andoni-iraola-hull-city",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764421_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-08fb2549a982a87e652e",
       "publisher": "Sky Sports",
-      "title": "Newcastle vs Man City team news LIVE!",
-      "published": "2026-12-26T18:05:00Z",
-      "sourceUrl": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
+      "title": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
+      "published": "2026-12-26T21:04:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d08f7009bee974ffa53c",
+      "publisher": "ESPN",
+      "title": "River Plate top attendance rankings, beat Man United, Bayern Munich",
+      "published": "2026-12-26T20:48:50Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50886178/river-plate-football-attendance-record",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764415_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-3e533266dfde68e68402",
+      "publisher": "ESPN",
+      "title": "Hull maintain unbeaten home record, hold Liverpool to 1-1 draw",
+      "published": "2026-12-26T20:42:03Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401878733",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764402_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-7545ec2738892f389108",
+      "publisher": "Sky Sports",
+      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+      "published": "2026-12-26T20:35:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-95db1dffc1964369ae15",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
+      "published": "2026-12-26T20:28:52Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
+      "image": "https://a.espncdn.com/photo/2026/1106/r1741947_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-72e59b9a5be69923a2bb",
+      "publisher": "ESPN",
+      "title": "Premier League recap: Liverpool settle for draw at Hull; Spurs best Bournemouth",
+      "published": "2026-12-26T20:10:48Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764353_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-a8c6b1c6aff0d61dc6bd",
+      "publisher": "ESPN",
+      "title": "Scott Parker takes positives from Norwich draw as West Ham extend unbeaten run",
+      "published": "2026-12-26T20:00:11Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50885899/scott-parker-west-ham-championship",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764405_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-32e6896774b008fd46bc",
+      "publisher": "Sky Sports",
+      "title": "Ruthless Rangers move four clear in Scottish Premiership title race",
+      "published": "2026-12-26T19:25:00Z",
+      "sourceUrl": "https://www.skysports.com/football/kilmarnock-vs-rangers/report/558451",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rangers-minsu-kim_7442130.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-321440bd47b92e33db69",
+      "publisher": "ESPN",
+      "title": "Roberto De Zerbi on dropped Omar Marmoush: 'What he is doing so far is not enough'",
+      "published": "2026-12-26T19:07:23Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50885644/omar-marmoush-tottenham-de-zerbi-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764393_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-7275cbbec9a424e22be6",
+      "publisher": "ESPN",
+      "title": "Álvaro Arbeloa says he feels Fulham owners' backing despite latest defeat",
+      "published": "2026-12-26T19:01:57Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50885646/alvaro-arbeloa-fulham-sacking",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764367_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-21ca6e71fedaebd2cfed",
+      "publisher": "ESPN",
+      "title": "Phil Parkinson heaps praise on his Wrexham side as they move closer to playoff places",
+      "published": "2026-12-26T18:45:36Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50885528/wrexham-phil-parkinson-championship-stoke",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764381_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f25c9f9c6c2e5b54f6c4",
+      "publisher": "ESPN",
+      "title": "David Moyes brushes off sacking chants from Everton fans: 'Used to it'",
+      "published": "2026-12-26T18:45:23Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50885552/david-moyes-everton-premier-league-sack",
+      "image": "https://a.espncdn.com/photo/2026/1226/r1764347_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-ac2af72f1e78c99da33a",
+      "publisher": "Sky Sports",
+      "title": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
+      "published": "2026-12-26T18:23:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
       "image": "",
       "summary": ""
     },
     {
-      "id": "wire-861c742d3f01bda86bf5",
+      "id": "wire-d34ee5e443ed24e31624",
       "publisher": "Sky Sports",
-      "title": "Transfer Centre LIVE! 'Bayern Munich weighing up January move for Rashford'",
+      "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+      "published": "2026-12-26T18:07:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-2f3035b3b196cf38d4f3",
+      "publisher": "Sky Sports",
+      "title": "Man City beat Newcastle despite Donnarumma error LIVE on Sky!",
+      "published": "2026-12-26T18:05:00Z",
+      "sourceUrl": "https://www.skysports.com/football/newcastle-united-vs-manchester-city/live/559612",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jeremy-doku-man-city_7442199.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-0f0b7b0d245f820a1426",
+      "publisher": "Sky Sports",
+      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
       "published": "2026-12-26T18:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "image": "",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7442080.jpg",
       "summary": ""
     },
     {
@@ -39,15 +183,6 @@
       "published": "2026-12-26T17:27:09Z",
       "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879196",
       "image": "https://a.espncdn.com/photo/2026/1226/r1764341_594x334_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-72e59b9a5be69923a2bb",
-      "publisher": "ESPN",
-      "title": "Premier League live updates: Liverpool visit Hull with eyes on third place",
-      "published": "2026-12-26T17:24:36Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50851055/premier-league-live-updates-spurs-liverpool-boxing-day",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764351_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -78,39 +213,12 @@
       "summary": ""
     },
     {
-      "id": "wire-2572918482e19df96250",
-      "publisher": "Sky Sports",
-      "title": "Ipswich show signs of life in draw with Brentford",
-      "published": "2026-12-26T17:05:00Z",
-      "sourceUrl": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-brentford_7441782.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-a32788ca81f6de8c4e20",
       "publisher": "Sky Sports",
       "title": "Everton continue to slide after worrying Sunderland defeat",
       "published": "2026-12-26T17:02:00Z",
       "sourceUrl": "https://www.skysports.com/football/everton-vs-sunderland/report/559607",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jordan-pickford-everton_7441842.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-01d0bbf200de89cb26c5",
-      "publisher": "Sky Sports",
-      "title": "West Ham denied Boxing Day win by Norwich",
-      "published": "2026-12-26T17:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/west-ham-united-vs-norwich-city/report/560772",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-efl-championship_7441791.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-dc91f3995aa9b42cb175",
-      "publisher": "Sky Sports",
-      "title": "Watford battle back to hold Pompey in eight-goal epic",
-      "published": "2026-12-26T17:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/portsmouth-vs-watford/report/560767",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-efl-championship_7441903.jpg",
       "summary": ""
     },
     {
@@ -159,24 +267,6 @@
       "summary": ""
     },
     {
-      "id": "wire-368a3fe46c0106a8ec7c",
-      "publisher": "Sky Sports",
-      "title": "Mac Allister heads Liverpool in front at Hull LIVE!",
-      "published": "2026-12-26T15:55:00Z",
-      "sourceUrl": "https://www.skysports.com/football/hull-city-vs-liverpool/live/559609",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alexis-mac-allister_7442027.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5e6ac7889d8bd290a701",
-      "publisher": "Sky Sports",
-      "title": "Man Utd latest: Martinez could be back to face Sunderland, says Pochettino",
-      "published": "2026-12-26T14:55:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-f7416601efefafee1924",
       "publisher": "ESPN",
       "title": "Mauricio Pochettino: Any Man United arrivals in January must 'perform' right away",
@@ -192,42 +282,6 @@
       "published": "2026-12-26T14:41:03Z",
       "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401878737",
       "image": "https://a.espncdn.com/photo/2026/1226/r1764304_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-91bba354cf359de43f62",
-      "publisher": "Sky Sports",
-      "title": "Late Burnley error gifts Bolton victory on Boxing Day",
-      "published": "2026-12-26T14:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/bolton-wanderers-vs-burnley/report/560763",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bolton-burnley_7441710.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-d0d7de6fde39321641da",
-      "publisher": "Sky Sports",
-      "title": "Brereton Diaz heads Sheff Utd past Boro",
-      "published": "2026-12-26T14:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/report/560770",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7441670.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-95db1dffc1964369ae15",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Liverpool make move for Barcelona's Alejandro Balde",
-      "published": "2026-12-26T14:16:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50882927/transfer-rumors-news-liverpool-barcelona-alejandro-balde",
-      "image": "https://a.espncdn.com/photo/2026/0826/r1707044_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-3368f7dafa2b30f7e12f",
-      "publisher": "Sky Sports",
-      "title": "Naderi doubles Rangers lead vs Kilmarnock LIVE!",
-      "published": "2026-12-26T13:45:00Z",
-      "sourceUrl": "https://www.skysports.com/football/kilmarnock-vs-rangers/live/558451",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-kilmarnock_7442020.jpg",
       "summary": ""
     },
     {
@@ -276,24 +330,6 @@
       "summary": ""
     },
     {
-      "id": "wire-41b6a7febbe85e2575c4",
-      "publisher": "Sky Sports",
-      "title": "Boro stay top despite defeat after Wolves, WBA held - EFL highlights",
-      "published": "2026-12-26T11:10:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13626529/sheffield-united-vs-middlesbrough-live-championship-match-updates-score-stream-and-free-highlights",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-middlesbrough-sheffield-united_7441712.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4ded9f2ca9264a41351f",
-      "publisher": "Sky Sports",
-      "title": "Spurs latest: Marmoush left out to improve 'physical condition', says De Zerbi",
-      "published": "2026-12-26T08:28:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-6f1bb663059b73c4c5a0",
       "publisher": "ESPN",
       "title": "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
@@ -330,93 +366,12 @@
       "summary": ""
     },
     {
-      "id": "wire-3b5005b27512488631b9",
-      "publisher": "ESPN",
-      "title": "ESPN FC's favorite home, away and third kits from Premier League clubs",
-      "published": "2026-12-25T08:26:15Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits",
-      "image": "https://a.espncdn.com/photo/2026/1114/_lede_soccer_uni_01_16x9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-8c9ddfd7a7194ce68ff6",
-      "publisher": "ESPN",
-      "title": "Enzo Maresca: Man City need to recover early-season form to challenge for trophies",
-      "published": "2026-12-24T21:30:26Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1208/r1757498_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-758f0f875d31547c45da",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Arsenal eye move for Brentford's Kevin Schade",
-      "published": "2026-12-24T21:25:47Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50871858/transfer-rumors-news-manchester-united-nunez-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1764003_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4755b383c8a1f572bd61",
-      "publisher": "ESPN",
-      "title": "Morocco confirms exit of 2023 World Cup-winning coach Jorge Vilda",
-      "published": "2026-12-24T20:19:09Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50874713/morocco-confirms-jorge-vilda-exit-two-months-replacement",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763990_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-896b55b510d98397cc88",
-      "publisher": "ESPN",
-      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
-      "published": "2026-12-24T20:03:20Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763944_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-c25bade25f206c994ee0",
-      "publisher": "ESPN",
-      "title": "Mauricio Pochettino demands 'warriors' in Man United January transfer push",
-      "published": "2026-12-24T19:59:11Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "image": "https://a.espncdn.com/photo/2026/1221/r1762776_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-67c47b8a2d8e7ff46b14",
-      "publisher": "ESPN",
-      "title": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
-      "published": "2026-12-24T18:06:09Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763928_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-2ba9e24476f419289e75",
-      "publisher": "ESPN",
-      "title": "Richarlison set for Trabzonspor transfer after Tottenham agree deal",
-      "published": "2026-12-24T16:24:06Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763895_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-a78971ad04af1be31982",
-      "publisher": "ESPN",
-      "title": "England assistant coach Anthony Barry out of running for Ipswich job - reports",
-      "published": "2026-12-24T12:51:54Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872612/england-anthony-barry-ipswich",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763902_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-1c12cf1494de1aa309be",
-      "publisher": "ESPN",
-      "title": "Chelsea goalkeeper Mike Penders re-signs until 2033",
-      "published": "2026-12-24T12:05:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872433/chelsea-transfers-mike-penders",
-      "image": "https://a.espncdn.com/photo/2026/1224/r1763892_1296x729_16-9.jpg",
+      "id": "wire-83576b1cdd5bc6b62a8d",
+      "publisher": "Sky Sports",
+      "title": "Everton latest: Top supporters don't boo their team, says Moyes",
+      "published": "2026-12-24T13:40:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg",
       "summary": ""
     }
   ]
