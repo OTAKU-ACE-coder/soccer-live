@@ -1,10 +1,100 @@
 {
-  "updatedAt": "2026-12-27T01:52:54Z",
+  "updatedAt": "2026-12-27T08:42:12Z",
   "sourceTimes": {
-    "ESPN": "2026-12-27T01:52:54Z",
-    "Sky Sports": "2026-12-27T01:52:54Z"
+    "ESPN": "2026-12-27T08:42:12Z",
+    "Sky Sports": "2026-12-27T08:42:12Z"
   },
   "articles": [
+    {
+      "id": "wire-861c742d3f01bda86bf5",
+      "publisher": "Sky Sports",
+      "title": "Transfer Centre LIVE! Espanyol's Fernandez opens door for PL move",
+      "published": "2026-12-27T08:26:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-roberto-fernandez_7442309.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-dddd9946f28b7266ae97",
+      "publisher": "Sky Sports",
+      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
+      "published": "2026-12-27T07:10:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-31cdc4b5ca4c27af9c6a",
+      "publisher": "Sky Sports",
+      "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
+      "published": "2026-12-27T07:06:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-7545ec2738892f389108",
+      "publisher": "Sky Sports",
+      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
+      "published": "2026-12-27T07:05:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-8ebc5b91493e33d08d74",
+      "publisher": "Sky Sports",
+      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
+      "published": "2026-12-27T07:05:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-0f0b7b0d245f820a1426",
+      "publisher": "Sky Sports",
+      "title": "Magical Manzambi produces again as Fulham push self-destruct button",
+      "published": "2026-12-27T07:03:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7442080.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-ac2af72f1e78c99da33a",
+      "publisher": "Sky Sports",
+      "title": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
+      "published": "2026-12-27T07:03:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-d34ee5e443ed24e31624",
+      "publisher": "Sky Sports",
+      "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+      "published": "2026-12-27T07:03:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-daf0fd65f34cc861b6aa",
+      "publisher": "Sky Sports",
+      "title": "Do Arsenal have a midfield dilemma?",
+      "published": "2026-12-27T07:03:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627017/arsenal-have-a-midfield-dilemma-so-who-should-play-alongside-declan-rice-and-martin-odegaard-in-the-middle",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-arsenal-midifeld_7440449.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-347a25651dd3bea90dbd",
+      "publisher": "Sky Sports",
+      "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
+      "published": "2026-12-27T07:01:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
+      "image": "",
+      "summary": ""
+    },
     {
       "id": "wire-1a6281baf6a67b17bea8",
       "publisher": "ESPN",
@@ -60,30 +150,12 @@
       "summary": ""
     },
     {
-      "id": "wire-8ebc5b91493e33d08d74",
-      "publisher": "Sky Sports",
-      "title": "Donnarumma might 'need a rest' after latest error, admits Maresca",
-      "published": "2026-12-26T22:24:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627751/gianluigi-donnarumma-man-city-goalkeeper-could-be-taken-out-of-team-for-a-break-after-newcastle-error-says-enzo-maresca",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-2f0c066c7f3e4c0e3063",
       "publisher": "ESPN",
       "title": "Man City overcome Newcastle United despite latest Gianluigi Donnarumma error",
       "published": "2026-12-26T22:18:56Z",
       "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401878732",
       "image": "https://a.espncdn.com/photo/2026/1226/r1764436_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-04ef355bfc498adb36a0",
-      "publisher": "Sky Sports",
-      "title": "Papers: Alexander-Arnold to reject PL return",
-      "published": "2026-12-26T22:15:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627744/trent-alexander-arnold-is-set-to-reject-a-premier-league-return-to-fight-for-real-madrid-place-paper-talk",
-      "image": "",
       "summary": ""
     },
     {
@@ -132,15 +204,6 @@
       "summary": ""
     },
     {
-      "id": "wire-7545ec2738892f389108",
-      "publisher": "Sky Sports",
-      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-      "published": "2026-12-26T20:35:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-95db1dffc1964369ae15",
       "publisher": "ESPN",
       "title": "Transfer rumors, news: Liverpool, Man Utd, Barça monitoring Arsenal's Ben White",
@@ -165,15 +228,6 @@
       "published": "2026-12-26T20:00:11Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50885899/scott-parker-west-ham-championship",
       "image": "https://a.espncdn.com/photo/2026/1226/r1764405_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-32e6896774b008fd46bc",
-      "publisher": "Sky Sports",
-      "title": "Ruthless Rangers move four clear in Scottish Premiership title race",
-      "published": "2026-12-26T19:25:00Z",
-      "sourceUrl": "https://www.skysports.com/football/kilmarnock-vs-rangers/report/558451",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-rangers-minsu-kim_7442130.jpg",
       "summary": ""
     },
     {
@@ -213,33 +267,6 @@
       "summary": ""
     },
     {
-      "id": "wire-ac2af72f1e78c99da33a",
-      "publisher": "Sky Sports",
-      "title": "'Not enough for the level of Spurs' - De Zerbi on Marmoush and attacking issues",
-      "published": "2026-12-26T18:23:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627527/spurs-boss-roberto-de-zerbi-says-omar-marmoush-has-not-delivered-at-required-level-with-attacking-issues-in-focus",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-d34ee5e443ed24e31624",
-      "publisher": "Sky Sports",
-      "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
-      "published": "2026-12-26T18:07:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-0f0b7b0d245f820a1426",
-      "publisher": "Sky Sports",
-      "title": "Magical Manzambi produces again as Fulham pushing self-destruct button",
-      "published": "2026-12-26T18:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627465/johan-manzambi-becoming-the-assist-king-liverpool-finishing-costly-and-fulham-self-destructing-premier-league-hits-and-misses",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-hits-and-misses_7442080.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-006cdaa4bc367d908070",
       "publisher": "ESPN",
       "title": "James Maddison on target again as Spurs get crucial win against Bournemouth",
@@ -273,24 +300,6 @@
       "published": "2026-12-26T17:22:30Z",
       "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879680",
       "image": "https://a.espncdn.com/photo/2026/1226/r1764344_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-ff10ee7e438bbd122326",
-      "publisher": "Sky Sports",
-      "title": "Celtic need late Donovan strike to deny Motherwell",
-      "published": "2026-12-26T17:08:00Z",
-      "sourceUrl": "https://www.skysports.com/football/celtic-vs-motherwell/report/558447",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-scottish-premiership_7441874.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-a32788ca81f6de8c4e20",
-      "publisher": "Sky Sports",
-      "title": "Everton continue to slide after worrying Sunderland defeat",
-      "published": "2026-12-26T17:02:00Z",
-      "sourceUrl": "https://www.skysports.com/football/everton-vs-sunderland/report/559607",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-jordan-pickford-everton_7441842.jpg",
       "summary": ""
     },
     {
@@ -384,21 +393,12 @@
       "summary": ""
     },
     {
-      "id": "wire-b762fdb34715678fb3a8",
-      "publisher": "ESPN",
-      "title": "How USMNT's Jack McGlynn bounced back after 'worst day of my life' World Cup snub",
-      "published": "2026-12-26T11:57:09Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50818287/usmnt-jack-mcglynn-stoke-world-cup-championship",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761573_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-83576b1cdd5bc6b62a8d",
+      "id": "wire-d6aa56d84b55047d71ff",
       "publisher": "Sky Sports",
-      "title": "Everton latest: Top supporters don't boo their team, says Moyes",
-      "published": "2026-12-24T13:40:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg",
+      "title": "The tactical tweak that could save Man Utd from relegation",
+      "published": "2026-12-22T11:34:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626509/mauricio-pochettinos-switch-to-a-back-three-could-tactical-tweak-keep-man-utd-in-premier-league",
+      "image": "",
       "summary": ""
     }
   ]
