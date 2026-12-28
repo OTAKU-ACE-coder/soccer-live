@@ -1,10 +1,163 @@
 {
-  "updatedAt": "2026-12-28T06:05:47Z",
+  "updatedAt": "2026-12-28T16:26:51Z",
   "sourceTimes": {
-    "ESPN": "2026-12-28T06:05:47Z",
-    "Sky Sports": "2026-12-28T06:05:47Z"
+    "ESPN": "2026-12-28T16:26:51Z",
+    "Sky Sports": "2026-12-28T16:26:51Z"
   },
   "articles": [
+    {
+      "id": "wire-c69a01163cbb41e3ee5b",
+      "publisher": "Sky Sports",
+      "title": "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes",
+      "published": "2026-12-28T15:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-talking-points_7443132.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4557c387734eb039d55d",
+      "publisher": "Sky Sports",
+      "title": "Man City latest: Maresca seeing signs of consistency needed for title challenge",
+      "published": "2026-12-28T13:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-22bd9b5f1464e8cf76d8",
+      "publisher": "Sky Sports",
+      "title": "The most eye-catching sports images of 2026",
+      "published": "2026-12-28T13:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/story-telling/11095/13628055/the-most-eye-catching-sports-images-of-2026",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-best-sports-pics_7442985.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5e6ac7889d8bd290a701",
+      "publisher": "Sky Sports",
+      "title": "Man Utd latest: Tielemans backs Rashford to play 'massive' role after ending goal drought",
+      "published": "2026-12-28T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f2cce70474c8cffedc93",
+      "publisher": "Sky Sports",
+      "title": "Fulham latest: Arbeloa under increasing pressure ahead of Arsenal match",
+      "published": "2026-12-28T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-a1e8aadbe87d42f50f81",
+      "publisher": "ESPN",
+      "title": "Mikel Merino: Arsenal need to move on from Crystal Palace disappointment quickly",
+      "published": "2026-12-28T11:25:32Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50899599/mikel-merino-arsenal-crystal-palace",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764908_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f645f03c0d5fcbbf86ac",
+      "publisher": "Sky Sports",
+      "title": "Rangers lead the way for 2027 as Celtic look to recover, but who will be bottom at the bells?",
+      "published": "2026-12-28T11:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628028/scottish-premiership-rangers-lead-the-way-for-2027-as-celtic-look-to-recover-and-who-will-be-bottom-of-the-table-at-the-bells",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-9bdd3bfb7bc3ae0533eb",
+      "publisher": "ESPN",
+      "title": "Xabi Alonso: João Pedro is one of the best strikers in the world",
+      "published": "2026-12-28T10:58:20Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50899426/chelsea-joao-pedro-xabi-alonso-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764906_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9084d0bc6b80e0f68842",
+      "publisher": "ESPN",
+      "title": "Arsenal need January attacking signings - Ian Wright",
+      "published": "2026-12-28T10:31:33Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50899291/arsenal-january-transfers-ian-wright",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764901_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e42fecb43c132d743b5b",
+      "publisher": "ESPN",
+      "title": "Mauricio Pochettino: Man United must 'stay calm' after win over Nottingham Forest",
+      "published": "2026-12-28T09:56:11Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50899140/man-united-nottingham-forest-win-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764900_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-0ffe417e8e204d5ac61a",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
+      "published": "2026-12-28T09:43:22Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764898_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-cdb2c7c3e60b3c8aba18",
+      "publisher": "ESPN",
+      "title": "Which summer free agents should top clubs look to sign in January?",
+      "published": "2026-12-28T09:42:31Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50894487/summer-free-agents-january-transfer-window",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764786_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-30fbec06a3961d4eafc0",
+      "publisher": "Sky Sports",
+      "title": "Why Gomez is the Premier League's most unique player",
+      "published": "2026-12-28T09:29:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-b53b8c20c692c257f084",
+      "publisher": "ESPN",
+      "title": "Drop Gianluigi Donnarumma, Wayne Rooney tells Man City",
+      "published": "2026-12-28T09:20:00Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50899008/gianluigi-donnarumma-wayne-rooney-man-city",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764897_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e059feec1446fe417a79",
+      "publisher": "ESPN",
+      "title": "Stats: Haaland's scoring streak, Manchester United's first clean sheet of the season and a rare Rashford goal",
+      "published": "2026-12-28T08:48:55Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50897458/stats-erling-haaland-scoring-streak-manchester-united-first-clean-sheet-season-rashford-goal",
+      "image": "https://a.espncdn.com/photo/2026/1227/r1764634_608x342_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4b8e869b471adce6156c",
+      "publisher": "Sky Sports",
+      "title": "Aston Villa latest: Neville hails Emery 'as best coach in the Premier League'",
+      "published": "2026-12-28T08:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-54d2602bc977ba99e602",
+      "publisher": "ESPN",
+      "title": "Popovic leaves Socceroos with legacy in tact, Football Australia mustn't squander it",
+      "published": "2026-12-28T06:58:49Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50897939/socceroos-tony-popovic-football-australia",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764883_1296x729_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-68ed602f5109fce7a20a",
       "publisher": "ESPN",
@@ -33,39 +186,12 @@
       "summary": ""
     },
     {
-      "id": "wire-5d368b30d9cd3c423d51",
-      "publisher": "ESPN",
-      "title": "Chelsea's João Pedro nets sublime hat trick on return to sink Coventry",
-      "published": "2026-12-27T23:04:54Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401878736",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764585_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-f48365f4bbb25db5e242",
       "publisher": "ESPN",
       "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
       "published": "2026-12-27T23:02:18Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
       "image": "https://a.espncdn.com/photo/2026/1227/r1764772_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-09505619e2ca1174cdde",
-      "publisher": "ESPN",
-      "title": "Xabi Alonso: Wesley Fofana 'needs to apologise' after boos at Coventry",
-      "published": "2026-12-27T22:25:32Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764617_594x334_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-123414ade2e6cb23e560",
-      "publisher": "Sky Sports",
-      "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
-      "published": "2026-12-27T22:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627979/inter-milan-to-offer-gianluigi-donnarumma-a-man-city-exit-paper-talk",
-      "image": "",
       "summary": ""
     },
     {
@@ -96,15 +222,6 @@
       "summary": ""
     },
     {
-      "id": "wire-b498ceb6ff0dd6b20229",
-      "publisher": "Sky Sports",
-      "title": "Palace latest: Frank disagrees with 'inconclusive' VAR call for Havertz goal",
-      "published": "2026-12-27T21:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279298/crystal-palace-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-crystal-palace_7408400.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-ee589e86c803ca982541",
       "publisher": "ESPN",
       "title": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
@@ -132,18 +249,9 @@
       "summary": ""
     },
     {
-      "id": "wire-4bd6e75e226af2f39cba",
-      "publisher": "Sky Sports",
-      "title": "Crystal Palace fight back to frustrate Arsenal in draw",
-      "published": "2026-12-27T21:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-axel-disasi-premier-league_7442681.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-9eb2ab079bf2eb9c58c8",
       "publisher": "Sky Sports",
-      "title": "Arsenal latest: Wright calls for attacking signings as Arteta quizzed on Lewis-Skelly omission",
+      "title": "Arsenal latest: Arteta quizzed on Lewis-Skelly omission",
       "published": "2026-12-27T21:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg",
@@ -186,174 +294,57 @@
       "summary": ""
     },
     {
-      "id": "wire-5e6ac7889d8bd290a701",
+      "id": "wire-41e28aba7c36365e3c9a",
       "publisher": "Sky Sports",
-      "title": "Man Utd latest: Gary Neville calls for TWO new defenders in January",
-      "published": "2026-12-27T19:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-a502c243eddefce8a49f",
-      "publisher": "ESPN",
-      "title": "Man United fans turn Old Trafford green and gold in latest protest against ownership",
-      "published": "2026-12-27T18:38:12Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50892088/man-united-protests-glazers-ownership-green-gold",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764604_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-0e7428a1c8bfa22dee40",
-      "publisher": "Sky Sports",
-      "title": "Rashford to the rescue as Man Utd win to move out of drop zone",
-      "published": "2026-12-27T18:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/manchester-united-vs-nottingham-forest/report/559611",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-marcus-rashford-premier-league_7442576.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-86886a4547ad14cfeaad",
-      "publisher": "Sky Sports",
-      "title": "Joao Pedro among world's best, says Alonso... but is striker injured again?",
-      "published": "2026-12-27T17:13:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627898/xabi-alonso-special-joao-pedro-among-worlds-best-strikers-but-felt-knock-on-knee-before-substitution",
+      "title": "EFL latest: Bristol City given permission to speak to Ramsey",
+      "published": "2026-12-27T09:19:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
       "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-993b7009f72f47279e9a",
-      "publisher": "Sky Sports",
-      "title": "Chelsea latest: Alonso calls on Fofana to 'explain himself' after more boos",
-      "published": "2026-12-27T17:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-35e14ef7d62a1ef659fe",
-      "publisher": "Sky Sports",
-      "title": "Joao Pedro hat-trick guides Chelsea to win at Coventry",
-      "published": "2026-12-27T16:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joao-pedro-premier-league_7442496.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-07f04640b496887751cc",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Man United's Marcus Rashford to join Harry Kane at Bayern?",
-      "published": "2026-12-27T15:56:01Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius",
-      "image": "https://a.espncdn.com/photo/2026/1220/r1762353_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-0baf3720f5c6fd42612f",
-      "publisher": "Sky Sports",
-      "title": "Altena free-kick earns Hearts derby win over Hibs",
-      "published": "2026-12-27T13:50:00Z",
-      "sourceUrl": "https://www.skysports.com/football/hearts-vs-hibernian/report/558450",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-hearts-hibs_7442429.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-410789647919b831095f",
-      "publisher": "ESPN",
-      "title": "Brighton boss Fabian Hurzeler backs Jack Hinshelwood for England call-up",
-      "published": "2026-12-27T12:09:58Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50890557/brighton-fabian-hurzeler-jack-hinshelwood",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764337_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-0b3ee71bad31fe69695f",
-      "publisher": "ESPN",
-      "title": "Mikel Arteta hints at January transfers: 'Risky' to rely on players staying fit",
-      "published": "2026-12-27T09:19:37Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761603_1296x729_16-9.jpg",
       "summary": ""
     },
     {
       "id": "wire-861c742d3f01bda86bf5",
       "publisher": "Sky Sports",
-      "title": "Transfer Centre LIVE! Espanyol's Fernandez opens door for PL move",
+      "title": "Transfer Centre LIVE! Arsenal urged to make attacking signings",
       "published": "2026-12-27T08:26:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-roberto-fernandez_7442309.jpg",
+      "image": "",
       "summary": ""
     },
     {
-      "id": "wire-7545ec2738892f389108",
+      "id": "wire-7de3fd583d658f74163d",
       "publisher": "Sky Sports",
-      "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw",
-      "published": "2026-12-27T07:05:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-joe-gomez-liverpool_7442162.jpg",
+      "title": "Ipswich latest: Talks held with Corberan over head coach position",
+      "published": "2026-12-26T17:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg",
       "summary": ""
     },
     {
-      "id": "wire-1a6281baf6a67b17bea8",
-      "publisher": "ESPN",
-      "title": "Ellery Balcombe keeps clean sheet on Premier League debut, 19 years after joining Brentford",
-      "published": "2026-12-26T23:53:07Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50884687/brentford-ellery-balcombe-premier-league-debut-ipswich",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764450_594x334_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f53d7cf60159e838fdf2",
-      "publisher": "ESPN",
-      "title": "Enzo Maresca says he will consider dropping Gianluigi Donnarumma after Newcastle error",
-      "published": "2026-12-26T23:40:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50886794/gianluigi-donnarumma-man-city",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764443_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-d626a0dcc0b72ca66a0b",
-      "publisher": "ESPN",
-      "title": "Al Hilal boss Simone Inzaghi undergoes emergency surgery ahead of Al Nassr clash",
-      "published": "2026-12-26T23:35:10Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50887234/simone-inzaghi-al-hilal",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764460_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-a74002e6fd6cff347eb3",
-      "publisher": "ESPN",
-      "title": "No beef with Frank Lampard over '05 ankle break in Chelsea - Liverpool clash - Xabi Alonso",
-      "published": "2026-12-26T22:58:22Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50886875/xabi-alonso-frank-lampard-chelsea-liverpool",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764447_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-b0ebd307ff33732c596a",
-      "publisher": "ESPN",
-      "title": "Arsenal's Mikel Arteta wary of 'very dangerous' Crystal Palace clash",
-      "published": "2026-12-26T22:52:04Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50886962/arsenal-mikel-arteta-crystal-palace",
-      "image": "https://a.espncdn.com/photo/2026/1226/r1764446_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-08fb2549a982a87e652e",
+      "id": "wire-4ded9f2ca9264a41351f",
       "publisher": "Sky Sports",
-      "title": "Liverpool latest: Carragher fumes at 'ridiculous' Hull equaliser",
-      "published": "2026-12-26T21:04:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
+      "title": "Spurs latest: De Zerbi defends 'clear and honest' Marmoush comments",
+      "published": "2026-12-26T08:28:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
       "summary": ""
     },
     {
-      "id": "wire-03d16c0a0362f9b9f31a",
+      "id": "wire-9b05399f8d7d8d75ee27",
       "publisher": "Sky Sports",
-      "title": "Premier League predictor - play and see how the table could look!",
-      "published": "2026-12-11T08:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg",
+      "title": "Sunderland great Kerr passes away, aged 79",
+      "published": "2026-12-25T09:28:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-kerr-bobby-sunderland_7443148.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-993ddc90fd498f144fdf",
+      "publisher": "Sky Sports",
+      "title": "Ref Watch! 'More handball than not' - Havertz call and others analysed",
+      "published": "2026-12-21T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-havertz-kai-arsenal_7442979.png",
       "summary": ""
     }
   ]
