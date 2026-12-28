@@ -1,15 +1,24 @@
 {
-  "updatedAt": "2026-12-28T00:02:28Z",
+  "updatedAt": "2026-12-28T06:05:47Z",
   "sourceTimes": {
-    "ESPN": "2026-12-28T00:02:28Z",
-    "Sky Sports": "2026-12-28T00:02:28Z"
+    "ESPN": "2026-12-28T06:05:47Z",
+    "Sky Sports": "2026-12-28T06:05:47Z"
   },
   "articles": [
+    {
+      "id": "wire-68ed602f5109fce7a20a",
+      "publisher": "ESPN",
+      "title": "Tony Popovic steps down as Socceroos boss: 'The greatest honour of my coaching career'",
+      "published": "2026-12-28T01:26:04Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
+      "image": "https://a.espncdn.com/photo/2025/0604/r1502564_1296x729_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-87cdd96210b116c1897b",
       "publisher": "ESPN",
       "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
-      "published": "2026-12-27T23:21:05Z",
+      "published": "2026-12-28T00:19:32Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible",
       "image": "https://a.espncdn.com/photo/2026/1227/r1764777_1296x729_16-9.jpg",
       "summary": ""
@@ -18,18 +27,9 @@
       "id": "wire-cf422a9b4064881201dc",
       "publisher": "ESPN",
       "title": "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
-      "published": "2026-12-27T23:19:14Z",
+      "published": "2026-12-28T00:17:23Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
       "image": "https://a.espncdn.com/photo/2026/1227/r1764778_594x334_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-68ed602f5109fce7a20a",
-      "publisher": "ESPN",
-      "title": "Tony Popovic steps down as Socceroos boss: 'The greatest honour of my coaching career'",
-      "published": "2026-12-27T23:16:35Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50894950/tony-popovic-steps-socceroos-boss",
-      "image": "https://a.espncdn.com/photo/2025/0604/r1502564_1296x729_16-9.jpg",
       "summary": ""
     },
     {
