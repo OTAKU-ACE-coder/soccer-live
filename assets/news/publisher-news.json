@@ -1,10 +1,28 @@
 {
-  "updatedAt": "2026-12-29T00:47:14Z",
+  "updatedAt": "2026-12-29T07:45:39Z",
   "sourceTimes": {
-    "ESPN": "2026-12-29T00:47:14Z",
-    "Sky Sports": "2026-12-29T00:47:14Z"
+    "ESPN": "2026-12-29T07:45:39Z",
+    "Sky Sports": "2026-12-29T07:45:39Z"
   },
   "articles": [
+    {
+      "id": "wire-843591a62b1e1a087259",
+      "publisher": "ESPN",
+      "title": "Arsenal's Mikel Arteta: Premier League 'more difficult now for creative players'",
+      "published": "2026-12-29T07:00:43Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50899944/arsenal-mikel-arteta-premier-league-latest",
+      "image": "https://a.espncdn.com/photo/2026/0906/r1712330_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4ffa5baa7b8abfc99908",
+      "publisher": "Sky Sports",
+      "title": "How to watch every midweek PL game on Sky Sports this week",
+      "published": "2026-12-29T07:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now",
+      "image": "",
+      "summary": ""
+    },
     {
       "id": "wire-9b6dc31eb1fbea0b596b",
       "publisher": "ESPN",
@@ -204,15 +222,6 @@
       "summary": ""
     },
     {
-      "id": "wire-f645f03c0d5fcbbf86ac",
-      "publisher": "Sky Sports",
-      "title": "Rangers lead the way for 2027 as Celtic look to recover, but who will be bottom at the bells?",
-      "published": "2026-12-28T11:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13628028/scottish-premiership-rangers-lead-the-way-for-2027-as-celtic-look-to-recover-and-who-will-be-bottom-of-the-table-at-the-bells",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-9bdd3bfb7bc3ae0533eb",
       "publisher": "ESPN",
       "title": "Xabi Alonso: João Pedro is one of the best strikers in the world",
@@ -321,15 +330,6 @@
       "summary": ""
     },
     {
-      "id": "wire-f48365f4bbb25db5e242",
-      "publisher": "ESPN",
-      "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
-      "published": "2026-12-27T23:02:18Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764772_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-285d8e504cf9c65b82be",
       "publisher": "Sky Sports",
       "title": "Keane: 'Complacent' Arsenal slacking and giving teams hope",
@@ -348,15 +348,6 @@
       "summary": ""
     },
     {
-      "id": "wire-7de3fd583d658f74163d",
-      "publisher": "Sky Sports",
-      "title": "Ipswich latest: Talks held with Corberan over head coach position",
-      "published": "2026-12-26T17:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e0.365dm.com/26/06/1920x1080/skysports-ipswich-news-club_7270599.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-4ded9f2ca9264a41351f",
       "publisher": "Sky Sports",
       "title": "Spurs latest: De Zerbi defends 'clear and honest' Marmoush comments",
@@ -372,6 +363,15 @@
       "published": "2026-12-21T12:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-havertz-kai-arsenal_7442979.png",
+      "summary": ""
+    },
+    {
+      "id": "wire-03d16c0a0362f9b9f31a",
+      "publisher": "Sky Sports",
+      "title": "Premier League predictor - play and see how the table could look!",
+      "published": "2026-12-11T08:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg",
       "summary": ""
     }
   ]
