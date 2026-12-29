@@ -1,10 +1,127 @@
 {
-  "updatedAt": "2026-12-28T16:26:51Z",
+  "updatedAt": "2026-12-29T00:47:14Z",
   "sourceTimes": {
-    "ESPN": "2026-12-28T16:26:51Z",
-    "Sky Sports": "2026-12-28T16:26:51Z"
+    "ESPN": "2026-12-29T00:47:14Z",
+    "Sky Sports": "2026-12-29T00:47:14Z"
   },
   "articles": [
+    {
+      "id": "wire-9b6dc31eb1fbea0b596b",
+      "publisher": "ESPN",
+      "title": "Tottenham's Roberto De Zerbi backs former club Brighton as genuine title contenders",
+      "published": "2026-12-28T23:10:44Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50904134/tottenham-roberto-de-zerbi-brighton-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/0828/r1708096_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6c3ee8841225fa1b4e1c",
+      "publisher": "Sky Sports",
+      "title": "Papers: Cherki considering his Man City future",
+      "published": "2026-12-28T22:15:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-0ffe417e8e204d5ac61a",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Tottenham to sign Liverpool's Cody Gakpo?",
+      "published": "2026-12-28T20:53:57Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1765047_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-506cd612a9090f732d48",
+      "publisher": "ESPN",
+      "title": "Ipswich in advance talks with Carlos Corberan over head coach role - reports",
+      "published": "2026-12-28T20:48:15Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50902995/carlos-corberan-ipswich-town",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1765040_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-861c742d3f01bda86bf5",
+      "publisher": "Sky Sports",
+      "title": "Transfer Centre LIVE! Retire after 1,000 goals? Ronaldo gives update on future",
+      "published": "2026-12-28T18:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cristiano-ronaldo_7434899.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-cd35e68fb1d2fa33da12",
+      "publisher": "Sky Sports",
+      "title": "PL Predictions: How will your team fare this midweek?",
+      "published": "2026-12-28T18:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
+      "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f6ce76f7fba70a4e345b",
+      "publisher": "ESPN",
+      "title": "Ronaldo: Scoring 1,000 goals will be bigger than first Ballon d'Or",
+      "published": "2026-12-28T17:49:06Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50901975/cristiano-ronaldo-1000-goals-bigger-ballon-dor-champions-league",
+      "image": "https://a.espncdn.com/photo/2026/1223/r1763660_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9eb2ab079bf2eb9c58c8",
+      "publisher": "Sky Sports",
+      "title": "Arsenal latest: French club want to sign highly-rated academy player",
+      "published": "2026-12-28T17:49:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-90b499d3db3f63f9a540",
+      "publisher": "Sky Sports",
+      "title": "Should players be sent off for feigning injury?",
+      "published": "2026-12-28T17:48:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628176/should-players-get-a-red-card-for-feigning-injury-after-mason-mount-and-ousmane-diomande-went-down-in-man-utd-vs-nottingham-forest",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-mount-man-utd_7443265.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c599a4ad8181ff5cd4f6",
+      "publisher": "Sky Sports",
+      "title": "Forest latest: Atalanta's Ederson targeted",
+      "published": "2026-12-28T17:45:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-fbbedc218fbd01f20e13",
+      "publisher": "ESPN",
+      "title": "Bobby Kerr, Sunderland's 1973 FA Cup-winning captain, dies aged 79",
+      "published": "2026-12-28T16:23:00Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50901393/bobby-kerr-sunderland-1973-fa-cup-win-dies-79",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764969_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c44b63258e7a41fbee1d",
+      "publisher": "ESPN",
+      "title": "Real Madrid's Vinícius Júnior to join Barcelona? Why story isn't all it seems",
+      "published": "2026-12-28T16:16:50Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50900895/real-madrid-vinicius-junior-barcelona-prank",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764968_2_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f7fa27e5248155679537",
+      "publisher": "ESPN",
+      "title": "De Zerbi: Omar Marmoush back in Tottenham squad against Brighton",
+      "published": "2026-12-28T15:41:06Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50901115/omar-marmoush-tottenham-squad-brighton-de-zerbi",
+      "image": "https://a.espncdn.com/photo/2026/0905/r1711858_1296x729_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-c69a01163cbb41e3ee5b",
       "publisher": "Sky Sports",
@@ -12,6 +129,33 @@
       "published": "2026-12-28T15:30:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13628032/premier-league-talking-points-as-spurs-face-brighton-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out",
       "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-talking-points_7443132.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e50af83cb8d4ab9f1cd9",
+      "publisher": "ESPN",
+      "title": "Callum Ferris dies aged 25: Tributes pour in for Irish league record-breaker",
+      "published": "2026-12-28T14:50:16Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50900606/callum-ferris-portadown-death",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764943_1211x681_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4f7b150f2104ff9fe88d",
+      "publisher": "ESPN",
+      "title": "Marcus Rashford has 'massive' Man United role - Youri Tielemans",
+      "published": "2026-12-28T14:18:29Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50899934/marcus-rashford-man-united-youri-tielemans",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764915_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-2a3ff03b4d95432eeac8",
+      "publisher": "ESPN",
+      "title": "Arsenal's boring attack making for forgettable Premier League title bid",
+      "published": "2026-12-28T13:35:29Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50899323/arsenal-premier-league-crystal-palace-title-bid",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764910_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -24,12 +168,12 @@
       "summary": ""
     },
     {
-      "id": "wire-22bd9b5f1464e8cf76d8",
-      "publisher": "Sky Sports",
-      "title": "The most eye-catching sports images of 2026",
-      "published": "2026-12-28T13:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/story-telling/11095/13628055/the-most-eye-catching-sports-images-of-2026",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-best-sports-pics_7442985.jpg",
+      "id": "wire-cacd11f4c85fdcb2f5be",
+      "publisher": "ESPN",
+      "title": "VAR review: Why Havertz goal vs. Palace was hard to rule out",
+      "published": "2026-12-28T12:56:58Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764914_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -96,15 +240,6 @@
       "summary": ""
     },
     {
-      "id": "wire-0ffe417e8e204d5ac61a",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Real Madrid believe Barcelona more likely to sign Haaland",
-      "published": "2026-12-28T09:43:22Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50898888/transfer-rumors-news-real-madrid-barcelona-erling-haaland",
-      "image": "https://a.espncdn.com/photo/2026/1228/r1764898_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-cdb2c7c3e60b3c8aba18",
       "publisher": "ESPN",
       "title": "Which summer free agents should top clubs look to sign in January?",
@@ -116,7 +251,7 @@
     {
       "id": "wire-30fbec06a3961d4eafc0",
       "publisher": "Sky Sports",
-      "title": "Why Gomez is the Premier League's most unique player",
+      "title": "Why Gomez is the Premier League's most unusual player",
       "published": "2026-12-28T09:29:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
       "image": "",
@@ -150,6 +285,15 @@
       "summary": ""
     },
     {
+      "id": "wire-c38fcaf11b8071849dc3",
+      "publisher": "Sky Sports",
+      "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
+      "published": "2026-12-28T08:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7442469.jpg",
+      "summary": ""
+    },
+    {
       "id": "wire-54d2602bc977ba99e602",
       "publisher": "ESPN",
       "title": "Popovic leaves Socceroos with legacy in tact, Football Australia mustn't squander it",
@@ -177,15 +321,6 @@
       "summary": ""
     },
     {
-      "id": "wire-cf422a9b4064881201dc",
-      "publisher": "ESPN",
-      "title": "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
-      "published": "2026-12-28T00:17:23Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764778_594x334_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-f48365f4bbb25db5e242",
       "publisher": "ESPN",
       "title": "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
@@ -204,110 +339,11 @@
       "summary": ""
     },
     {
-      "id": "wire-6295d9205da285d4f950",
-      "publisher": "ESPN",
-      "title": "Roy Keane backs Marcus Rashford to be a hero for Man United",
-      "published": "2026-12-27T21:34:55Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50894145/man-united-marcus-rashford-roy-keane-gary-neville",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764730_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-0fd18adbf300bfdb9004",
-      "publisher": "ESPN",
-      "title": "Relegation fears remain, but Man United's big win bodes well for survival",
-      "published": "2026-12-27T21:30:35Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50891838/man-united-premier-league-survival-relegation",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764711_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-ee589e86c803ca982541",
-      "publisher": "ESPN",
-      "title": "Arsenal drop points as late Palace goal leaves gap to Man City at 4",
-      "published": "2026-12-27T21:22:33Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401878735",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764720_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7c039df948e1a741f681",
-      "publisher": "ESPN",
-      "title": "Marcus Rashford scores for Man United for the first time in more than two years",
-      "published": "2026-12-27T21:17:29Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50892415/man-united-marcus-rashford-goal-nottingham-forest",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764629_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-804027082a853425e8a4",
-      "publisher": "ESPN",
-      "title": "Premier League recap: Arsenal draw Palace, Man United beat Forest",
-      "published": "2026-12-27T21:12:17Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50851408/premier-league-live-updates-man-united-chelsea-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764721_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9eb2ab079bf2eb9c58c8",
-      "publisher": "Sky Sports",
-      "title": "Arsenal latest: Arteta quizzed on Lewis-Skelly omission",
-      "published": "2026-12-27T21:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4db8443a355128724675",
-      "publisher": "ESPN",
-      "title": "Poch: 'Not on the table' for Rashford to leave amid Bayern interest",
-      "published": "2026-12-27T20:44:48Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50893431/pochettino-rashford-man-united-bayern-munich",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764690_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-1bedec58922c34716c00",
-      "publisher": "ESPN",
-      "title": "Everton captain James Tarkowski: Fans have 'every right' to boo us",
-      "published": "2026-12-27T20:00:23Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50893298/everton-david-moyes-james-tarkowski-fans-boos",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764674_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-9911ba42054663117281",
       "publisher": "Sky Sports",
-      "title": "Pochettino says Rashford Man Utd exit 'not on the table'",
+      "title": "Poch says Rashford Man Utd exit 'not on the table' amid Bayern interest",
       "published": "2026-12-27T19:36:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13627931/marcus-rashford-transfer-news-mauricio-pochettino-says-man-utd-exit-not-on-the-table-amid-bayern-munich-interest",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-0b35a32a0958adef6276",
-      "publisher": "ESPN",
-      "title": "Man United move out of relegation zone with 2-0 win over Nottingham Forest",
-      "published": "2026-12-27T19:35:37Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879195",
-      "image": "https://a.espncdn.com/photo/2026/1227/r1764667_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-41e28aba7c36365e3c9a",
-      "publisher": "Sky Sports",
-      "title": "EFL latest: Bristol City given permission to speak to Ramsey",
-      "published": "2026-12-27T09:19:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-861c742d3f01bda86bf5",
-      "publisher": "Sky Sports",
-      "title": "Transfer Centre LIVE! Arsenal urged to make attacking signings",
-      "published": "2026-12-27T08:26:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
       "image": "",
       "summary": ""
     },
@@ -327,15 +363,6 @@
       "published": "2026-12-26T08:28:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-9b05399f8d7d8d75ee27",
-      "publisher": "Sky Sports",
-      "title": "Sunderland great Kerr passes away, aged 79",
-      "published": "2026-12-25T09:28:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-kerr-bobby-sunderland_7443148.jpg",
       "summary": ""
     },
     {
