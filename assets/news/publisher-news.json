@@ -1,10 +1,307 @@
 {
-  "updatedAt": "2026-12-31T11:40:28Z",
+  "updatedAt": "2026-12-31T19:06:30Z",
   "sourceTimes": {
-    "ESPN": "2026-12-31T11:40:28Z",
-    "Sky Sports": "2026-12-31T11:40:28Z"
+    "ESPN": "2026-12-31T19:06:30Z",
+    "Sky Sports": "2026-12-31T19:06:30Z"
   },
   "articles": [
+    {
+      "id": "wire-aa06ae805f474fed7404",
+      "publisher": "ESPN",
+      "title": "Madrid say Endrick set for surgery after breaking foot in training",
+      "published": "2026-12-31T18:10:59Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50930698/endrick-surgery-broken-foot-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766046_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c3094ac0807cf5fb8805",
+      "publisher": "ESPN",
+      "title": "JJ Gabriel deal agreed by Real Madrid and Man United",
+      "published": "2026-12-31T18:01:41Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
+      "image": "https://a.espncdn.com/photo/2026/0512/r1657348_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5e6ac7889d8bd290a701",
+      "publisher": "Sky Sports",
+      "title": "Man Utd latest: 'Excellent relations' helped conclude JJ Gabriel's Real move",
+      "published": "2026-12-31T17:18:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-30ce6bea86901d6c22d4",
+      "publisher": "Sky Sports",
+      "title": "Gary Neville Podcast: Man Utd have turned a corner",
+      "published": "2026-12-31T17:10:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12507208/football-latest-news-gossip",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-83576b1cdd5bc6b62a8d",
+      "publisher": "Sky Sports",
+      "title": "Everton latest: Takeover progressing with TFG to support Moyes in January",
+      "published": "2026-12-31T17:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-861c742d3f01bda86bf5",
+      "publisher": "Sky Sports",
+      "title": "Transfer Centre LIVE! English window opens on New Year's Day",
+      "published": "2026-12-31T17:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-d5d6c04cb46882979e8d",
+      "publisher": "Sky Sports",
+      "title": "Parkinson on setting standards that help Wrexham's Premier League bid",
+      "published": "2026-12-31T17:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628381/phil-parkinson-discusses-wrexhams-progression-as-welsh-club-try-again-to-pull-off-the-premier-league-dream",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-wrexham-championship_7428319.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4b8e869b471adce6156c",
+      "publisher": "Sky Sports",
+      "title": "Villa latest: 'Club appeal against Mings' red card in Liverpool loss'",
+      "published": "2026-12-31T16:57:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-6f84ef88cc5de5ce28f9",
+      "publisher": "ESPN",
+      "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
+      "published": "2026-12-31T16:34:03Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765962_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c972182c63e9ffb628e5",
+      "publisher": "ESPN",
+      "title": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
+      "published": "2026-12-31T16:22:17Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766022_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-41e28aba7c36365e3c9a",
+      "publisher": "Sky Sports",
+      "title": "Turki Alalshikh dismisses ‘fake’ confirmation of Derby takeover",
+      "published": "2026-12-31T16:21:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
+      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alalshikh-turki-alalshikh_7445196.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4f48075ae106102337fa",
+      "publisher": "Sky Sports",
+      "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
+      "published": "2026-12-31T16:14:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-laliga_7396670.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-58856ea4768ef010d7d6",
+      "publisher": "ESPN",
+      "title": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
+      "published": "2026-12-31T16:11:50Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover",
+      "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-74a4df5935f22041a201",
+      "publisher": "ESPN",
+      "title": "Was this incident 2026's biggest goalkeeping howler or worst referee mistake?",
+      "published": "2026-12-31T16:11:04Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50928639/rangers-dundee-goalkeeper-owen-goodman-red-card",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765995_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-cb73730137d86f6234d0",
+      "publisher": "ESPN",
+      "title": "Daniel Farke signs new contract at high-flying Leeds United",
+      "published": "2026-12-31T14:11:10Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
+      "image": "https://a.espncdn.com/photo/2026/0207/r1611552_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c0fc9eb3be75355069a6",
+      "publisher": "ESPN",
+      "title": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
+      "published": "2026-12-31T14:06:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766006_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e7c8fb7d4539321c3670",
+      "publisher": "ESPN",
+      "title": "Sources: Real Madrid's Courtois out 3 weeks with ankle injury",
+      "published": "2026-12-31T14:04:20Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50928365/thibaut-courtois-leaves-real-madrid-training-ankle",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765994_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e7c10316862ebd1b01ac",
+      "publisher": "Sky Sports",
+      "title": "Farke signs new Leeds contract",
+      "published": "2026-12-31T14:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628918/daniel-farke-leeds-manager-signs-new-contract-until-the-summer-of-2029",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-daniel-farke-leeds_7445090.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-bc15783a83bb0d6677ee",
+      "publisher": "ESPN",
+      "title": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
+      "published": "2026-12-31T13:49:37Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50919093/laliga-2026-27-fixtures-results-watch-disney",
+      "image": "https://a.espncdn.com/photo/2026/0822/r1705428_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-abfb7877a25350f01db3",
+      "publisher": "ESPN",
+      "title": "Federico Chiesa: 'Professionalism' key to instant Liverpool goalscoring touch",
+      "published": "2026-12-31T13:48:18Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50928925/federico-chiesa-liverpool-aston-villa",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1766005_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-f39db4043e527fa9b180",
+      "publisher": "ESPN",
+      "title": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
+      "published": "2026-12-31T13:30:33Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club",
+      "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-993b7009f72f47279e9a",
+      "publisher": "Sky Sports",
+      "title": "Chelsea latest: Colwill's contract talks on hold after agreement not reached",
+      "published": "2026-12-31T12:58:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-424996637017582907be",
+      "publisher": "ESPN",
+      "title": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
+      "published": "2026-12-31T12:50:49Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league",
+      "image": "https://a.espncdn.com/photo/2026/1230/r1765572_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9eb2ab079bf2eb9c58c8",
+      "publisher": "Sky Sports",
+      "title": "Arsenal latest: Should Dowman start more for Gunners?",
+      "published": "2026-12-31T12:38:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-d1cf2df9696fd050c4cf",
+      "publisher": "ESPN",
+      "title": "Tony Popovic confirms South Korean move after quitting Socceroos",
+      "published": "2026-12-31T12:23:39Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50928373/socceroos-tony-popovic-south-korean-giants-ulsan-hd",
+      "image": "https://a.espncdn.com/photo/2026/1228/r1764882_1296x518_5-2.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9ca788e0fa00074e1aa0",
+      "publisher": "ESPN",
+      "title": "Manchester United's January transfer window: Budget, needs and potential exits",
+      "published": "2026-12-31T12:11:10Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
+      "summary": ""
+    },
+    {
+      "id": "wire-cdea42567d721ff50f61",
+      "publisher": "ESPN",
+      "title": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
+      "published": "2026-12-31T12:10:55Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino",
+      "image": "https://a.espncdn.com/photo/2026/0706/r1685300_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c3eaaa725faf54fe59dc",
+      "publisher": "ESPN",
+      "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
+      "published": "2026-12-31T12:10:05Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
+      "image": "https://a.espncdn.com/photo/2026/1218/r1761753_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-9c22ea8bddb00776d45d",
+      "publisher": "Sky Sports",
+      "title": "Dowman signs first professional Arsenal contract after turning 17",
+      "published": "2026-12-31T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628835/max-dowman-arsenal-midfielder-signs-first-professional-contract-with-gunners-after-turning-17",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-max-dowman-arsenal_7445036.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-a1f5181186771dd26f1a",
+      "publisher": "Sky Sports",
+      "title": "How Pochettino has reawakened Man Utd's difference-makers",
+      "published": "2026-12-31T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-f2cce70474c8cffedc93",
+      "publisher": "Sky Sports",
+      "title": "Fulham latest: Arbeloa expected to be in charge for Forest clash",
+      "published": "2026-12-31T12:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-622a05e39424cf6649af",
+      "publisher": "ESPN",
+      "title": "Xabi Alonso promises Chizaram Ezenwata more Chelsea chances after surprise debut",
+      "published": "2026-12-31T11:38:30Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50928341/xabi-alonso-chizaram-ezenwata-chelsea",
+      "image": "https://a.espncdn.com/photo/2026/1231/r1765993_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c599a4ad8181ff5cd4f6",
+      "publisher": "Sky Sports",
+      "title": "Forest latest: Glasner reveals Ndoye set to miss a 'couple of games'",
+      "published": "2026-12-31T11:37:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "",
+      "summary": ""
+    },
     {
       "id": "wire-e9d88d9857191dbac382",
       "publisher": "ESPN",
@@ -24,30 +321,21 @@
       "summary": ""
     },
     {
+      "id": "wire-08fb2549a982a87e652e",
+      "publisher": "Sky Sports",
+      "title": "Liverpool latest: 'Iraola needs more midfield control' - Camara can provide it",
+      "published": "2026-12-31T11:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
+      "summary": ""
+    },
+    {
       "id": "wire-993ddc90fd498f144fdf",
       "publisher": "Sky Sports",
-      "title": "Ref Watch LIVE! Another Maguire penalty and much more analysed",
+      "title": "Ref Watch: 'Maguire incident a penalty - he's pulled him around the neck'",
       "published": "2026-12-31T10:45:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13576553/ref-watch-premier-league-weekend-reaction-live-dermot-gallagher-assesses-the-big-refereeing-decisions",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-424996637017582907be",
-      "publisher": "ESPN",
-      "title": "Innovations that could alter soccer's future: A movement equation, turning stats, set-piece focus",
-      "published": "2026-12-31T10:00:04Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765572_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-3d413bd51e887f5dbc6f",
-      "publisher": "Sky Sports",
-      "title": "Innovative coach Rydstrom talks relationism tactics and why Man City are boring",
-      "published": "2026-12-31T10:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13626620/henrik-rydstrom-interview-hammarby-coach-talks-tactical-innovation-the-rise-of-relationism-and-his-columbus-crew-exit",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-henrik-rydstrom-columbus-crew_7439576.jpg",
+      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-harry-maguire-manchester-united_7445033.jpg",
       "summary": ""
     },
     {
@@ -60,42 +348,6 @@
       "summary": ""
     },
     {
-      "id": "wire-9eb2ab079bf2eb9c58c8",
-      "publisher": "Sky Sports",
-      "title": "Arsenal latest: Arteta's praise for 'unbelievable' Raya throw",
-      "published": "2026-12-31T09:27:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-arsenal-club-blog_7326689.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-7f9691288ed2a30e59e1",
-      "publisher": "Sky Sports",
-      "title": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
-      "published": "2026-12-31T09:25:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-myles-lewis-skelly_7320098.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9ca788e0fa00074e1aa0",
-      "publisher": "ESPN",
-      "title": "Manchester United's January transfer window: Budget, needs and potential exits",
-      "published": "2026-12-31T09:16:27Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
-      "summary": ""
-    },
-    {
-      "id": "wire-41e28aba7c36365e3c9a",
-      "publisher": "Sky Sports",
-      "title": "EFL latest: Oxford confirm Appleton return after Ramsey departure",
-      "published": "2026-12-31T09:12:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-c97f880b94e0dca0dfc5",
       "publisher": "Sky Sports",
       "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
@@ -105,48 +357,12 @@
       "summary": ""
     },
     {
-      "id": "wire-cdea42567d721ff50f61",
-      "publisher": "ESPN",
-      "title": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
-      "published": "2026-12-31T09:06:48Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/0706/r1685300_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-334b4afa8350fd6314a9",
       "publisher": "ESPN",
       "title": "Five South American U21 stars who could transfer in January",
       "published": "2026-12-31T09:05:49Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50918605/south-american-stars-transfer-january-brazil-argentina",
       "image": "https://a.espncdn.com/photo/2026/1230/r1765556_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-08fb2549a982a87e652e",
-      "publisher": "Sky Sports",
-      "title": "Liverpool latest: Iraola hopes Villa comeback win can be key moment",
-      "published": "2026-12-31T09:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-c3eaaa725faf54fe59dc",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Manchester United want Besiktas striker Dusan Vlahovic",
-      "published": "2026-12-31T08:59:14Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50927856/transfer-rumors-news-manchester-united-vlahovic-besiktas",
-      "image": "https://a.espncdn.com/photo/2026/1218/r1761753_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-187016e9d363b653e9d6",
-      "publisher": "ESPN",
-      "title": "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat",
-      "published": "2026-12-31T08:24:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50924155/frank-lampard-human-side-var-coventry-brentford",
-      "image": "https://a.espncdn.com/photo/2026/0917/r1718005_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -168,33 +384,6 @@
       "summary": ""
     },
     {
-      "id": "wire-d97627bb634ebf73e97d",
-      "publisher": "ESPN",
-      "title": "Bruno Fernandes: Marcus Rashford 'always had joy, people misunderstand'",
-      "published": "2026-12-31T07:12:51Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50923768/bruno-fernandes-marcus-rashford-man-united",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765865_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-751a7b7c534b6c2ca646",
-      "publisher": "ESPN",
-      "title": "Newcastle give up 2-0 lead in draw with Nottingham Forest",
-      "published": "2026-12-31T05:02:01Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879187",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765820_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-68dc7ca09ca53db5c6a9",
-      "publisher": "ESPN",
-      "title": "Pochettino: Man United still need signings despite easing relegation fears",
-      "published": "2026-12-31T01:30:16Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50923864/man-united-mauricio-pochettino-transfers-sunderland",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765874_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-90bd7102c5b5ca2c78f3",
       "publisher": "ESPN",
       "title": "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
@@ -213,165 +402,21 @@
       "summary": ""
     },
     {
-      "id": "wire-e7d3e86222f2c814826b",
-      "publisher": "ESPN",
-      "title": "After a frustrating year, Man United finally have reason for hope in 2027",
-      "published": "2026-12-31T00:16:41Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50922822/manchester-united-hope-sunderland-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765867_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5e6ac7889d8bd290a701",
+      "id": "wire-76ffd075c556cc8c4cf2",
       "publisher": "Sky Sports",
-      "title": "Man Utd latest: Mainoo among best midfielders in the world - Poch",
-      "published": "2026-12-30T23:40:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-861c742d3f01bda86bf5",
-      "publisher": "Sky Sports",
-      "title": "Transfer Centre LIVE! Pochettino wants January signings 'as soon as possible'",
-      "published": "2026-12-30T23:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-maurico-pochettino_7425651.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-038d84b6f2aa01e97a2a",
-      "publisher": "Sky Sports",
-      "title": "Papers: Arsenal encouraged by Leipzig to wait until summer for Nusa",
-      "published": "2026-12-30T23:20:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13628797/arsenal-encouraged-by-rb-leipzig-to-wait-until-summer-transfer-window-for-antonio-nusa-paper-talk",
+      "title": "Every Premier League clubs' January transfer plans revealed",
+      "published": "2026-12-22T13:51:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
       "image": "",
       "summary": ""
     },
     {
-      "id": "wire-4b8e869b471adce6156c",
+      "id": "wire-6d10d9d195ca03ad810e",
       "publisher": "Sky Sports",
-      "title": "Aston Villa latest: 'Mings let his team down,' says Carra after red card",
-      "published": "2026-12-30T23:17:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "title": "January transfer window 2027 - all you need to know ahead of opening",
+      "published": "2026-12-18T10:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
       "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-ede37e51a70cc3ef67a0",
-      "publisher": "ESPN",
-      "title": "Transfer rumors, news: Several Premier League clubs eye move for Zaïre-Emery",
-      "published": "2026-12-30T23:03:23Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50918388/transfer-rumors-news-psg-manchester-united-amad-diallo",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765869_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f1f5801b778440d3c4d9",
-      "publisher": "Sky Sports",
-      "title": "Hits and misses: Rashford emerges as Poch's main man",
-      "published": "2026-12-30T23:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13626519/premier-league-hits-and-misses-marcus-rashford-emerges-as-mauricio-pochettinos-main-man",
-      "image": "https://e1.365dm.com/26/12/1920x1080/skysports-marcus-rashford-manchester-united_7444537.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-b2dfddbf7a67d4e27122",
-      "publisher": "ESPN",
-      "title": "Liverpool score 5 in historic comeback win at 10-man Aston Villa",
-      "published": "2026-12-30T22:50:45Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879194",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765850_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f8ce9f09a6f8d7578a3a",
-      "publisher": "ESPN",
-      "title": "Premier League recap: Liverpool rally at Villa, Man United win two straight",
-      "published": "2026-12-30T22:28:29Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50902353/premier-league-live-updates-manchester-united-arsenal",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765844_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-ccf200f828d64d024762",
-      "publisher": "ESPN",
-      "title": "Chelsea thump Ipswich, Moisés Caicedo scores twice",
-      "published": "2026-12-30T22:25:22Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879189",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765849_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-8fcb32792a06d8cc26e2",
-      "publisher": "ESPN",
-      "title": "David Raya explains sensational throw for Christos Tzolis goal in Arsenal win",
-      "published": "2026-12-30T22:17:16Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50923437/arsenal-fulham-david-raya-tzolis-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765847_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-ecbbfa6b88b67e529384",
-      "publisher": "Sky Sports",
-      "title": "Liverpool put five past 10-man Villa in astonishing turnaround",
-      "published": "2026-12-30T22:15:00Z",
-      "sourceUrl": "https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-53d68460a20d0ab77258",
-      "publisher": "ESPN",
-      "title": "Brentford ease to victory against 10-man Coventry",
-      "published": "2026-12-30T21:48:16Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401878730",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-4e8e11ee9dd7fcd21f50",
-      "publisher": "ESPN",
-      "title": "Rashford inspires Man United win to move clear of relegation places",
-      "published": "2026-12-30T21:44:46Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879188",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765808_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-2b439238c87bab221ec1",
-      "publisher": "Sky Sports",
-      "title": "Duran at the double as Celtic remain in touch at the top",
-      "published": "2026-12-30T21:35:00Z",
-      "sourceUrl": "https://www.skysports.com/football/dundee-united-vs-celtic/report/558454",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-duran-camilo-celtic_7444732.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-44fe5798fb8a13c520cc",
-      "publisher": "Sky Sports",
-      "title": "Minsu shines as table-topping Rangers beat Dundee to extend winning run",
-      "published": "2026-12-30T21:35:00Z",
-      "sourceUrl": "https://www.skysports.com/football/rangers-vs-dundee/report/558457",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-rangers-minsu-kim_7444756.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-e167287ecfb3d23fc3d1",
-      "publisher": "ESPN",
-      "title": "Raya's throw allows Arsenal to beat Fulham, extend lead",
-      "published": "2026-12-30T21:31:42Z",
-      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879191",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765824_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-56f0cb59f06528fbd785",
-      "publisher": "Sky Sports",
-      "title": "Man Utd beat Sunderland to ease relegation fears",
-      "published": "2026-12-30T21:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/manchester-united-vs-sunderland/report/559621",
-      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-man-utd_7444646.jpg",
       "summary": ""
     }
   ]
