@@ -1,10 +1,226 @@
 {
-  "updatedAt": "2027-01-01T16:02:54Z",
+  "updatedAt": "2027-01-01T22:12:07Z",
   "sourceTimes": {
-    "ESPN": "2027-01-01T16:02:54Z",
-    "Sky Sports": "2027-01-01T16:02:54Z"
+    "ESPN": "2027-01-01T22:12:07Z",
+    "Sky Sports": "2027-01-01T22:12:07Z"
   },
   "articles": [
+    {
+      "id": "wire-68ce1af5adbdee9ab554",
+      "publisher": "ESPN",
+      "title": "Calvert-Lewin scores against former club as Leeds brush past Everton, go 4th",
+      "published": "2027-01-01T22:01:51Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401879182",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766332_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-1ed28417528b8bcafb6e",
+      "publisher": "Sky Sports",
+      "title": "Calvert-Lewin shines as Leeds thrash Everton on poor night for Pickford",
+      "published": "2027-01-01T22:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/leeds-united-vs-everton/report/559629",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-leeds-everton_7445961.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4b8e869b471adce6156c",
+      "publisher": "Sky Sports",
+      "title": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
+      "published": "2027-01-01T22:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-993b7009f72f47279e9a",
+      "publisher": "Sky Sports",
+      "title": "Chelsea latest: Alonso explains FPL ban for staff and players",
+      "published": "2027-01-01T22:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-9b68a231a872c598d71a",
+      "publisher": "ESPN",
+      "title": "Montréal rescinds contract of Alexis Sánchez amid U of Chile reports",
+      "published": "2027-01-01T20:01:01Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50939643/montreal-rescind-contract-alexis-sanchez-u-chile",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766249_1080x608_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5e6ac7889d8bd290a701",
+      "publisher": "Sky Sports",
+      "title": "Man Utd latest: Would you sell Amad to AC Milan? Have your say!",
+      "published": "2027-01-01T20:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-975dade0fbc31df3fbbb",
+      "publisher": "Sky Sports",
+      "title": "Burnley match 2026 home win total with New Year's Day fightback",
+      "published": "2027-01-01T19:20:00Z",
+      "sourceUrl": "https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-7b213c15f633e4bab617",
+      "publisher": "ESPN",
+      "title": "Cristiano Ronaldo subbed off as Al Nassr's title hopes hit by Al Hilal defeat",
+      "published": "2027-01-01T19:16:37Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50939468/cristiano-ronaldo-al-nassr-al-hilal",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766293_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c599a4ad8181ff5cd4f6",
+      "publisher": "Sky Sports",
+      "title": "Forest latest: 'Offer rejected for Premier League defender'",
+      "published": "2027-01-01T18:42:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-e28d13b5403f207e439e",
+      "publisher": "Sky Sports",
+      "title": "West Ham latest: 'Cardiff reject approach from Hammers for Moylan'",
+      "published": "2027-01-01T18:40:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news",
+      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-efl-championship_7395604.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c85713cb92a217a83ce8",
+      "publisher": "ESPN",
+      "title": "Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training",
+      "published": "2027-01-01T18:36:14Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766241_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-861c742d3f01bda86bf5",
+      "publisher": "Sky Sports",
+      "title": "Transfer Centre LIVE! AC Milan approach Man Utd for Amad",
+      "published": "2027-01-01T18:30:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-amad-diallo-man-utd_7445858.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-eab7e44f4ed189163de9",
+      "publisher": "Sky Sports",
+      "title": "Leeds up to fourth after sweeping Everton aside LIVE!",
+      "published": "2027-01-01T18:28:00Z",
+      "sourceUrl": "https://www.skysports.com/football/leeds-united-vs-everton/live/559629",
+      "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-23e4f77c864339ebaab8",
+      "publisher": "ESPN",
+      "title": "Ashley Hatch joins Utah Royals after eight seasons with Washington Spirit",
+      "published": "2027-01-01T18:02:00Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50939148/ashley-hatch-joins-utah-royals-8-seasons-washington-spirit",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766262_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6376f9e297adfc0d72f5",
+      "publisher": "Sky Sports",
+      "title": "Hull latest: Tigers interested in Liverpool's Elliott",
+      "published": "2027-01-01T17:35:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-afb43dc2c1e737df4d61",
+      "publisher": "ESPN",
+      "title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
+      "published": "2027-01-01T17:30:14Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766179_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-7bf802f9abd3a43cd2bb",
+      "publisher": "ESPN",
+      "title": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+      "published": "2027-01-01T17:23:24Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766260_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-08fb2549a982a87e652e",
+      "publisher": "Sky Sports",
+      "title": "Liverpool latest: Van Dijk injury update ahead of Coventry game",
+      "published": "2027-01-01T17:17:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4bda192e34180588526d",
+      "publisher": "ESPN",
+      "title": "Bolton spoil Phil Parkinson's 1000th match with 2-1 win at Wrexham",
+      "published": "2027-01-01T17:16:24Z",
+      "sourceUrl": "https://www.espn.com/soccer/report/_/gameId/401880564",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766255_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-e471cb49177b477d5921",
+      "publisher": "ESPN",
+      "title": "30 wishes for soccer in 2027: Transparency, Man City justice, United normality",
+      "published": "2027-01-01T17:09:27Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50938153/30-soccer-wishes-2027-new-year",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766226_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-5234471252890dc962bd",
+      "publisher": "Sky Sports",
+      "title": "Ramsey's Bristol City bow ruined by late West Ham winner",
+      "published": "2027-01-01T17:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/report/560787",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-taty-castellanos_7445670.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-4557c387734eb039d55d",
+      "publisher": "Sky Sports",
+      "title": "Man City latest: Donnarumma aware we are 'not happy' with errors, says Maresca",
+      "published": "2027-01-01T16:44:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-99da99b23c4376fdf60d",
+      "publisher": "ESPN",
+      "title": "Milan boss Ruben Amorim warns players to end club's two-year trophy drought",
+      "published": "2027-01-01T16:19:58Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50938461/ac-milan-boss-ruben-amorim-wants-end-club-trophy-drought",
+      "image": "https://a.espncdn.com/photo/2026/1214/r1759822_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-187bfaad036518ec67e7",
+      "publisher": "ESPN",
+      "title": "Flick confirms Lamine Yamal fit for Barcelona vs. Espanyol",
+      "published": "2027-01-01T16:19:40Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50938487/flick-confirms-lamine-yamal-fit-barcelona-espanyol-derby",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766239_1296x729_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-4ded9f2ca9264a41351f",
       "publisher": "Sky Sports",
@@ -12,33 +228,6 @@
       "published": "2027-01-01T15:04:00Z",
       "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
       "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-85405bddecca2f79880c",
-      "publisher": "Sky Sports",
-      "title": "PL Predictions: How will your team fare tonight?",
-      "published": "2027-01-01T15:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
-      "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-b97d7018bb9e2fa65065",
-      "publisher": "Sky Sports",
-      "title": "Servais double steers Millwall past Wolves",
-      "published": "2027-01-01T14:20:00Z",
-      "sourceUrl": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/report/560791",
-      "image": "https://e0.365dm.com/27/01/1920x1080/skysports-servais-millwall_7445613.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-5e6ac7889d8bd290a701",
-      "publisher": "Sky Sports",
-      "title": "Man Utd latest: Poch will think long term with transfer window dealings",
-      "published": "2027-01-01T14:02:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-manchester-united_7403807.jpg",
       "summary": ""
     },
     {
@@ -51,57 +240,12 @@
       "summary": ""
     },
     {
-      "id": "wire-6376f9e297adfc0d72f5",
-      "publisher": "Sky Sports",
-      "title": "Hull latest: Jakirovic has not seen striker since before Christmas",
-      "published": "2027-01-01T14:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13548674/hull-city-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-hull-city-club-blog_7326699.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-08fb2549a982a87e652e",
-      "publisher": "Sky Sports",
-      "title": "Liverpool latest: Iraola anticipating 'some movement' in window",
-      "published": "2027-01-01T13:42:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-liverpool-club-blog_7326701.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9b05399f8d7d8d75ee27",
-      "publisher": "Sky Sports",
-      "title": "Sunderland latest: Le Bris boosted by five fit-again players",
-      "published": "2027-01-01T13:36:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13375102/sunderland-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-5463682755a40ba78371",
       "publisher": "ESPN",
       "title": "Federico Chiesa could leave Liverpool despite goal - Andoni Iraola",
       "published": "2027-01-01T13:31:04Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50937712/federico-chiesa-liverpool-leave",
       "image": "https://a.espncdn.com/photo/2026/1230/r1765850_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4b8e869b471adce6156c",
-      "publisher": "Sky Sports",
-      "title": "Villa latest: Emery hopeful club can continue progression in 2027",
-      "published": "2027-01-01T13:31:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-993b7009f72f47279e9a",
-      "publisher": "Sky Sports",
-      "title": "Chelsea latest: Alonso wants club to avoid mistakes of Fofana controversy",
-      "published": "2027-01-01T13:04:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
       "summary": ""
     },
     {
@@ -132,33 +276,6 @@
       "summary": ""
     },
     {
-      "id": "wire-b65b68589ec0ac10dd13",
-      "publisher": "Sky Sports",
-      "title": "Nightmare start for Ramsey! West Ham lead at Bristol City LIVE!",
-      "published": "2027-01-01T12:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/bristol-city-vs-west-ham-united/live/560787",
-      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-taty-castellanos_7445670.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-41e28aba7c36365e3c9a",
-      "publisher": "Sky Sports",
-      "title": "EFL latest: Former Brighton winger March joins Charlton",
-      "published": "2027-01-01T11:36:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-4557c387734eb039d55d",
-      "publisher": "Sky Sports",
-      "title": "Man City latest: 'No one has asked to leave club,' says Maresca",
-      "published": "2027-01-01T11:34:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025499/man-city-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/08/1920x1080/skysports-man-city-club-blog_7326702.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-95163eddbc581dfc3d4d",
       "publisher": "ESPN",
       "title": "Man United 'don't deserve' lowly league position - Brighton boss",
@@ -186,21 +303,21 @@
       "summary": ""
     },
     {
-      "id": "wire-03d16c0a0362f9b9f31a",
-      "publisher": "Sky Sports",
-      "title": "Premier League predictor - play and see how the table could look!",
-      "published": "2027-01-01T09:30:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
-      "image": "https://e1.365dm.com/26/11/1920x1080/skysports-premier-league-predictor_7408710.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-b21f4df83527437412ca",
       "publisher": "ESPN",
       "title": "Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
       "published": "2027-01-01T09:23:37Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly",
       "image": "https://a.espncdn.com/photo/2026/1217/r1761196_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-6d10d9d195ca03ad810e",
+      "publisher": "Sky Sports",
+      "title": "January transfer window 2027 - all you need to know",
+      "published": "2027-01-01T09:00:00Z",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
+      "image": "",
       "summary": ""
     },
     {
@@ -240,30 +357,12 @@
       "summary": ""
     },
     {
-      "id": "wire-afb43dc2c1e737df4d61",
-      "publisher": "ESPN",
-      "title": "Premier League striker goes AWOL, manager: 'I haven't seen him'",
-      "published": "2027-01-01T08:31:46Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50936181/hull-city-robinio-vaz-sergej-jakirovic",
-      "image": "https://a.espncdn.com/photo/2027/0101/r1766179_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-cab07b205f9e93a2313a",
       "publisher": "ESPN",
       "title": "Player's contract terminated for 'gross misconduct' over 'non-football' incident",
       "published": "2027-01-01T08:31:02Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50936280/harrison-neal-fleetwood-town-league-two",
       "image": "https://a.espncdn.com/photo/2027/0101/r1766180_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-6f84ef88cc5de5ce28f9",
-      "publisher": "ESPN",
-      "title": "ESPN's Premier League midseason awards: Best players, worst signings, more",
-      "published": "2027-01-01T08:01:35Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50926349/premier-league-midseason-awards-2026-27-best-team-players",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1765962_1296x729_16-9.jpg",
       "summary": ""
     },
     {
@@ -285,39 +384,12 @@
       "summary": ""
     },
     {
-      "id": "wire-83576b1cdd5bc6b62a8d",
-      "publisher": "Sky Sports",
-      "title": "Everton latest: Offer made for Espanyol striker",
-      "published": "2026-12-31T17:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
-      "image": "https://e0.365dm.com/26/08/1920x1080/skysports-everton-club-blog_7326698.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-861c742d3f01bda86bf5",
-      "publisher": "Sky Sports",
-      "title": "Transfer Centre LIVE! English window open as JJ Gabriel speaks on Real move",
-      "published": "2026-12-31T17:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-c972182c63e9ffb628e5",
       "publisher": "ESPN",
       "title": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
       "published": "2026-12-31T16:22:17Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
       "image": "https://a.espncdn.com/photo/2026/1231/r1766022_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-4f48075ae106102337fa",
-      "publisher": "Sky Sports",
-      "title": "Real Madrid agree deal with Man Utd to sign 16-year-old JJ Gabriel",
-      "published": "2026-12-31T16:14:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13628940/jj-gabriel-transfer-news-real-madrid-agree-deal-with-manchester-united-to-sign-16-year-old-starlet",
-      "image": "https://e0.365dm.com/26/11/1920x1080/skysports-premier-league-laliga_7396670.jpg",
       "summary": ""
     },
     {
@@ -330,102 +402,21 @@
       "summary": ""
     },
     {
-      "id": "wire-74a4df5935f22041a201",
-      "publisher": "ESPN",
-      "title": "Was this incident 2026's biggest goalkeeping howler or worst referee mistake?",
-      "published": "2026-12-31T16:11:04Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50928639/rangers-dundee-goalkeeper-owen-goodman-red-card",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1765995_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-cb73730137d86f6234d0",
-      "publisher": "ESPN",
-      "title": "Daniel Farke signs new contract at high-flying Leeds United",
-      "published": "2026-12-31T14:11:10Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50929049/daniel-farke-new-contract-leeds-united",
-      "image": "https://a.espncdn.com/photo/2026/0207/r1611552_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-c0fc9eb3be75355069a6",
-      "publisher": "ESPN",
-      "title": "Kobbie Mainoo 'one of the best midfielders' in the world - Mauricio Pochettino",
-      "published": "2026-12-31T14:06:39Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50929013/kobbie-mainoo-man-united-mauricio-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1766006_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-bc15783a83bb0d6677ee",
-      "publisher": "ESPN",
-      "title": "LaLiga 2026-27: Fixtures, results, kick-off times, how to watch on Disney+",
-      "published": "2026-12-31T13:49:37Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50919093/laliga-2026-27-fixtures-results-watch-disney",
-      "image": "https://a.espncdn.com/photo/2026/0822/r1705428_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-abfb7877a25350f01db3",
-      "publisher": "ESPN",
-      "title": "Federico Chiesa: 'Professionalism' key to instant Liverpool goalscoring touch",
-      "published": "2026-12-31T13:48:18Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50928925/federico-chiesa-liverpool-aston-villa",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1766005_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f39db4043e527fa9b180",
-      "publisher": "ESPN",
-      "title": "Wrexham boss Phil Parkinson to join legends in LMA Hall of Fame 1,000 Club",
-      "published": "2026-12-31T13:30:33Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50928844/wrexham-phil-parkinson-lma-hall-fame-1000-club",
-      "image": "https://a.espncdn.com/photo/2026/0221/r1618171_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-fc349ada8d2f1340e516",
+      "id": "wire-a1f5181186771dd26f1a",
       "publisher": "Sky Sports",
-      "title": "Newcastle latest: Jaissle admits Burn suspension a 'big loss'",
-      "published": "2026-12-31T13:02:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-424996637017582907be",
-      "publisher": "ESPN",
-      "title": "Innovations that could alter soccer's future: A movement equation, turning stats, set piece focus",
-      "published": "2026-12-31T12:50:49Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50919001/four-innovations-future-soccer-set-piece-premier-league",
-      "image": "https://a.espncdn.com/photo/2026/1230/r1765572_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-9ca788e0fa00074e1aa0",
-      "publisher": "ESPN",
-      "title": "Manchester United's January transfer window: Budget, needs and potential exits",
-      "published": "2026-12-31T12:11:10Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1765900_1295x729_16-9.png",
-      "summary": ""
-    },
-    {
-      "id": "wire-cdea42567d721ff50f61",
-      "publisher": "ESPN",
-      "title": "USMNT's 2026 in review: A World Cup at home, Pochettino departs, new wave arrives",
-      "published": "2026-12-31T12:10:55Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50910380/usmnt-2026-home-world-cup-mauricio-pochettino",
-      "image": "https://a.espncdn.com/photo/2026/0706/r1685300_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-f2cce70474c8cffedc93",
-      "publisher": "Sky Sports",
-      "title": "Fulham latest: 'We have enough to beat drop', says Arbeloa",
+      "title": "How Pochettino has reawakened Man Utd's difference-makers",
       "published": "2026-12-31T12:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "sourceUrl": "https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
       "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-d94f3db767fab12e4c27",
+      "publisher": "Sky Sports",
+      "title": "Brilliant Boro thump seven past Preston",
+      "published": "2026-12-31T10:10:00Z",
+      "sourceUrl": "https://www.skysports.com/football/middlesbrough-vs-preston-north-end/report/560790",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-middlesbrough-fc_7445696.jpg",
       "summary": ""
     },
     {
@@ -434,15 +425,6 @@
       "title": "Every Premier League club's January transfer plans revealed",
       "published": "2026-12-22T13:51:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window",
-      "image": "",
-      "summary": ""
-    },
-    {
-      "id": "wire-6d10d9d195ca03ad810e",
-      "publisher": "Sky Sports",
-      "title": "January transfer window 2027 - all you need to know",
-      "published": "2026-12-18T10:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
       "image": "",
       "summary": ""
     }
