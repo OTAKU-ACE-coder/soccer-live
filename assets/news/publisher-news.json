@@ -1,10 +1,37 @@
 {
-  "updatedAt": "2027-01-02T02:45:23Z",
+  "updatedAt": "2027-01-02T09:40:15Z",
   "sourceTimes": {
-    "ESPN": "2027-01-02T02:45:23Z",
-    "Sky Sports": "2027-01-02T02:45:23Z"
+    "ESPN": "2027-01-02T09:40:15Z",
+    "Sky Sports": "2027-01-02T09:40:15Z"
   },
   "articles": [
+    {
+      "id": "wire-fc349ada8d2f1340e516",
+      "publisher": "Sky Sports",
+      "title": "Newcastle latest: 'Bamba needs time to adjust,' says Jaissle",
+      "published": "2027-01-02T09:29:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025496/newcastle-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
+      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-newcastle-united_7365666.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-c85713cb92a217a83ce8",
+      "publisher": "ESPN",
+      "title": "Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training",
+      "published": "2027-01-02T08:28:26Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766241_1296x729_16-9.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-471601ecc5e51cf8c819",
+      "publisher": "ESPN",
+      "title": "Mikel Arteta: Declan Rice is Arsenal's 'thermostat' in title charge",
+      "published": "2027-01-01T23:31:33Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50941252/mikel-arteta-declan-rice-arsenal",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766354_1296x729_16-9.jpg",
+      "summary": ""
+    },
     {
       "id": "wire-85405bddecca2f79880c",
       "publisher": "Sky Sports",
@@ -12,6 +39,15 @@
       "published": "2027-01-01T23:20:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
       "image": "https://e0.365dm.com/26/10/1920x1080/skysports-premier-league-predictions_7385438.jpg",
+      "summary": ""
+    },
+    {
+      "id": "wire-da4bef17095e908bfcac",
+      "publisher": "ESPN",
+      "title": "Dominic Calvert-Lewin: 'My family received death threats' after I left Everton",
+      "published": "2027-01-01T23:19:11Z",
+      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50941138/dominic-calvert-lewin-my-family-received-death-threats",
+      "image": "https://a.espncdn.com/photo/2027/0101/r1766349_594x334_16-9.jpg",
       "summary": ""
     },
     {
@@ -150,15 +186,6 @@
       "summary": ""
     },
     {
-      "id": "wire-975dade0fbc31df3fbbb",
-      "publisher": "Sky Sports",
-      "title": "Burnley match 2026 home win total with New Year's Day fightback",
-      "published": "2027-01-01T19:20:00Z",
-      "sourceUrl": "https://www.skysports.com/football/burnley-vs-sheffield-united/report/560788",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-7b213c15f633e4bab617",
       "publisher": "ESPN",
       "title": "Cristiano Ronaldo subbed off as Al Nassr's title hopes hit by Al Hilal defeat",
@@ -168,12 +195,12 @@
       "summary": ""
     },
     {
-      "id": "wire-c85713cb92a217a83ce8",
-      "publisher": "ESPN",
-      "title": "Mamelodi Sundowns striker Arthur Sales dies aged 24 after head injury in training",
-      "published": "2027-01-01T18:36:14Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales",
-      "image": "https://a.espncdn.com/photo/2027/0101/r1766241_1296x729_16-9.jpg",
+      "id": "wire-c599a4ad8181ff5cd4f6",
+      "publisher": "Sky Sports",
+      "title": "Forest latest: 'Offer rejected for Premier League defender'",
+      "published": "2027-01-01T18:42:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+      "image": "",
       "summary": ""
     },
     {
@@ -267,15 +294,6 @@
       "summary": ""
     },
     {
-      "id": "wire-4ded9f2ca9264a41351f",
-      "publisher": "Sky Sports",
-      "title": "Spurs latest: Richarlison arrives in Turkey ahead of move to Trabzonspor",
-      "published": "2027-01-01T15:04:00Z",
-      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts",
-      "image": "",
-      "summary": ""
-    },
-    {
       "id": "wire-5f0bcb379eeeef0a0cff",
       "publisher": "ESPN",
       "title": "Man United must accept criticism from club's former stars - Pochettino",
@@ -339,30 +357,12 @@
       "summary": ""
     },
     {
-      "id": "wire-c3094ac0807cf5fb8805",
-      "publisher": "ESPN",
-      "title": "JJ Gabriel deal agreed by Real Madrid and Man United",
-      "published": "2027-01-01T10:21:15Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50929590/jj-gabriel-deal-man-united-real-madrid",
-      "image": "https://a.espncdn.com/photo/2026/0512/r1657348_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-b21f4df83527437412ca",
       "publisher": "ESPN",
       "title": "Does Mikel Arteta trust young Arsenal players? Lewis-Skelly case offers clues",
       "published": "2027-01-01T09:23:37Z",
       "sourceUrl": "https://www.espn.com/soccer/story/_/id/50809611/arsenal-mikel-arteta-myles-lewis-skelly",
       "image": "https://a.espncdn.com/photo/2026/1217/r1761196_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-6d10d9d195ca03ad810e",
-      "publisher": "Sky Sports",
-      "title": "January transfer window 2027 - all you need to know",
-      "published": "2027-01-01T09:00:00Z",
-      "sourceUrl": "https://www.skysports.com/football/news/11095/13622048/january-transfer-window-2027-when-does-the-window-open-and-when-is-deadline-day-for-premier-league-efl-and-more",
-      "image": "",
       "summary": ""
     },
     {
@@ -411,30 +411,21 @@
       "summary": ""
     },
     {
-      "id": "wire-c972182c63e9ffb628e5",
-      "publisher": "ESPN",
-      "title": "Erling Haaland: I gave David Beckham a Man City shirt, 'he wasn't too happy'",
-      "published": "2026-12-31T16:22:17Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city",
-      "image": "https://a.espncdn.com/photo/2026/1231/r1766022_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
-      "id": "wire-58856ea4768ef010d7d6",
-      "publisher": "ESPN",
-      "title": "Turki Alalshikh dismisses 'fake' confirmation of Derby takeover",
-      "published": "2026-12-31T16:11:50Z",
-      "sourceUrl": "https://www.espn.com/soccer/story/_/id/50929804/turki-alalshikh-derby-championship-takeover",
-      "image": "https://a.espncdn.com/photo/2026/0810/r1699995_1296x729_16-9.jpg",
-      "summary": ""
-    },
-    {
       "id": "wire-a1f5181186771dd26f1a",
       "publisher": "Sky Sports",
       "title": "How Pochettino has reawakened Man Utd's difference-makers",
       "published": "2026-12-31T12:00:00Z",
       "sourceUrl": "https://www.skysports.com/football/news/11095/13628859/how-mauricio-pochettino-has-reawakened-marcus-rashford-and-other-man-utd-difference-makers-to-ease-relegation-fears",
       "image": "",
+      "summary": ""
+    },
+    {
+      "id": "wire-9b0bf089429324629ac1",
+      "publisher": "Sky Sports",
+      "title": "Test your knowledge with our new daily transfer quiz",
+      "published": "2026-12-22T15:01:00Z",
+      "sourceUrl": "https://www.skysports.com/football/live-blog/11095/13626838/football-transfer-quiz-higher-or-lower-play-our-daily-game-and-guess-which-premier-league-player-cost-more",
+      "image": "https://e1.365dm.com/27/01/1920x1080/skysports-quiz-football_7446125.jpg",
       "summary": ""
     },
     {
